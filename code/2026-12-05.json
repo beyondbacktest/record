@@ -1,0 +1,5164 @@
+{
+"schema": "code-fingerprints/2",
+"date": "2026-12-05",
+"what": "One SHA-256 fingerprint per strategy file in a license, as the files stood on this date, each named by its file name. The code itself is not here.",
+"leaf_format": "sha256(source text as UTF-8, line endings LF, no trailing spaces or tabs, one final LF)",
+"root_format": "sha256(the fingerprints sorted, one per line, LF after each)",
+"files": 1288,
+"distinct": 1288,
+"root": "ee5f87e6ecf90a86414a73b183fc2ab3826b411bac330bfd08a7ccdbe71590e4",
+"list": [
+{
+"file": "ctrader/above-the-cloud-entry.cs",
+"sha256": "d3d4aa2e7f0e39f7a1536afe28d06fd47fa2fcccf2b54be6390993b4d59e17fb"
+},
+{
+"file": "ctrader/accelerated-oscillator-trend-buy.cs",
+"sha256": "8464758e5fcfd667255b2928399f4e4afa00c27488451ec289a5f9fbb826145d"
+},
+{
+"file": "ctrader/accumulation-band-rebound.cs",
+"sha256": "bdbd8d91860085d808c87638e950f7b394291231cb819115bd08b19ae268e566"
+},
+{
+"file": "ctrader/adaptive-support-trail.cs",
+"sha256": "0e4ab42c293ec257a7d205dce0909336b762e10d5d2178a686e564eab8f1a216"
+},
+{
+"file": "ctrader/aligned-momentum-trend-entry.cs",
+"sha256": "4944770be4534727ee8f814af5fa8b22ddaf8b24ba471d7602a7c51e724837be"
+},
+{
+"file": "ctrader/alternating-swing-signals.cs",
+"sha256": "f1fffcb2a1efb5f635a9b076aca1e21414b56a936ad7434670cd57b91a1c58e4"
+},
+{
+"file": "ctrader/average-band-escape.cs",
+"sha256": "7a0d1d839b200033b844e5597abdd422c14fadedcfbd97a38d967e6300f725ce"
+},
+{
+"file": "ctrader/average-gap-threshold-flip.cs",
+"sha256": "1c7e3f103867541c560393eba22a4d21317dd39153e67b034f07301c881714d3"
+},
+{
+"file": "ctrader/averaged-candle-fade.cs",
+"sha256": "6a821f72ed835931ed4841360a6d0d1c667edc3dfa53a67627aee39e53ffff77"
+},
+{
+"file": "ctrader/band-edge-day-reversal.cs",
+"sha256": "021ef82d5d27afec141eada35aa597737cb2276fd2a3f4cdf762c2fc5829f721"
+},
+{
+"file": "ctrader/band-or-strength-dip.cs",
+"sha256": "769dffebd301a242f9613b3b939383c56a66eb0a8b12ec4e03caa828333b6754"
+},
+{
+"file": "ctrader/band-re-entry-swing.cs",
+"sha256": "2885642f929c771f3fc4eb7a91eaaac0c28c7be56858ddb7ac59d0b5184c3deb"
+},
+{
+"file": "ctrader/band-touch-early-turn.cs",
+"sha256": "ac3bde1b708accf1b4b5804850f24c3cf345f5107572c823d3792804c48aaac7"
+},
+{
+"file": "ctrader/below-average-weakness-buy.cs",
+"sha256": "b0644a1af8b046f86726665952d34b2f68d10f36d6f86d9ddf133fd4344daa86"
+},
+{
+"file": "ctrader/between-averages-upturn.cs",
+"sha256": "286c41aa38117e82f0dd275d9ce1fa4c920b4e79efce9dc36eb52f5f08fc7aca"
+},
+{
+"file": "ctrader/blended-trend-band-break.cs",
+"sha256": "29d7262db833dc44d9eae33367cc72dc54f4c57d2ef23a931d099db21e56861c"
+},
+{
+"file": "ctrader/bottom-of-bar-buy.cs",
+"sha256": "bac0b3164923cc89929f68c41c7ab730b5a3fd0dce6484f1aa0c60fb99f1316a"
+},
+{
+"file": "ctrader/brief-dip-in-advance.cs",
+"sha256": "2493b4c20111e8550b35f87dac406ef1ab43a2d0add1a078db5a26bfab866680"
+},
+{
+"file": "ctrader/brief-retreat-trend-entry.cs",
+"sha256": "8d052aa3fb75d6c49559a7b463a02da4de9568d8fb70f2cbbafd41f7cc3ab54f"
+},
+{
+"file": "ctrader/brief-weakness-trend-buy.cs",
+"sha256": "3502e4b8fcb6b6fc6ef2fef70144a6938714801820f52ca7fa5e408de4d0c64f"
+},
+{
+"file": "ctrader/broken-pin-bar-trade.cs",
+"sha256": "19fac6b7e070b9a12afcf92fe4b4c8dc988f8cb5b21101cd26f93b5e5d5ef1d9"
+},
+{
+"file": "ctrader/buyer-strength-combo.cs",
+"sha256": "ffdfc2a73fc058efedcf947cb30fe1cbd6abf75001a3cecd2dde413e6c92b24d"
+},
+{
+"file": "ctrader/buyer-volume-breakout.cs",
+"sha256": "f827aa20b5c58468b9f98c6c97d67fa74ffb05c8a679614d433e703f6ae22fdb"
+},
+{
+"file": "ctrader/calm-rising-trend-entry.cs",
+"sha256": "b66d7e42d096855e41c8d5e1a12d50c569754d17531a3181705ecf2efdc8e030"
+},
+{
+"file": "ctrader/capitulation-volume-turn.cs",
+"sha256": "cf7ca92f850df9119b2f7ee1c390ab4d06864a9cbf6d2900bcddc21fa71cfda0"
+},
+{
+"file": "ctrader/clean-advance-streak.cs",
+"sha256": "a19df3ee2c9c87b50dc5739a359a64cb6974b4c3526c5bf368e6768322315d26"
+},
+{
+"file": "ctrader/composite-oscillator-step-cross.cs",
+"sha256": "f0522e7915fe653842304dd967ab1e78543f8d574c1518a2e30daa815966625c"
+},
+{
+"file": "ctrader/consolidation-box-break.cs",
+"sha256": "ab074a5bb650b3cbe37e5477582493788e7df4c094d5b4b5f7eba0bc91782615"
+},
+{
+"file": "ctrader/contrarian-cross-quick-target.cs",
+"sha256": "2e883899ca80facedd5063134c46328113a3b763bb04ceecd180787d8d5504c1"
+},
+{
+"file": "ctrader/cooling-strength-entry.cs",
+"sha256": "2e71997ac59f7fcd1e8b0c815217a2c1b6d6fd98b660f3f6018d7d1afcedfaa8"
+},
+{
+"file": "ctrader/cross-then-three-up-bars.cs",
+"sha256": "a48260c7907415eeaf847b9974c12481c3b90f9d9cb1369887edf4a07a3c2ae9"
+},
+{
+"file": "ctrader/deep-cycle-low-turn.cs",
+"sha256": "b41de69959bfaa4a91e0a813fbd0f48642f4976168b79a3e8a197b92d45fb7ce"
+},
+{
+"file": "ctrader/deep-dip-momentum-flip.cs",
+"sha256": "8e708985e4348fb02c98a54faf4be67b4876406b487cc50b7e28658a42d09acd"
+},
+{
+"file": "ctrader/deep-drawdown-buy.cs",
+"sha256": "f8f8e0a3e727b8c93cdc209cf4ff6c37e4a6f091852bb016c253f01079d76f62"
+},
+{
+"file": "ctrader/deep-extreme-trend-fade.cs",
+"sha256": "082e82ff3d98ccf32cf1135c6ed9d37e6ddcbccc041a700baa2cdf486135e17a"
+},
+{
+"file": "ctrader/deep-momentum-trough-buy.cs",
+"sha256": "e0785015c9fd9bcea7ce7ee479a695c86a2ae1c9e2f9c202850d2a70c7cac8e2"
+},
+{
+"file": "ctrader/dip-to-prior-peak.cs",
+"sha256": "3a421657229b57896be5a74a7bfce492e0a725be91ea281219515744a209dd87"
+},
+{
+"file": "ctrader/directional-dip-cross.cs",
+"sha256": "672b7337b7bd0a3ca8add12fcb048f4d0672ccf003f44d922c72eb5edc41d97a"
+},
+{
+"file": "ctrader/directional-state-change.cs",
+"sha256": "62b2462d314cc7f166e8916070ea09e90debaf3caee26da606dd73d0c3777523"
+},
+{
+"file": "ctrader/discount-band-bounce.cs",
+"sha256": "026db24a04701fa6dd8cb48e56104c285bd9a97af263ede9bbcd643d0dda571d"
+},
+{
+"file": "ctrader/double-signal-reversal.cs",
+"sha256": "1ba6f2575808672eb04609d28bfff7afe4d3bcfa3e0dde69d007fe420091335c"
+},
+{
+"file": "ctrader/downtrend-rally-fade.cs",
+"sha256": "f6978d414b0b475c0eb73dda49ef068bf0046cf69ed05fe931e3e3e2a8e8c2ef"
+},
+{
+"file": "ctrader/dual-average-reclaim.cs",
+"sha256": "de299bbb9380fd91a7429207240300f14f468bc083eac38c6e7ed77688599f67"
+},
+{
+"file": "ctrader/expanding-band-momentum.cs",
+"sha256": "ca8d55e11fab4988ce7c5446b850ac403968411bed80a81392fdd16620dfc61a"
+},
+{
+"file": "ctrader/fading-weakness-entry.cs",
+"sha256": "14d9c1bd2018836f5eba9fa6ccfbbf684b8f8488351547cdb1b5ed7a2f07c88f"
+},
+{
+"file": "ctrader/fast-line-between-bands.cs",
+"sha256": "c6e8272a4ef87ba31988b5af284aa1e248cf1fcda85877aa6059a1ccf9a89bc8"
+},
+{
+"file": "ctrader/fast-strength-recovery.cs",
+"sha256": "e11d66bccc97866a0ff3291b20f8f9eaee82da44bc69d76dde76ca1c11342266"
+},
+{
+"file": "ctrader/fast-strength-state-swing.cs",
+"sha256": "a0f242ddf7bb6b81915da03203b74d52543640802997acafd4caaa80be93e3d6"
+},
+{
+"file": "ctrader/filtered-cycle-oscillator.cs",
+"sha256": "ae848aacb584772a39c6a32d4a6465c4d0e2ce66ebff673eb7d88c0fb7f46320"
+},
+{
+"file": "ctrader/first-dip-after-long-run.cs",
+"sha256": "7490aef22127671f1a49027a917cc09e28935758f8abb472d41873e87c15eaa5"
+},
+{
+"file": "ctrader/fitted-high-line-break.cs",
+"sha256": "2229c1cd59280b398d818f76f39f36570bb4bcbc3737c50477c6ac0ec2c752c8"
+},
+{
+"file": "ctrader/five-bar-range-oscillator.cs",
+"sha256": "bf062c8451dcb0ab0372cca06377a87627f8f397ab02b1aa76020208f9e2ac3e"
+},
+{
+"file": "ctrader/fresh-cloud-cross-entry.cs",
+"sha256": "5f62fd3053cb3d2cfdbd3f3adbfd054c8c3cd32746b38dcf0f35e3004de2be67"
+},
+{
+"file": "ctrader/fresh-low-in-uptrend.cs",
+"sha256": "cd5e22f49a1992fc0826b034cc6bcce0216f8ab93da11a201b8974ec2c1bb1ec"
+},
+{
+"file": "ctrader/full-cloud-traverse.cs",
+"sha256": "9ad387bc7058411661b02a7137dc7ecd3676c1d1481d853b89cf298fd7ffd10d"
+},
+{
+"file": "ctrader/high-filter-momentum-hold.cs",
+"sha256": "55386ec051c1575f88d9ec826a4d9100114e67789775d5469928af412d16bf2c"
+},
+{
+"file": "ctrader/higher-open-timed-hold.cs",
+"sha256": "d5acf7ce6263cc0be0d11394ee20089ef0db25438d80ef621525d3c0c0fd850b"
+},
+{
+"file": "ctrader/hot-strength-momentum-ride.cs",
+"sha256": "74f7aaa88d86c7f0f6b82d0be066ff51b5c312331bc3f3ae4a728fa832c06223"
+},
+{
+"file": "ctrader/kernel-envelope-rebound.cs",
+"sha256": "d451e2f95df9947ab879ba69b4213dc96986c591e88cc43c43c8d49b2962e130"
+},
+{
+"file": "ctrader/lasting-trend-quick-dip.cs",
+"sha256": "fee657f669ebb876951f9d49ed2790b324330741f721088714c499651a2b32d2"
+},
+{
+"file": "ctrader/lasting-trend-retrace-buy.cs",
+"sha256": "393370978f739d89aa9968495db912c0dde06c1ef08b6808c2de6da2a4fa676a"
+},
+{
+"file": "ctrader/layered-oversold-momentum.cs",
+"sha256": "85ff580c53fcfd40899c749cb84a4ad9320af02dfccef1eef17f87605fb14c0f"
+},
+{
+"file": "ctrader/leaving-the-low-zone.cs",
+"sha256": "09691375c00d1de3197488e6b40b3ef330157b0c4435822c9a5839fcd35f164e"
+},
+{
+"file": "ctrader/local-low-band-rebound.cs",
+"sha256": "a457e9c1db20d5f9ca05520e51c41adb5c04c70d470ec89acdf012316fab3fd3"
+},
+{
+"file": "ctrader/long-cycle-correction-entry.cs",
+"sha256": "1883773ebe9a4e1bcf6e35cd4395504a475722d4ac0a58081dd3f6e4e3834fbb"
+},
+{
+"file": "ctrader/long-horizon-trend-surge.cs",
+"sha256": "1273812159c64bee9f35d9bdfa7ba34fb9e29821da932780b7fca0ff0065fe27"
+},
+{
+"file": "ctrader/long-range-edge-breakout.cs",
+"sha256": "6f568cb3ad88dd9f212d47d52f8853d11ef5a442ef939f08fdf82e40d5279cd4"
+},
+{
+"file": "ctrader/long-range-midline-trend.cs",
+"sha256": "7c374cc103961f6bf1327f57f672c19fb90f485e2077ed5a05f38cf47c0ab313"
+},
+{
+"file": "ctrader/long-wave-zero-turn.cs",
+"sha256": "ccfdbb4da90d833e94c58cea76d81a757e4812841868a7cbd00597b952d2b2ca"
+},
+{
+"file": "ctrader/major-swing-level-break.cs",
+"sha256": "12f28fcd1258b313f4e0c71fa85e934503c73afa73bcc486107b04c491d4b097"
+},
+{
+"file": "ctrader/major-trend-turn-entry.cs",
+"sha256": "7dc8e7a1483d8fcbfac0245485e14785005f55c4ffc82952569677ebb96a4c1b"
+},
+{
+"file": "ctrader/medium-trend-extreme-fade.cs",
+"sha256": "b6b79f47199a7c005f34699ad63444ceb65183236da66b529fa38c5b4d6f43cc"
+},
+{
+"file": "ctrader/mid-term-average-upcross.cs",
+"sha256": "1c218be42ed27dbdfe7257349a6920e705419f5fec9a9df0bb36dd0ab32759ec"
+},
+{
+"file": "ctrader/minor-swing-high-break.cs",
+"sha256": "1a8ed748d68168153ac577fcf41c9e8f601816c213302c625dd0e1fc10d7d370"
+},
+{
+"file": "ctrader/mixed-bar-trend-shift.cs",
+"sha256": "8a0fb1e4d8ecc5c5653a9b0b207f33a5b9d7dcf2313e375ebdd9f26fc13a771e"
+},
+{
+"file": "ctrader/momentum-burst-over-bandwidth.cs",
+"sha256": "a7c9f0326270ab2eb048dd8afb7292f39ced010cb34e78529d1277ae621fb0d6"
+},
+{
+"file": "ctrader/momentum-cross-strength-exit.cs",
+"sha256": "e07247f02929d35d1ed9af10d8a5aafd846265f09acf7b75d3b316010323a924"
+},
+{
+"file": "ctrader/momentum-line-upturn.cs",
+"sha256": "0306b219c56978b293a0114af8365af910908672d41398f864be872e1993ce0a"
+},
+{
+"file": "ctrader/monday-weakness-rebound.cs",
+"sha256": "5c006bce19e7d89eb7e02ce090147bdf3134dac31a3093c8046b2c225aaef13e"
+},
+{
+"file": "ctrader/narrow-channel-push.cs",
+"sha256": "e05464b1a2ea7ad0bf72ab8af2fdfe0d3efa28b4741721b54a469515220c4430"
+},
+{
+"file": "ctrader/one-percent-channel-break.cs",
+"sha256": "d5aaaa1ec714db3d9038ff4536aa3da4a0d2877cb85071430bb61202245a54a7"
+},
+{
+"file": "ctrader/opening-price-trail-ride.cs",
+"sha256": "c42973ba52ac49e2858c83a6ced558ce6980b132829b543bebc53122eb584ec1"
+},
+{
+"file": "ctrader/ordered-averages-entry.cs",
+"sha256": "a7b5c7a0345986b54291236863ccb81447c02920f6d60223456982a2ffc0ccd5"
+},
+{
+"file": "ctrader/oscillator-upturn-fixed-exits.cs",
+"sha256": "02a48cc5803b822677d57899286f48278cf49e43820a21836c4cf2b3d6dc616f"
+},
+{
+"file": "ctrader/oscillator-zone-cycle.cs",
+"sha256": "cc2e4ab4c690dae24f1bb9055ae2d26abb96560d1fcf375d01a46924de9d233e"
+},
+{
+"file": "ctrader/out-of-the-chop.cs",
+"sha256": "e9503bf428659013118b131b2e6e83e90ec78891341891e4f87acaef1066ceec"
+},
+{
+"file": "ctrader/outside-bar-recovery.cs",
+"sha256": "0a701ddd8df1019e2b903af8d3f7defe391dc212d5aaea93f64394cde73ec450"
+},
+{
+"file": "ctrader/overheated-rally-short.cs",
+"sha256": "a9a741304ae7d1477c49c55b9dcaf84e6351d1e294963581489c7ec5889fc823"
+},
+{
+"file": "ctrader/oversold-turn-in-uptrend.cs",
+"sha256": "f446b7e7b8183144cc465db2621f6b46bedc76edcf9ea22b7dea8dc1c4c2c17b"
+},
+{
+"file": "ctrader/paired-average-flip.cs",
+"sha256": "36b25811a098cfb9960a4b3fabb74b4df65e7b750546ca156d7ea8a717294760"
+},
+{
+"file": "ctrader/panic-dip-two-bar-hold.cs",
+"sha256": "00c2029c88a429694059adbd30c258da24bb6ef8c1246579fa7c19be36713fed"
+},
+{
+"file": "ctrader/price-and-volume-rising.cs",
+"sha256": "04981487392fd24d00de4fe093f57872141f9c9e698da9468169ed209c4f0204"
+},
+{
+"file": "ctrader/price-gap-zone-breakout.cs",
+"sha256": "6dc17548ab321f6b91e57b262c1baf1afc12204f0130d37afeedaac3108a7587"
+},
+{
+"file": "ctrader/price-speed-band-fade.cs",
+"sha256": "c11d043dcff7ba5de09cec534d0e7f26b04b1ff9d5d779765fa2e600a7fd259c"
+},
+{
+"file": "ctrader/projected-cross-entry.cs",
+"sha256": "31b2733dd88a895f7866e53a5ce17134da553ceca94cd184e2269b3be1b56874"
+},
+{
+"file": "ctrader/quick-average-lift.cs",
+"sha256": "81272e5bf96efa3b73d668d47914d55d431acfe361407ce3ce13b0b93dcb9636"
+},
+{
+"file": "ctrader/quick-drop-rebound.cs",
+"sha256": "ae1138b927d63021d4365154e17e8c4d401dbc5ffb508e13b326eea950bdf934"
+},
+{
+"file": "ctrader/quick-oversold-trend-dip.cs",
+"sha256": "1568bad4c8e0a9cccd40b1e949790c99bb52cf30a190696417c6dc95bc40291d"
+},
+{
+"file": "ctrader/quick-smoothed-average-cross.cs",
+"sha256": "dfe15f911721c88a6bfcd3a82a59498aff873dc36437c40192bc190d69e8978a"
+},
+{
+"file": "ctrader/quiet-market-strength-burst.cs",
+"sha256": "09a2f8399ba81285f51afb8440d5386838ab118d4ce6a481af40cac2cd9d460d"
+},
+{
+"file": "ctrader/quiet-range-upturn.cs",
+"sha256": "33befdc664f6eae25190e1f2bb28b0543f701052b22d9890a555449c76ec2e97"
+},
+{
+"file": "ctrader/quiet-volume-twelve-bar-low.cs",
+"sha256": "d92777330023317f92d7f4a0e002791e23c01acd3b76c5ed64dca82d006138f8"
+},
+{
+"file": "ctrader/range-escape-fade.cs",
+"sha256": "522c192d0c190ba1e8a1cf022ed70ee51371214dbf0d68419c894870f074c552"
+},
+{
+"file": "ctrader/range-market-band-swing.cs",
+"sha256": "47b8971631249a3ddea1fb53d2729e5f201e4ade0a26d041e5359014621378cf"
+},
+{
+"file": "ctrader/recent-floor-bounce.cs",
+"sha256": "f8ae142a2c4cd3f1b557ba227ccb97c75c8379cf4d61f9e2bc312ceb3a598157"
+},
+{
+"file": "ctrader/recovering-momentum-in-trend.cs",
+"sha256": "925449f48a264cbf33d0e695bbb50e2056680e11b190b93490375ac71f120985"
+},
+{
+"file": "ctrader/red-candle-snapback.cs",
+"sha256": "c50a9f40f6080c3efff2076b8b6150019344fabe74616089ae586bd95e91ad3f"
+},
+{
+"file": "ctrader/regression-gap-trend-entry.cs",
+"sha256": "13ba0fcb380cbdbdd99f83a6a7aec84c9d659cf59672100bcf1dd4f897a58ba2"
+},
+{
+"file": "ctrader/regression-over-past-range.cs",
+"sha256": "35fbb769f509bee497f6cb8d4d575b9a3ccfd29beff03a22afeeaf9548dfb0f3"
+},
+{
+"file": "ctrader/repeat-oversold-entry.cs",
+"sha256": "ce91b24eacb8fe4f9c9b9309c37e1c882e5b2be5ff43a0ac636632bbd04bfac4"
+},
+{
+"file": "ctrader/reversal-plus-range-break.cs",
+"sha256": "92563969c8bf1006c39aeb63005610833aa1b97f76b2bf18530100ce15cc3501"
+},
+{
+"file": "ctrader/reversal-plus-trend-strength.cs",
+"sha256": "92ec3d1cd094a1e2ef945d981758f80c8128b32e543af393524d54144aad129a"
+},
+{
+"file": "ctrader/rising-floor-trend-entry.cs",
+"sha256": "00e39ed9ad398b86651c2c3a5963bcf72dd4b52739435741ec22da58697c707e"
+},
+{
+"file": "ctrader/second-order-momentum-turn.cs",
+"sha256": "987bebb3cef704af6d83f482bfdf8b0465c5865f74ce2cbd3c14009506da9f84"
+},
+{
+"file": "ctrader/short-window-extreme-cross.cs",
+"sha256": "bf60ae78a57cc306faf65311396a4966815d746c02b48f796982882616832f49"
+},
+{
+"file": "ctrader/simple-average-ride.cs",
+"sha256": "06b6fcc5f46421162fa8ca40bf41ba351abc29d8bd02624f83ad52da5ab47bc0"
+},
+{
+"file": "ctrader/sliding-strength-rebound.cs",
+"sha256": "f8b53c8fc98dfdf3893c99654792247e126a19bbc5d098763c43cae0a4035d09"
+},
+{
+"file": "ctrader/slope-direction-follow.cs",
+"sha256": "8efe7f0ab6aa64b186429bf970525ac17dde5af24edbf86b7c1e1b9e0cfbc77f"
+},
+{
+"file": "ctrader/slow-candle-trend-rider.cs",
+"sha256": "3b4c965a06395c15867e3490343281cadca39ba1e8d01a84134346049ce06ec2"
+},
+{
+"file": "ctrader/small-gain-dip-trade.cs",
+"sha256": "cc064922d06b08a851c8c586ebf48fe27a1e9f464411f9e9b23e68b8cccd3203"
+},
+{
+"file": "ctrader/small-upturn-below-average.cs",
+"sha256": "036d84c0773b31241ad62aa1a7464b5d4856272e8a9f9d5f82a2ec4eb5aaa87c"
+},
+{
+"file": "ctrader/smooth-path-trend-entry.cs",
+"sha256": "e67b2a39abac9dbe43a8e7b711d9df59e5284e9c92cc7fb182dc6f628cecdae0"
+},
+{
+"file": "ctrader/smoothed-extremes-reversion.cs",
+"sha256": "e6f25bbbac61aec954354f83817158299f76af5f00441e439b0b78a96e9f38c6"
+},
+{
+"file": "ctrader/stacked-trend-confirmation.cs",
+"sha256": "ede485e626d61dd85977e6e7db3a75bfe08d5ada72b9cd9e92c89a316a117361"
+},
+{
+"file": "ctrader/stacked-trend-green-bar.cs",
+"sha256": "b38a6d23b883d8cd4e5f339e37d17d423b390b9074af77c09afdf5e1c794ffc0"
+},
+{
+"file": "ctrader/stair-step-decline-bounce.cs",
+"sha256": "394b9527643de1c23ca72f181faa40fe7df5ee0c0efd29c5364f8c221f0b72f9"
+},
+{
+"file": "ctrader/stepped-oscillator-cross.cs",
+"sha256": "378bfea6f2a29eefb95571a20c60e81c19cd33255fe98f308c84568f0bdf7141"
+},
+{
+"file": "ctrader/stepping-range-levels.cs",
+"sha256": "b56d76240df8af9180a921c37013ef8e874c705630ee5db5f97bbfda2c6d147d"
+},
+{
+"file": "ctrader/strength-checked-trend-cross.cs",
+"sha256": "c9de9277bbc062e35fa6e8caf1109c369cd5668e223b5dcfd247cb6e49556a73"
+},
+{
+"file": "ctrader/strength-line-trend-entry.cs",
+"sha256": "afb0be3cb23d72e18040d00cb239bc88bc1a26edf19a346a05f845d39fe4c9dc"
+},
+{
+"file": "ctrader/strong-reading-breakaway.cs",
+"sha256": "6fc0f6ef85d6f5e3395769030b7eb689d6829b4a193c1a5bc104ae53232496fa"
+},
+{
+"file": "ctrader/swing-point-trend-entry.cs",
+"sha256": "7c04ddf7082735b6172e132a6a1769a3209e9808a165d941ced54232652c4567"
+},
+{
+"file": "ctrader/synchronized-cross-entry.cs",
+"sha256": "3601603da0c712f296059c444b7a4e6136f2d541c62c5514d0c322de7b68d695"
+},
+{
+"file": "ctrader/three-speed-strength-vote.cs",
+"sha256": "14173e884d3af30f51ba19e2134185743d4edc1d97ffb1547489f34bfe3192a7"
+},
+{
+"file": "ctrader/three-step-weakness-buy.cs",
+"sha256": "3bfebd08e6ab8878b51680ac6ddf97f5a614e41aa936fda46375cf10ac81817b"
+},
+{
+"file": "ctrader/trend-side-extreme-fade.cs",
+"sha256": "ebd50ade58716e9bbfc4182926ce5ea91fc25527c83d258c813bf26865617082"
+},
+{
+"file": "ctrader/triple-average-alignment.cs",
+"sha256": "97400bc17646dc6b67a2851eb2b399413e64cae8a6ed74a767c43307465d6688"
+},
+{
+"file": "ctrader/triple-average-breakaway.cs",
+"sha256": "3b4272c633a8f13147320bf85bf6085b3e7db86bad6fb00b2f0dae5fc03a4cfc"
+},
+{
+"file": "ctrader/triple-momentum-agreement.cs",
+"sha256": "81fb8c4778f101bf66562815fd59e813ec639b4320b140c4197d370aa64b8100"
+},
+{
+"file": "ctrader/triple-smoothed-momentum-entry.cs",
+"sha256": "642e0835fdce1f4c89022877ddeb539141a2e981029d79ed78a334ceb311e8db"
+},
+{
+"file": "ctrader/triple-trigger-volume-surge.cs",
+"sha256": "c450f8eab3d2753c8800c1b8807480246c1fac1e3029276f16f906bef1bff69e"
+},
+{
+"file": "ctrader/two-bar-range-bottom-buy.cs",
+"sha256": "ce1ae91be0458a3debd564d779ef5abe2dc8f12951796873b95cee61d22a2005"
+},
+{
+"file": "ctrader/upper-range-breakout.cs",
+"sha256": "5d1db027fe47750ae9cb1c8c3891374104f8c6271f6785f0999cd29fd2df9037"
+},
+{
+"file": "ctrader/upper-zone-momentum-hold.cs",
+"sha256": "892ffa1a0fa6dedb4d27d88b1655f32097e4b3c914e0586502f0f39e1ddf709a"
+},
+{
+"file": "ctrader/uptrend-band-floor-buy.cs",
+"sha256": "c394121d4ca22e41b35cbe76e07a46a4758c1f4013c494c544b17fd5e8be95f1"
+},
+{
+"file": "ctrader/uptrend-lower-rail-buy.cs",
+"sha256": "76da256cdaaca2cd2ad7145d938d44cb622e1e6d3e4275d631fe0952c7e686ad"
+},
+{
+"file": "ctrader/uptrend-red-bar-entry.cs",
+"sha256": "94f276eedc28c3527f0f503014c6169c0cd247491f61b601f20e6dc0f0c5e740"
+},
+{
+"file": "ctrader/very-long-fitted-channel.cs",
+"sha256": "fc3cb94e7ace8987d75778607f26049dba09555b404885a9a7dd8df7c2d2fb62"
+},
+{
+"file": "ctrader/very-long-trend-dip.cs",
+"sha256": "f93218d2837bce026603d3a6d3ceb8afd9896e641c25710485d4e2588adb33d1"
+},
+{
+"file": "ctrader/volatility-floor-trend-ride.cs",
+"sha256": "fd9ad554c0a7b12628c87fdde6ad6eb9521387c6a684be982da3a304c1a72aca"
+},
+{
+"file": "ctrader/volatility-release-entry.cs",
+"sha256": "8d9573aa39444e055a717b9bf1f83909e1baae38469687e59968d936237394fe"
+},
+{
+"file": "ctrader/volatility-step-breakout.cs",
+"sha256": "b964d6934e7711a81da1fea7dd04f2714c9b589291ae483e0f762eda6f50a351"
+},
+{
+"file": "ctrader/volume-flow-pivot-cross.cs",
+"sha256": "d202f7fe8b8f841d062225f78544940df95d39bd2495fd9052f9740c31573899"
+},
+{
+"file": "ctrader/wave-oscillator-low-cross.cs",
+"sha256": "d6a3b7adcb07c8f9a40b0dee6eb708159d6c552e29b983fc7cc1fe75a0746e6a"
+},
+{
+"file": "ctrader/weak-close-recovery.cs",
+"sha256": "56cc83d74dd754c78b552f266bd28b2f4b30574c2c8d16734e3266cc78aeb03a"
+},
+{
+"file": "ctrader/weighted-band-trend-dip.cs",
+"sha256": "22261529cd69e34853d2fd51fcaf3bd03ba817903adeeb6ffbc5fefc5bd0261a"
+},
+{
+"file": "ctrader/weighted-band-trend-flip.cs",
+"sha256": "d29ad465f299b7675b55adf47608ac4597c2e2e5b8aa313e90ee9d7f90b6fc3d"
+},
+{
+"file": "ctrader/wick-spike-entry.cs",
+"sha256": "afe3e29f2617e19b3e412ced5ad2e3191017a1e07b6612c41859facf70e28a28"
+},
+{
+"file": "ctrader/wide-bar-momentum-follow.cs",
+"sha256": "b91c372bc62be64931945e60f9fe9d518f3eac5507946d3e4fab7a618aeda278"
+},
+{
+"file": "ctrader/wide-target-trend-cross.cs",
+"sha256": "e8b67158130ae3f6b1e018cb1bceeeaccc09a6fd596fca049c074004fc38fa1d"
+},
+{
+"file": "ctrader/widening-gap-momentum.cs",
+"sha256": "06c59251fcca4667f0d4dcd24c48f5a83c65b32cf96d18d3dd645a3c4896c1fc"
+},
+{
+"file": "mt5/above-the-cloud-entry.mq5",
+"sha256": "e1e0686fdc22ac5a77eb24c90b5c0ac68519cddc1593634fd4620d3209105919"
+},
+{
+"file": "mt5/accelerated-oscillator-trend-buy.mq5",
+"sha256": "1cce6811f7a08cd8bc69d17deaa6342706c854ce6b2087b31f798ed22a41b2db"
+},
+{
+"file": "mt5/accumulation-band-rebound.mq5",
+"sha256": "27581cce40101a180f06e7c8a3862aee8a23f9dbbf4455e5086c3aefcc5cddf6"
+},
+{
+"file": "mt5/adaptive-support-trail.mq5",
+"sha256": "c19bef4b02de16028e25b0ec2c1d01165da2003d1076557c06eb037c7265860a"
+},
+{
+"file": "mt5/aligned-momentum-trend-entry.mq5",
+"sha256": "78d99d61b37f7f8b3afa45bc44674354d9b88005258aa08b8984620c0c147a0e"
+},
+{
+"file": "mt5/alternating-swing-signals.mq5",
+"sha256": "f818cd286e8b0ac71d68bbb08e2da992e93476e166fce5851dc9a323717a3e55"
+},
+{
+"file": "mt5/average-band-escape.mq5",
+"sha256": "2f202a0e939b49a6446f88c5da5f9088cf68f1d766eb9936e1ab522164b371a0"
+},
+{
+"file": "mt5/average-gap-threshold-flip.mq5",
+"sha256": "9974fa7f03ddbd965634bbd094f419a528e1d0d90b06c3aab69d452800ae2c26"
+},
+{
+"file": "mt5/averaged-candle-fade.mq5",
+"sha256": "bacda581157dfd99005552c40d563ffafae7d24b2225b1745fe9494e7e96edb9"
+},
+{
+"file": "mt5/band-edge-day-reversal.mq5",
+"sha256": "1128688a3db331efed9372767b3a65bd2f04ad8b74eb732c6b558f9fcb2117d8"
+},
+{
+"file": "mt5/band-or-strength-dip.mq5",
+"sha256": "adb65af2c17451780d56f3458db7d15f205dc74cc27dc88137507d12a53629c0"
+},
+{
+"file": "mt5/band-re-entry-swing.mq5",
+"sha256": "b741fd2dece79fa5a5b91d23a4d81ecb55cbbc31637c644d79033cee02de42ac"
+},
+{
+"file": "mt5/band-touch-early-turn.mq5",
+"sha256": "8924a1cfd4349917d3862bfff4a9311275db27f92deeb133711f2aa6ceaeb65f"
+},
+{
+"file": "mt5/below-average-weakness-buy.mq5",
+"sha256": "e6bd52985b81ee170a7293fb5c19ed1510b43df90912a2fac6f9a6ecdba5f737"
+},
+{
+"file": "mt5/between-averages-upturn.mq5",
+"sha256": "733595a23514cc1be2b1354f6c4aff725944223d00f8a5d83c9ceff41d48b8bc"
+},
+{
+"file": "mt5/blended-trend-band-break.mq5",
+"sha256": "2a8d63ed0a0d6a9869e63df6ea3e3f90f77acfe0261a2f493e78b2437959a3cd"
+},
+{
+"file": "mt5/bottom-of-bar-buy.mq5",
+"sha256": "04507543e4ba8000391bd9a8f325f8f75a5a8ce1a8092e2be427c8a8bcc8fbb1"
+},
+{
+"file": "mt5/brief-dip-in-advance.mq5",
+"sha256": "19afc2dd5587cdc812f0b205ed24bcbf3ea8a48ec5aaeeda7e50d367854bb910"
+},
+{
+"file": "mt5/brief-retreat-trend-entry.mq5",
+"sha256": "484b1038006181154d1eac28e85197c70973d8a815145f81407be1dbc0afb4cf"
+},
+{
+"file": "mt5/brief-weakness-trend-buy.mq5",
+"sha256": "a84fab9e981d972fa42cbef5d7ec113911f61819ef70947eadad0202cd62b2f2"
+},
+{
+"file": "mt5/broken-pin-bar-trade.mq5",
+"sha256": "ecc128628edb7a279e5c4d3de15af7de806ed0ae027778f1d6d7096b391b354a"
+},
+{
+"file": "mt5/buyer-strength-combo.mq5",
+"sha256": "76470957e3c7aa9e85377faaff6da65deba7adc805c4dbbe31514c1e5f89591d"
+},
+{
+"file": "mt5/buyer-volume-breakout.mq5",
+"sha256": "1fe4786f97b4780e67b4bbb478bdbea3923918fb4d9fea01dd9880d43626436f"
+},
+{
+"file": "mt5/calm-rising-trend-entry.mq5",
+"sha256": "edf07db594e5a510b3da65cbc975521dae130acd4db726bc189adbfa9eb5a8fa"
+},
+{
+"file": "mt5/capitulation-volume-turn.mq5",
+"sha256": "a1945b8f9d361cd16a01283198692aa9bea4e94196ceacac6b9e632e5b2297cc"
+},
+{
+"file": "mt5/clean-advance-streak.mq5",
+"sha256": "8be57b792704dc1deee58d8e426e4dfd32fb6cafc4a4c79054ebe2699ff61927"
+},
+{
+"file": "mt5/composite-oscillator-step-cross.mq5",
+"sha256": "2f9ae3d8250f676873d2babedb221213f5aa82031071766b56ba2820b445b2d4"
+},
+{
+"file": "mt5/consolidation-box-break.mq5",
+"sha256": "48ba168f19862146b17efdf7ffba1b559440599b0b9b27adaa4f2e90e6214086"
+},
+{
+"file": "mt5/contrarian-cross-quick-target.mq5",
+"sha256": "af7d3883d565d176c3d46210274c8b2b6d451496ba12f30e1c785ab9a0021e9d"
+},
+{
+"file": "mt5/cooling-strength-entry.mq5",
+"sha256": "cab91365ff2d8d8b2040dab7b5b576654e59e7c8467f24576f5cd1526d63d452"
+},
+{
+"file": "mt5/cross-then-three-up-bars.mq5",
+"sha256": "a778806b7b1ba9bbf86ffe4357f07ac2985000c388ad0e47ff778984686f8901"
+},
+{
+"file": "mt5/deep-cycle-low-turn.mq5",
+"sha256": "8aae5f88b7287d4e3d46ce59d1754bdcb7aa40dbfc8d6a8c97b106b51d72b9da"
+},
+{
+"file": "mt5/deep-dip-momentum-flip.mq5",
+"sha256": "21569809276869b583462616dd8b21270858ede2a36849338b1f5e5dd73243d2"
+},
+{
+"file": "mt5/deep-drawdown-buy.mq5",
+"sha256": "31fe5a0494b523e8e39f5f564203b9ce8147ddcb03f320c0a9c86bf0494a30d1"
+},
+{
+"file": "mt5/deep-extreme-trend-fade.mq5",
+"sha256": "69273b4a394a528613bd51b0b8c56257fcb622e116df70fce8e89788b1f7378d"
+},
+{
+"file": "mt5/deep-momentum-trough-buy.mq5",
+"sha256": "c011477c8b8f6154a4c4599335b4a341fa6f421e45c0bfc5af13a896cb0d2d40"
+},
+{
+"file": "mt5/dip-to-prior-peak.mq5",
+"sha256": "7bbac06fab987c93795398aa0e284e1727c6c8e2438c93eddf758ba746235212"
+},
+{
+"file": "mt5/directional-dip-cross.mq5",
+"sha256": "723f1d156b580a5d51879c70a5a9f1f27cbff45df38aa9ede5f2d5bc6c325c5c"
+},
+{
+"file": "mt5/directional-state-change.mq5",
+"sha256": "e897884e4594698ba5c22c9a39a7f4f9a1d0619dd1c113ae40b3f1a7d68f6d7e"
+},
+{
+"file": "mt5/discount-band-bounce.mq5",
+"sha256": "32409d40689f0d2a7b44beda6c6a8846e6b4449803c7c17d064d28edcc1228e7"
+},
+{
+"file": "mt5/double-signal-reversal.mq5",
+"sha256": "5e13a53f460b70c8f468543ec5a452ff0890f7116bccc5c9374711ae1ad4c8bf"
+},
+{
+"file": "mt5/downtrend-rally-fade.mq5",
+"sha256": "f546246fcbbf314d8b2af7fd3e3e37faead0acb4890fb172668b1a1b2543e87d"
+},
+{
+"file": "mt5/dual-average-reclaim.mq5",
+"sha256": "9edaa2a8c1a8bbad7e9c31667e215d6610b95a0d7309920b5433b529e04d5c3d"
+},
+{
+"file": "mt5/expanding-band-momentum.mq5",
+"sha256": "df630d871c5c26832c0b2fbbda4adff5cf693340958cb03f2aeabaa2c197bf6b"
+},
+{
+"file": "mt5/fading-weakness-entry.mq5",
+"sha256": "c77fb9c49f1fe55c78653a8f8f14b2d59e4f6618018c511f9923dd944d36cc87"
+},
+{
+"file": "mt5/fast-line-between-bands.mq5",
+"sha256": "269b8782c8820c9391365a29ec182b3e9b62bd32a1721e3f99696fea9d5e9a7a"
+},
+{
+"file": "mt5/fast-strength-recovery.mq5",
+"sha256": "4cad2dcaeca456b6294e585debbe898b2da37de22e3fa10f27cb7d6fd66bba58"
+},
+{
+"file": "mt5/fast-strength-state-swing.mq5",
+"sha256": "de1d28bf02b44b36910bd557219a26ef69fe0c68b552fa059d14c907857da1c7"
+},
+{
+"file": "mt5/filtered-cycle-oscillator.mq5",
+"sha256": "3eaac77cb3ef90cb6e3d2af3043ccf5d7b97b800d49d03d5972e91ae0e63b1fa"
+},
+{
+"file": "mt5/first-dip-after-long-run.mq5",
+"sha256": "bba5e31ea14fb4f2047b41941c0cc1f6061bd69fb03baa5256059a6d99940525"
+},
+{
+"file": "mt5/fitted-high-line-break.mq5",
+"sha256": "2e290aa3d6c462e301aef837fd6924212d34ff20191b0ec3ad805d00c649ed06"
+},
+{
+"file": "mt5/five-bar-range-oscillator.mq5",
+"sha256": "85520d8fdcc104eb7b291d7a6f3ca67020372cacf17c5fc2d094c037ed8e46b0"
+},
+{
+"file": "mt5/fresh-cloud-cross-entry.mq5",
+"sha256": "9f55d626c67757ed015d65b07d39580abb8f7d704e963a9d656413821c38b275"
+},
+{
+"file": "mt5/fresh-low-in-uptrend.mq5",
+"sha256": "acaa67d082ef52392ecc6d5d40240648b77564c89ca26e8b6f7cda164e3ab665"
+},
+{
+"file": "mt5/full-cloud-traverse.mq5",
+"sha256": "094a43fc85208f35b12ea8157206d878cd2075685bad62617f4baade49003bb8"
+},
+{
+"file": "mt5/high-filter-momentum-hold.mq5",
+"sha256": "47dde26a4684fcecbc097704b5758500542159957b643673a674c05869e8ae0c"
+},
+{
+"file": "mt5/higher-open-timed-hold.mq5",
+"sha256": "b53f1b0908754ed40ba345d07d33d77072c0057807684b59622da8647b66b879"
+},
+{
+"file": "mt5/hot-strength-momentum-ride.mq5",
+"sha256": "4c7ef997fca4f1817084bc4781d6c588b2b9b335e215a90532b0e28ba7e27f6b"
+},
+{
+"file": "mt5/kernel-envelope-rebound.mq5",
+"sha256": "298f4c7427b514f518010acd7b6a7239198b1397fb62687476263eb0c6504341"
+},
+{
+"file": "mt5/lasting-trend-quick-dip.mq5",
+"sha256": "a2e77e1dde5eeda632990f28e452357c86f9e1095f593b32cde84f67a4b91b3a"
+},
+{
+"file": "mt5/lasting-trend-retrace-buy.mq5",
+"sha256": "7528bb7075663b4061ce611514dedd1518645ad13031314fca489ae16cc7e861"
+},
+{
+"file": "mt5/layered-oversold-momentum.mq5",
+"sha256": "8767b73eb387d656ac2c20c9b12f69e514c7f47bbd9c727ebab751da229a1dd7"
+},
+{
+"file": "mt5/leaving-the-low-zone.mq5",
+"sha256": "ff91e7b378870120b64ecc31700af90512cf9f598c364af06bcf8ccf24af8f4b"
+},
+{
+"file": "mt5/local-low-band-rebound.mq5",
+"sha256": "4014a25df5491bc719b543c581c524e9621b0f97ddcfd29d3b9fc3ff41e280ce"
+},
+{
+"file": "mt5/long-cycle-correction-entry.mq5",
+"sha256": "6d2fa103fb73f087b631893d9973b3968739879142f72dc55dfa8534e47dd827"
+},
+{
+"file": "mt5/long-horizon-trend-surge.mq5",
+"sha256": "c28e0881080088064d7c9c74284ae9ce9e70831eec63b43859a95f9f77faf957"
+},
+{
+"file": "mt5/long-range-edge-breakout.mq5",
+"sha256": "0881e9e20c429a22814b5494eb3e8b6a3e8ffe1ceb41414e10acbbdb4fec036f"
+},
+{
+"file": "mt5/long-range-midline-trend.mq5",
+"sha256": "8567eb6cd058dc7cd08422c339041f2cd43293cd0210b3566a5057fff92c3e67"
+},
+{
+"file": "mt5/long-wave-zero-turn.mq5",
+"sha256": "593d7b60622689a7675002a02d724b1e16ddb808694e1a0dca0ba78a855d7229"
+},
+{
+"file": "mt5/major-swing-level-break.mq5",
+"sha256": "e09a05ba901b988c63a5fa062d4bd987dabdfb56b14b15bda41c3eca3bcc7aa8"
+},
+{
+"file": "mt5/major-trend-turn-entry.mq5",
+"sha256": "0f63565ba930085a3e12b8efb448b4f7092d13662ec53985a8e5c6b9e48c95ae"
+},
+{
+"file": "mt5/medium-trend-extreme-fade.mq5",
+"sha256": "c45d0d618cae70001c1990776fd3192d4f808496f80a07285e205c52127360c3"
+},
+{
+"file": "mt5/mid-term-average-upcross.mq5",
+"sha256": "ef96a821b42b614d22c135a797de971b7ee7a1a3ec8d253dedb8bf699a484e4a"
+},
+{
+"file": "mt5/minor-swing-high-break.mq5",
+"sha256": "65f34315e5a40ffba80208f6467e03a4d993cd27df2afc5ddd66a77ac48db463"
+},
+{
+"file": "mt5/mixed-bar-trend-shift.mq5",
+"sha256": "fa706e67d886cc3af0ce1d6f4e724224a44610b1057e6271555e900e7002a988"
+},
+{
+"file": "mt5/momentum-burst-over-bandwidth.mq5",
+"sha256": "ec0ccb5183210077cd15e83cef7dfedb814061a902370cd6b4bfcf6b560e2005"
+},
+{
+"file": "mt5/momentum-cross-strength-exit.mq5",
+"sha256": "2057b3d01f1b080a866e481eb4e97416963330e8db79f1330a3f3c6ba823fc52"
+},
+{
+"file": "mt5/momentum-line-upturn.mq5",
+"sha256": "b8839064400b3730ba52922ec92b4194a2c98f0ce06a5849c63cbee6cb7dbb35"
+},
+{
+"file": "mt5/monday-weakness-rebound.mq5",
+"sha256": "37b8039109b5d61fe90aefa6191012d29c0f60e7e914ed355fa2ba08351016dd"
+},
+{
+"file": "mt5/narrow-channel-push.mq5",
+"sha256": "53b1dfe38c4adf0193841db53752704034881b877ab84c3ab8d22341ae97d979"
+},
+{
+"file": "mt5/one-percent-channel-break.mq5",
+"sha256": "83ccc0aa657a2965b51225645487cb64bdb3d5d6f6b116e6c40a268c0aa02cbc"
+},
+{
+"file": "mt5/opening-price-trail-ride.mq5",
+"sha256": "50975b3a045eb684775edebf3b5f972d5228156f88b0b58360581be3fb038b3b"
+},
+{
+"file": "mt5/ordered-averages-entry.mq5",
+"sha256": "5bc3b0e0c9d164a9bd64479be73a7fbe54751a5ee824b59f298b97b669b87d01"
+},
+{
+"file": "mt5/oscillator-upturn-fixed-exits.mq5",
+"sha256": "4b469b99c8fa2e2b52bdafc8ffc744e23abc87add1c4aca72aeede0eb762a87a"
+},
+{
+"file": "mt5/oscillator-zone-cycle.mq5",
+"sha256": "93aa8fc8503c3ce473a73cd176f659e1d35ce18a0bb280a194531444ebac742a"
+},
+{
+"file": "mt5/out-of-the-chop.mq5",
+"sha256": "1e83b34205b1298c5c5838f4a318a5150ff7553e87cc3c6c5dd8cfdfaa84d917"
+},
+{
+"file": "mt5/outside-bar-recovery.mq5",
+"sha256": "38c7b669c6b5b74d0c07e609032fe9f2693584cb47eea701e88b0877a7b98461"
+},
+{
+"file": "mt5/overheated-rally-short.mq5",
+"sha256": "a1b34a48c047bd8eee809ebe8a858ee6d2fc2930f20b656de31f2ef5a244713d"
+},
+{
+"file": "mt5/oversold-turn-in-uptrend.mq5",
+"sha256": "7347c60b47778bb655b4f804bf3a1657ac2e4e30cceb530e33072aa852fceb2e"
+},
+{
+"file": "mt5/paired-average-flip.mq5",
+"sha256": "c456a8a0ac54cc933b913f78390c542bd073f503e227dc7eae58ffb869fc0a7b"
+},
+{
+"file": "mt5/panic-dip-two-bar-hold.mq5",
+"sha256": "2fe0f9237bd2a8ccc0ba6412135278736d9262b36723d4d7f66c9dc6f5571cdc"
+},
+{
+"file": "mt5/price-and-volume-rising.mq5",
+"sha256": "89999f4a4ff1aa9ba12ca8127f7fe1dfce49a50305ec978ab20c2b5c35d81d48"
+},
+{
+"file": "mt5/price-gap-zone-breakout.mq5",
+"sha256": "42268337c3e9eab24bed40597ffa8c571cadebb3407b808bf77019a9eb0cb053"
+},
+{
+"file": "mt5/price-speed-band-fade.mq5",
+"sha256": "c33e5d0173750533be4f6037995b85fa6e69553b0148e216666996c705b2e50e"
+},
+{
+"file": "mt5/projected-cross-entry.mq5",
+"sha256": "43ddca93eece2c0069a8da419eb4b1b268d46195304182cd5b6b18d84a0891cc"
+},
+{
+"file": "mt5/quick-average-lift.mq5",
+"sha256": "576edcdddbb9d6c18f8d19616d08a0dc8563156958728fb02fa61c66f874c245"
+},
+{
+"file": "mt5/quick-drop-rebound.mq5",
+"sha256": "5bd2ddd82a33cc87cecd760254855b5813bc22ea33e54b9cf200d6f698dac98f"
+},
+{
+"file": "mt5/quick-oversold-trend-dip.mq5",
+"sha256": "0d9a55e13ad20ba0f56f4317bbf338f264cbec696f3eb9fba8b16dc209b47324"
+},
+{
+"file": "mt5/quick-smoothed-average-cross.mq5",
+"sha256": "7f0c6eb9f20aa26fb05c4a7098e3a4170b292902b16211e1736b64f044a41fcf"
+},
+{
+"file": "mt5/quiet-market-strength-burst.mq5",
+"sha256": "e9cd44a79680a5acf51a600607b130d05a3983f68326484a0a3b5dfa6f3d53b0"
+},
+{
+"file": "mt5/quiet-range-upturn.mq5",
+"sha256": "f99ed58c467c56785495eadda5acb98a20bd741e1ef672da2d458afd925a4e71"
+},
+{
+"file": "mt5/quiet-volume-twelve-bar-low.mq5",
+"sha256": "4d77e5bef1976a01da480ad71fad89bc1f9a1fffee2d9081976ccc6bc5177918"
+},
+{
+"file": "mt5/range-escape-fade.mq5",
+"sha256": "d7edfdb19d7fbd83f905885b5cae903de5ee07d93efb420d5e01891d95e8d00f"
+},
+{
+"file": "mt5/range-market-band-swing.mq5",
+"sha256": "d9e6698dc785bb746cc8a710dea5ce625524d1fa57173aa08932662322cb1bf1"
+},
+{
+"file": "mt5/recent-floor-bounce.mq5",
+"sha256": "7c0b4a6e412cb702d8148a2b7f67010d03bcf01ce3dd600f593c638d8b065941"
+},
+{
+"file": "mt5/recovering-momentum-in-trend.mq5",
+"sha256": "228b8085dd24952b6c5e24a81610e3ccca64ae72c2e6d4f712438094e4ff6e5a"
+},
+{
+"file": "mt5/red-candle-snapback.mq5",
+"sha256": "cafce5a7ee2266af5a2c9d5b522b3386b1cdfe2b4fb5ef514998e1d02dcbf8ae"
+},
+{
+"file": "mt5/regression-gap-trend-entry.mq5",
+"sha256": "86044b90db0aa5383e84e2faf0a326ed87856612a686b06bee195c907935de2e"
+},
+{
+"file": "mt5/regression-over-past-range.mq5",
+"sha256": "e00c94661146482482196be3f227f767fb8b5216b82a5c217f2f70e08a8f5a7b"
+},
+{
+"file": "mt5/repeat-oversold-entry.mq5",
+"sha256": "fbb539d312521389c259ebbed93a23f9abbeeb889e73508ac663e3e6e67f4fc0"
+},
+{
+"file": "mt5/reversal-plus-range-break.mq5",
+"sha256": "32b3048560852bf946e51b21a1d38e284fb9727179165be1943b63303fc50902"
+},
+{
+"file": "mt5/reversal-plus-trend-strength.mq5",
+"sha256": "1d63f59982b30f100b4ed1936eb65faf22a6c7b8266657cfb9281824be578e8c"
+},
+{
+"file": "mt5/rising-floor-trend-entry.mq5",
+"sha256": "9a3ad180385e64ccd097ac5581be5e7dc7fb1db8e90b57f06e920b1a88301837"
+},
+{
+"file": "mt5/second-order-momentum-turn.mq5",
+"sha256": "f106eeda69b13fddc38d92ea96042008a82ffcea427660b5997c4a372d643c8e"
+},
+{
+"file": "mt5/short-window-extreme-cross.mq5",
+"sha256": "12245c374657e27ed6e0025398cc28d97b05ded8957ea54cbe71cf9c0c9232b0"
+},
+{
+"file": "mt5/simple-average-ride.mq5",
+"sha256": "cee2ed7b3667dc7b3bee3de0f4b8091222c9da17c01c3bf32dc1e88a2dad4f19"
+},
+{
+"file": "mt5/sliding-strength-rebound.mq5",
+"sha256": "504970e2e3a6ba82e9d70ccf12098c26818b6ad657c6549be88dfe545e8359b6"
+},
+{
+"file": "mt5/slope-direction-follow.mq5",
+"sha256": "090abb2056377e06823fa5958c0d334886efaa6371e43923e78774a31a6e41ed"
+},
+{
+"file": "mt5/slow-candle-trend-rider.mq5",
+"sha256": "bfadbb160dcab0c5fc9222fb1a62efa59987033a4cceb8269261148fc703a6f0"
+},
+{
+"file": "mt5/small-gain-dip-trade.mq5",
+"sha256": "d4d5ff4e7c1d4364a4bb284c83c19dcab293d4e12889e7ddaa834760a22658bc"
+},
+{
+"file": "mt5/small-upturn-below-average.mq5",
+"sha256": "c695e91491b054228d33f16e29bf313ae7c538109e5f847ced13bda24e644084"
+},
+{
+"file": "mt5/smooth-path-trend-entry.mq5",
+"sha256": "097b06efea8025f4069727b3108b7ef36d411f2d4bde22d21291c2681a8e0bd6"
+},
+{
+"file": "mt5/smoothed-extremes-reversion.mq5",
+"sha256": "e8fbbb0471c530e1340464569db5776aa70b1d10b4d57c64a633803a1c0019a3"
+},
+{
+"file": "mt5/stacked-trend-confirmation.mq5",
+"sha256": "2719f127316e5b9a4256d416efaa9ca10d7ac21cce6cc9ac8d677710e2a82836"
+},
+{
+"file": "mt5/stacked-trend-green-bar.mq5",
+"sha256": "8132d1dbd85fbd4014ddcaaaaef3e4e1f84f23ee7e8fc7be0d2d938a522c9027"
+},
+{
+"file": "mt5/stair-step-decline-bounce.mq5",
+"sha256": "0a32195fb3bf40c962bfd7d057d460d950d93d6345053cb9b6b89594d924833a"
+},
+{
+"file": "mt5/stepped-oscillator-cross.mq5",
+"sha256": "6bc19c4bb224562838ceba42323a949e1238c9a6b4229b3bb6fe8973b2000c90"
+},
+{
+"file": "mt5/stepping-range-levels.mq5",
+"sha256": "5486820152eba233a2899a9209806f5b50324406e133e16979ec57faf7cd5160"
+},
+{
+"file": "mt5/strength-checked-trend-cross.mq5",
+"sha256": "8e149a556345a0d24ae9ed3c0c6ae4a042f528517ea91ba92727b188fff83c66"
+},
+{
+"file": "mt5/strength-line-trend-entry.mq5",
+"sha256": "9f5f81a19984dbff01d2368805e0a5355dca3d4a3aeb3a64f07159a076a8e475"
+},
+{
+"file": "mt5/strong-reading-breakaway.mq5",
+"sha256": "b3ed2edde3940c28b9f7534f11da75cc11abb648b7abce92d7faf498e2c2682a"
+},
+{
+"file": "mt5/swing-point-trend-entry.mq5",
+"sha256": "a62af95e6d5344d95c23434512d32125545e677c3e9035829fdd4a31adfa0b7a"
+},
+{
+"file": "mt5/synchronized-cross-entry.mq5",
+"sha256": "5aa2234011410837f9e881e40400aa223e689529c0db8d00110641912c400ac8"
+},
+{
+"file": "mt5/three-speed-strength-vote.mq5",
+"sha256": "40af414dbe91d570ef851b4a8fc77a676f9c6e0f543431a258695c9337fc9aa3"
+},
+{
+"file": "mt5/three-step-weakness-buy.mq5",
+"sha256": "7202c3a59cbc9469b48c82d26c8f2f775f98e5e5fd237af71841de7a6c149350"
+},
+{
+"file": "mt5/trend-side-extreme-fade.mq5",
+"sha256": "e31119faed92b29131bf4f16e5261464f26cdef126255455bed429873a3148b7"
+},
+{
+"file": "mt5/triple-average-alignment.mq5",
+"sha256": "1d88b2cf19928eea96ff53eb9c56e7c1b7cd5e5cd10ff2b8755592396855c07f"
+},
+{
+"file": "mt5/triple-average-breakaway.mq5",
+"sha256": "e4ea14e4d68bbd2eab91b81c1ee9516e4910b5fc6e11f81e268fce7708699a31"
+},
+{
+"file": "mt5/triple-momentum-agreement.mq5",
+"sha256": "8ec4c914ce12cd1d640f8185bbf777e0d13b41362bc00f8b6476b720cd93c2ca"
+},
+{
+"file": "mt5/triple-smoothed-momentum-entry.mq5",
+"sha256": "ef6cbf6327a2daf814afaca6ce596724a71a26ce28d738f0b1280b8141e20216"
+},
+{
+"file": "mt5/triple-trigger-volume-surge.mq5",
+"sha256": "1e80d792345d2d7f8a16c6028a6a5c98bd80066a8fef5bdc72919158c86d8689"
+},
+{
+"file": "mt5/two-bar-range-bottom-buy.mq5",
+"sha256": "8079815b037b62408373f5d7f7cb409d07d3b570e09f0b9305440c12401258d6"
+},
+{
+"file": "mt5/upper-range-breakout.mq5",
+"sha256": "5f79a88798a6f89bd9c3750ad99ff1918a494dee1d29e608d54f4bc0e33ccceb"
+},
+{
+"file": "mt5/upper-zone-momentum-hold.mq5",
+"sha256": "d0d5ca75b6c96d5b46f8a08a77c6fa07cee060215af310dbe1b0f4301a02d701"
+},
+{
+"file": "mt5/uptrend-band-floor-buy.mq5",
+"sha256": "b974dbae3ca1510c9a6baba4d1917378c0fc57103d220ed0add99315eddb50eb"
+},
+{
+"file": "mt5/uptrend-lower-rail-buy.mq5",
+"sha256": "e9d2ad0c5610ad667ae63198de1447718a72a5b3a653b84f678e9ed75114b6aa"
+},
+{
+"file": "mt5/uptrend-red-bar-entry.mq5",
+"sha256": "bde0f28edfb33a45a192c09af298094e4b2a6fd6dc7c86edbc6d6b7322c4c00d"
+},
+{
+"file": "mt5/very-long-fitted-channel.mq5",
+"sha256": "66135d11b3a8b3c30a7be86b7d78f79a96bc5c0a206b3bb9414bd515ee57c678"
+},
+{
+"file": "mt5/very-long-trend-dip.mq5",
+"sha256": "aada4a87569bffe7ac896155a2ebaaa7e978f9d22a3e369ee064c2f18b221a68"
+},
+{
+"file": "mt5/volatility-floor-trend-ride.mq5",
+"sha256": "ac890de2b643e3d78354cbe73c209100e13986d555b4d7113c6d85908df90e54"
+},
+{
+"file": "mt5/volatility-release-entry.mq5",
+"sha256": "aef851327a5769eee4f33de1927cc414ef9a2b6e5d26804d7af290934015ebc0"
+},
+{
+"file": "mt5/volatility-step-breakout.mq5",
+"sha256": "a94ac45d247b8ab87834a86704eeff40ed8747864bb7c53b5eb5922d20190899"
+},
+{
+"file": "mt5/volume-flow-pivot-cross.mq5",
+"sha256": "3169163ed16cb935132b617b003daeeb200aef633bd0201783f4a590e6a02f8d"
+},
+{
+"file": "mt5/wave-oscillator-low-cross.mq5",
+"sha256": "5147b9d7be2f7f0932f2e52e8446bfb84e7e188be63211278eb29d3f04ebc5f9"
+},
+{
+"file": "mt5/weak-close-recovery.mq5",
+"sha256": "257d769d5ed8a667fabbf7e81099f6af6c34445e1806f911bd82a20b6758f01d"
+},
+{
+"file": "mt5/weighted-band-trend-dip.mq5",
+"sha256": "b46e6a97e4a65ac2177a1a1a5154864cf5ccc3b5995ddb7542abf6a73f883d9a"
+},
+{
+"file": "mt5/weighted-band-trend-flip.mq5",
+"sha256": "7ae7e5cb7a8664e2f81a1dc6c6e34374986701b9f746953646eabf5a895e7909"
+},
+{
+"file": "mt5/wick-spike-entry.mq5",
+"sha256": "9cdfe5efbe6305ab73aaa94948a4ba93990aabcbbd6cf5d35e963f7bd8681ecc"
+},
+{
+"file": "mt5/wide-bar-momentum-follow.mq5",
+"sha256": "9983f8909f71b0a3debf0a64e45738e4759f8f010b0df0b30449fc8fd91917c5"
+},
+{
+"file": "mt5/wide-target-trend-cross.mq5",
+"sha256": "e7719c3ea3c099699bd1fad67253fa4a0eb13283d8fcb19992cfbc98d19e193b"
+},
+{
+"file": "mt5/widening-gap-momentum.mq5",
+"sha256": "e36e6c70f60db6943145215caebaa0c3a2d99bb0ed32114ccbfc3872e413f957"
+},
+{
+"file": "multicharts/above-the-cloud-entry.txt",
+"sha256": "7d856936dcdd69c96353263d43e0e530a272c5ac842ae988c0538c52c3372a03"
+},
+{
+"file": "multicharts/accelerated-oscillator-trend-buy.txt",
+"sha256": "e44dc0c81446e1d74c3ce4198be473c982b906f9be57732fbf22dac5295c9103"
+},
+{
+"file": "multicharts/accumulation-band-rebound.txt",
+"sha256": "ab7ebfdb07eb8ed00bf13dcafe4577a456a6f79e93b34dad068d55410f0ccdf4"
+},
+{
+"file": "multicharts/adaptive-support-trail.txt",
+"sha256": "7a5ac6576217a102799437a92baf4d43289873c1b7aefc02af4d60d98ec0669a"
+},
+{
+"file": "multicharts/aligned-momentum-trend-entry.txt",
+"sha256": "c4e75cb9c6c17da681d3d36fd19a43a8eb545a5e095d8868aef67a8cec77acb0"
+},
+{
+"file": "multicharts/alternating-swing-signals.txt",
+"sha256": "c6fccd9bc3852499fb0f6c54d5ba8e7e2a902704e8588bf88ddd449d25e286dd"
+},
+{
+"file": "multicharts/average-band-escape.txt",
+"sha256": "1adbba851a6da8b1463b2999e62295e9d9a0f55ae657c6789d78a7db06589d1e"
+},
+{
+"file": "multicharts/average-gap-threshold-flip.txt",
+"sha256": "bc893599c447eb0aab14788d57074d1ad1bc630bf6244166bd1980ed34e1c88e"
+},
+{
+"file": "multicharts/averaged-candle-fade.txt",
+"sha256": "6735608136ddfb7b12a9f4e37a50b5c54eddc7d1a0ec3760588790c341188068"
+},
+{
+"file": "multicharts/band-edge-day-reversal.txt",
+"sha256": "095b8e55a75dadc1e0bc2cae1784a41ef84cb1cd8b1665644f2dab084b91f51f"
+},
+{
+"file": "multicharts/band-or-strength-dip.txt",
+"sha256": "1733efb90ac604c74d4c1c5b3ab153809126170b518825d5f411fa739c510ad5"
+},
+{
+"file": "multicharts/band-re-entry-swing.txt",
+"sha256": "412450b9ccd9dae54d7200ec6cffc71728797fecf77ce0f38fe46a531ae4d777"
+},
+{
+"file": "multicharts/band-touch-early-turn.txt",
+"sha256": "649e326d1563a6717202e5c1360e5981399a7801195bcf47ceba49aec4914ef2"
+},
+{
+"file": "multicharts/below-average-weakness-buy.txt",
+"sha256": "109f4d7a86be3008524c6a665bc1e1a3e5423c2a945c42180b68e0c286a7b298"
+},
+{
+"file": "multicharts/between-averages-upturn.txt",
+"sha256": "b8748bf05aa4a7bae59b9c6fa526814c8042d9afc9fed4b1cf45c916c7bf1f4b"
+},
+{
+"file": "multicharts/blended-trend-band-break.txt",
+"sha256": "16ef3dd4b67095f4e807fc5d8e12453085b824368d950b958ca8e8fcdce64866"
+},
+{
+"file": "multicharts/bottom-of-bar-buy.txt",
+"sha256": "3f2d3d189096716d1d31660e92c2f9c4b970a7a6f8d93cb889637b214c650914"
+},
+{
+"file": "multicharts/brief-dip-in-advance.txt",
+"sha256": "04ba62840489c8e3e547b0dc0c721aca4b649c6d093b9f973d7c673e70e36912"
+},
+{
+"file": "multicharts/brief-retreat-trend-entry.txt",
+"sha256": "5bb1f3685b5d5e04b62c9855b42db69aa5ed08a6cea365145bf53c61d810594f"
+},
+{
+"file": "multicharts/brief-weakness-trend-buy.txt",
+"sha256": "bf1b64e7c2bd66e573d0f4d0939de5c5c4ec598ce6d2454d09a8bbd807ecf640"
+},
+{
+"file": "multicharts/broken-pin-bar-trade.txt",
+"sha256": "a58509976c2980421729e0dc20954c2de68d8d32a20aad2a4bd58e13523d0302"
+},
+{
+"file": "multicharts/buyer-strength-combo.txt",
+"sha256": "02ae89b6dbd1426992ea6bffcde8277af5f4a2d7025b47e4b37cd0ac303b4ba2"
+},
+{
+"file": "multicharts/buyer-volume-breakout.txt",
+"sha256": "713ce0c8302b2ac3ab2268038ace5c70229464b7f6318ac1641617dde2226cb3"
+},
+{
+"file": "multicharts/calm-rising-trend-entry.txt",
+"sha256": "c04680be13313d1d011f951039f82054860bab29811e07b04baa3b7c6b82aaa3"
+},
+{
+"file": "multicharts/capitulation-volume-turn.txt",
+"sha256": "39c25eff8bdb633afb7418bb996e41cf35c28a571a87945eefbc27e1b1213908"
+},
+{
+"file": "multicharts/clean-advance-streak.txt",
+"sha256": "9ee687c18518e690a93a063ff39c6a38f6db56fa0c60064d694739276594f36a"
+},
+{
+"file": "multicharts/composite-oscillator-step-cross.txt",
+"sha256": "8997d4c07bfc766cfe1b750832856497afd726cbcae981978a8995e10caaa82e"
+},
+{
+"file": "multicharts/consolidation-box-break.txt",
+"sha256": "f8cf8ea39c3fef9158a9618b4721f5018799651be7a122d7e34dd668c50fe231"
+},
+{
+"file": "multicharts/contrarian-cross-quick-target.txt",
+"sha256": "0b5096cbbf160fe0fec5aba56e36917ade139ba0358350f9cf9a685faa40f70b"
+},
+{
+"file": "multicharts/cooling-strength-entry.txt",
+"sha256": "88a0ceff64f945a5672400320422e6c27b71360faf2cc6ad683cde2cdeff5722"
+},
+{
+"file": "multicharts/cross-then-three-up-bars.txt",
+"sha256": "01e89f16b5a37697b9458b825f68182e427982343cdc08a24ef053f588f48fe4"
+},
+{
+"file": "multicharts/deep-cycle-low-turn.txt",
+"sha256": "01e9bd67d12428e41e475e25e8ac431f165636051cdc00067ba9c61b3e0c6a23"
+},
+{
+"file": "multicharts/deep-dip-momentum-flip.txt",
+"sha256": "4243b74f9154b3de5c582c574c465294478d6fd9bd3beeeeaf202d881adf93d3"
+},
+{
+"file": "multicharts/deep-drawdown-buy.txt",
+"sha256": "12b6fa9dd6195a0112356053f34413dcf8ac8c6be301ef4e979f1e8df7126f5c"
+},
+{
+"file": "multicharts/deep-extreme-trend-fade.txt",
+"sha256": "fcd433fb21e98ccd4f111fdc7023d2d52a5357ec0d27c37ca6174947357f6c68"
+},
+{
+"file": "multicharts/deep-momentum-trough-buy.txt",
+"sha256": "c02e0c9817f69725d57209d7e3b854a0b92a550f1515d6cb8695c87d8125435f"
+},
+{
+"file": "multicharts/dip-to-prior-peak.txt",
+"sha256": "72e03fb0bb18b52045286807f7f2e46e32f5c13a75200df0c644f40cd5fe85fe"
+},
+{
+"file": "multicharts/directional-dip-cross.txt",
+"sha256": "fb871b5040044e7121e02454f6fa565a017aee3f9bbd80a75e51751c53d93631"
+},
+{
+"file": "multicharts/directional-state-change.txt",
+"sha256": "aa5b739f04964addf3b8fad407552007ffa08423440bc7c0a4f41bd78596a6fe"
+},
+{
+"file": "multicharts/discount-band-bounce.txt",
+"sha256": "299700b2dacef0ad0681a9a19e1f86dd458f8919b9f807b39adcf4fcb144884c"
+},
+{
+"file": "multicharts/double-signal-reversal.txt",
+"sha256": "b5e41227fccf82d66d7bc29ee018b1c4e93954bd99ceadb4fb092eb5792e4b15"
+},
+{
+"file": "multicharts/downtrend-rally-fade.txt",
+"sha256": "c192d813a7f4b128f2793b5cdd1771b1f85a9c4ef328edbdca241fe759f4bceb"
+},
+{
+"file": "multicharts/dual-average-reclaim.txt",
+"sha256": "d11101309881d32b58896ff8d6335f5f04e428b3b9f0e8645a1c4d1ee12bcc3c"
+},
+{
+"file": "multicharts/expanding-band-momentum.txt",
+"sha256": "0cfb23ac1a520f008875222b3b3d86bcf4282e4663a27a466445a254ca19c5ed"
+},
+{
+"file": "multicharts/fading-weakness-entry.txt",
+"sha256": "6b80c93f60247f6fb2b78f61b1d90feb82a0bc8555d781862bab0e5fdd239f75"
+},
+{
+"file": "multicharts/fast-line-between-bands.txt",
+"sha256": "582082e7071bb351aedf3e97b7884fafe473dce88c805089abc71dfbec9b3708"
+},
+{
+"file": "multicharts/fast-strength-recovery.txt",
+"sha256": "30ca8006368fe1d887c03b0a52673769241ae6e90d90e6680393f00ef94c9d3f"
+},
+{
+"file": "multicharts/fast-strength-state-swing.txt",
+"sha256": "63e61cdd9830335b006ca7983d2b4ac576e93360cd215a5f890a7159a45241c4"
+},
+{
+"file": "multicharts/filtered-cycle-oscillator.txt",
+"sha256": "442866e0c6b6520618c23f0747b0391265781ecf891d118237db8c35119acca3"
+},
+{
+"file": "multicharts/first-dip-after-long-run.txt",
+"sha256": "f7eb611a862a05996b06b90c82d84c45898806553e1724aafc61789783f6888a"
+},
+{
+"file": "multicharts/fitted-high-line-break.txt",
+"sha256": "46db790b8668f8f9954463835ad50b49e28a1a0867935078f3f36a3e44ca7ccf"
+},
+{
+"file": "multicharts/five-bar-range-oscillator.txt",
+"sha256": "e4647ad003d6aaf5bd563ad6e55bc9155126a6634eeca9e65e49f58ba36f61a2"
+},
+{
+"file": "multicharts/fresh-cloud-cross-entry.txt",
+"sha256": "11ab4ac91a60bfdf606f0d9151e648ff315952d0a75db17835cafc0bd78d128e"
+},
+{
+"file": "multicharts/fresh-low-in-uptrend.txt",
+"sha256": "c3a7b28c1f5ef9c865d235889c083576585e6b23f03db4902a0f33ede79e3faa"
+},
+{
+"file": "multicharts/full-cloud-traverse.txt",
+"sha256": "a61991d227a92ca516f137cffb9f4519734427f752998dc060ae641dbe94922a"
+},
+{
+"file": "multicharts/high-filter-momentum-hold.txt",
+"sha256": "f9118a33d5dc0155179e9a29a85238dc0b17f985d2135407dafee1f658b29177"
+},
+{
+"file": "multicharts/higher-open-timed-hold.txt",
+"sha256": "1eb4dbdab00596815f4c11896ab1cf2d1f06633c0eb42c4912a08eb708503032"
+},
+{
+"file": "multicharts/hot-strength-momentum-ride.txt",
+"sha256": "bbe598eac06c6fb516db1bab3024ec8967ab051c50d943bcef063db11b11c7ef"
+},
+{
+"file": "multicharts/kernel-envelope-rebound.txt",
+"sha256": "15240f18b07fa00c05bba42f6baed410283fe49830bcbc5847b3ccf47956b800"
+},
+{
+"file": "multicharts/lasting-trend-quick-dip.txt",
+"sha256": "531a541e0fca4b82630f501331ce78180772052669608a6a30ad7569de2e9e1e"
+},
+{
+"file": "multicharts/lasting-trend-retrace-buy.txt",
+"sha256": "0e0f7aacb83dbcaa410e6a15a528360bd394816a1a7a169be53f34e1f8607ae4"
+},
+{
+"file": "multicharts/layered-oversold-momentum.txt",
+"sha256": "f174878c40624b6737583b7bbc5d1077b15b35b86d41aae63b83143937aaf381"
+},
+{
+"file": "multicharts/leaving-the-low-zone.txt",
+"sha256": "cc6d2c3cf2828620f6eea3703203c92ccbcc1a387821511ba9e2d48168a22ff1"
+},
+{
+"file": "multicharts/local-low-band-rebound.txt",
+"sha256": "d4d103e20fd9ff342a07dc5bf7c2a2b3447bb77fe54f5231088d4a44792d7ca7"
+},
+{
+"file": "multicharts/long-cycle-correction-entry.txt",
+"sha256": "7ec43b28b48c9a43066d571c1ac0c7db3f8cca0f73fe38060bd467d3a0414fee"
+},
+{
+"file": "multicharts/long-horizon-trend-surge.txt",
+"sha256": "e4a770e56245f7c85746e6551801ee90f10af2b35f34c031a74a526ccd6c22fe"
+},
+{
+"file": "multicharts/long-range-edge-breakout.txt",
+"sha256": "60b724b3a87ac67b4c7d010e05c95742f6004bc5ae5fc9c703b53e7099ab9872"
+},
+{
+"file": "multicharts/long-range-midline-trend.txt",
+"sha256": "661b26bb2805b67bcaac968e853b8c142350e01f4e830ef3f20d522cc0baa07c"
+},
+{
+"file": "multicharts/long-wave-zero-turn.txt",
+"sha256": "30591faff93824b0e3db3442bcbfe076797fc17a1b249f8deb70217f9aafcfac"
+},
+{
+"file": "multicharts/major-swing-level-break.txt",
+"sha256": "5e0b219898d5c3858e3fbc574c12f98049c775d05f84775f99d0b78faff729a4"
+},
+{
+"file": "multicharts/major-trend-turn-entry.txt",
+"sha256": "c073baa6564db6dce3734e9ce41046f425dee84db488ca635d935f4b8b2e880a"
+},
+{
+"file": "multicharts/medium-trend-extreme-fade.txt",
+"sha256": "276bcc8d7488e4e3350d4dbc6011bafa0cf27021ed5c9559fe94e16c8b6671ec"
+},
+{
+"file": "multicharts/mid-term-average-upcross.txt",
+"sha256": "9c35b5bc81d0dbe0a73efe042d048663f6aa30b140ebb9a86a4eb179a1e593e5"
+},
+{
+"file": "multicharts/minor-swing-high-break.txt",
+"sha256": "46e39d92b2b762d258040c7805e57a1d38406240d9b5850ab17cbd5d6d3d0633"
+},
+{
+"file": "multicharts/mixed-bar-trend-shift.txt",
+"sha256": "054a12893b05e7d4a58363e4d6d48c1324be6e69fbe22ae3cb2cbfed56586c91"
+},
+{
+"file": "multicharts/momentum-burst-over-bandwidth.txt",
+"sha256": "bb150e9a76198873ebc35d5754e22587c53b02e0c53b6dbe93cd579db2256628"
+},
+{
+"file": "multicharts/momentum-cross-strength-exit.txt",
+"sha256": "fb81dd75b6578df18bf8628c838f63e438a5550b5bdf980803c7a264c6cddcb2"
+},
+{
+"file": "multicharts/momentum-line-upturn.txt",
+"sha256": "ec9877925b009341f7918fe5f108fafe0234b2c4f30a961f2964ff296efdc35c"
+},
+{
+"file": "multicharts/monday-weakness-rebound.txt",
+"sha256": "818508e26e72bd51951602cc0dc350395e03242d45de55afecf883347c532b6e"
+},
+{
+"file": "multicharts/narrow-channel-push.txt",
+"sha256": "9d607dc077dcda717df40e63f755d8ea459cda210f1415327a741a4f125b9152"
+},
+{
+"file": "multicharts/one-percent-channel-break.txt",
+"sha256": "0233490ba052fdc6cc5b75b5010cd0f061fb81f3f8a1fe6d2ec24695140bfd82"
+},
+{
+"file": "multicharts/opening-price-trail-ride.txt",
+"sha256": "e16d957c55eb2a61043f399ceb964ce59b965d12b4f50ab008da13e2624f7ef8"
+},
+{
+"file": "multicharts/ordered-averages-entry.txt",
+"sha256": "03056fb03d53ddd20dda2c8422596fcaadb56c0e2bb7f1dc7158eabdc4a59395"
+},
+{
+"file": "multicharts/oscillator-upturn-fixed-exits.txt",
+"sha256": "2735d196c10432a0ab104bd42f8ac043663f8985ffa8d193f378fa1e629cc74a"
+},
+{
+"file": "multicharts/oscillator-zone-cycle.txt",
+"sha256": "a6e7353d3a29fda645565d30e26a28a44a198bd3b70874a640c3d47bf11ad3d6"
+},
+{
+"file": "multicharts/out-of-the-chop.txt",
+"sha256": "fe88aef610451506e07f1191b97d528686fd2c8298a8c49d6a9b9d03acc2c8c3"
+},
+{
+"file": "multicharts/outside-bar-recovery.txt",
+"sha256": "8df84bf0187cc7b98f4ceb1ec66d276b9a8b13a931f9b91ea47d5a866028eb9a"
+},
+{
+"file": "multicharts/overheated-rally-short.txt",
+"sha256": "dd506faf0d96bf200e80e1d20b287651c101aa62bab7bc797cc9bd84132e36b5"
+},
+{
+"file": "multicharts/oversold-turn-in-uptrend.txt",
+"sha256": "31f47a508d1dd823bae99a004a731233337c0c4d7f618e55c38985546524711a"
+},
+{
+"file": "multicharts/paired-average-flip.txt",
+"sha256": "c167b2bd011f2d99e633f6fd3359064a6b704a232914a367fde21b1bd165cd9c"
+},
+{
+"file": "multicharts/panic-dip-two-bar-hold.txt",
+"sha256": "78e10ea17ec8db4c3c6631be5c81a338f8bc1ccd6a95fc39f349b1ca8fb91214"
+},
+{
+"file": "multicharts/price-and-volume-rising.txt",
+"sha256": "e093bf5ae44b8c16895ea00ed2f872071c25e91e42b38b2597447b05c3c9c8e0"
+},
+{
+"file": "multicharts/price-gap-zone-breakout.txt",
+"sha256": "5d245f162acf40f52a49300cacb9a3f75fe397417c02e1d526db97868b508c00"
+},
+{
+"file": "multicharts/price-speed-band-fade.txt",
+"sha256": "559f8acb816eecfb03aaf661e4c0948ecedf6b3c6c09945e5cfb97115dcb17ed"
+},
+{
+"file": "multicharts/projected-cross-entry.txt",
+"sha256": "05f9168c0360691ce6df2fbc2d2eb31ba3be504bbd9c702da81ea8edb42ef191"
+},
+{
+"file": "multicharts/quick-average-lift.txt",
+"sha256": "b6f526d8c4d986bd6b9e3efab1415c75cd932e888323aef60632886276116ff1"
+},
+{
+"file": "multicharts/quick-drop-rebound.txt",
+"sha256": "5261931c7d69aa96ea1e6f978b8de1084bfdb9aeb883d21788b14dc1f9a12dd4"
+},
+{
+"file": "multicharts/quick-oversold-trend-dip.txt",
+"sha256": "6383e07f4852cb797f0895049af35ea394c0dc83ca0792167d7d90bed7eafb50"
+},
+{
+"file": "multicharts/quick-smoothed-average-cross.txt",
+"sha256": "eaa2bac3d87f2ae0201654da2a13b2585b752b32b1a4664121ac4204d5f24714"
+},
+{
+"file": "multicharts/quiet-market-strength-burst.txt",
+"sha256": "c5f8b7cf2835da67295fb88cb031c2df605902f7e3f24d86128f96cf5897d727"
+},
+{
+"file": "multicharts/quiet-range-upturn.txt",
+"sha256": "d50855c644a28badbc0a8189288959f547940cc1653f6934b720a889fdd74211"
+},
+{
+"file": "multicharts/quiet-volume-twelve-bar-low.txt",
+"sha256": "f1c4de40d175eb0216321866ceaea33806c3445025b44b7f40873c2c0602c440"
+},
+{
+"file": "multicharts/range-escape-fade.txt",
+"sha256": "5dd633af5f25e4bb0f1ebab203463911e22673c66f530dfd9a94d9445cddc79d"
+},
+{
+"file": "multicharts/range-market-band-swing.txt",
+"sha256": "cba9dddb969856caa0bcff310b19cd5436b521c803609c01d4dffdb4de46a4ab"
+},
+{
+"file": "multicharts/recent-floor-bounce.txt",
+"sha256": "2cef7386db3a07e6443ce5ba5c3d46fb71db7efac17242c1d290a6265543a0c2"
+},
+{
+"file": "multicharts/recovering-momentum-in-trend.txt",
+"sha256": "8c06a065e943c8a8aa01561eeb359725e06d61fde03e6e078ff596e1bc5f474b"
+},
+{
+"file": "multicharts/red-candle-snapback.txt",
+"sha256": "c1df4fae9747d78318609e3c049e37827feaf63538f2a6f743dcbf6fe0742d30"
+},
+{
+"file": "multicharts/regression-gap-trend-entry.txt",
+"sha256": "803b446f7b6a7cca4b25c269a9b35f873d6e48efc3c05d02ce28328c0f00bcb7"
+},
+{
+"file": "multicharts/regression-over-past-range.txt",
+"sha256": "5c55fe755c1ad951d2249b2fc1911b237d9a1367d9e1980cb98dc6d1cd45294e"
+},
+{
+"file": "multicharts/repeat-oversold-entry.txt",
+"sha256": "1e46b12726a449c53bad2f569d91fb215aefb5572208899fd56cc4aa0b74175c"
+},
+{
+"file": "multicharts/reversal-plus-range-break.txt",
+"sha256": "847105e7553b1dd6b4d57412c841167a188500d15b98594bae7c9e6db7936caf"
+},
+{
+"file": "multicharts/reversal-plus-trend-strength.txt",
+"sha256": "9ad240b17f0f78d11a38714bb7016d3fcf7ad30aaa25ecfc572e797ddfc6bde0"
+},
+{
+"file": "multicharts/rising-floor-trend-entry.txt",
+"sha256": "cc4fad295dae1f3f8ae5ee56f8cd6b9351a92319302ba31781d9521290cd73a8"
+},
+{
+"file": "multicharts/second-order-momentum-turn.txt",
+"sha256": "8fcba283d438d30ff29226e8e714de50d036da2e34a0076b33719af58dc937fc"
+},
+{
+"file": "multicharts/short-window-extreme-cross.txt",
+"sha256": "61bc8202ee34afe44ee1bd5558f3ecdda6232e548307fe23d3019e1eeb52feb9"
+},
+{
+"file": "multicharts/simple-average-ride.txt",
+"sha256": "f21270530dbcd747be1415e8d838a03736b5072c42d6b03663bdc9524dc22e8f"
+},
+{
+"file": "multicharts/sliding-strength-rebound.txt",
+"sha256": "95d76f518194b17570c633007198508efdf5cda27e263d58af162a8b80da42be"
+},
+{
+"file": "multicharts/slope-direction-follow.txt",
+"sha256": "af96d2d653067f78740dac80b6979de7d8c7910dac1354cbb2fb997e673f56f8"
+},
+{
+"file": "multicharts/slow-candle-trend-rider.txt",
+"sha256": "1abed584e5f849e9a48b7cfe0176888d3364db5792f9c0f8d639940964587a69"
+},
+{
+"file": "multicharts/small-gain-dip-trade.txt",
+"sha256": "bc035a3f373c5692f3182521dea9c891ed270ec174865d5902c8eea09dda9d30"
+},
+{
+"file": "multicharts/small-upturn-below-average.txt",
+"sha256": "846a8ab7987e539f018e91785bf4d2c3b0b96db1cc825796e55e0ce4d5c5d991"
+},
+{
+"file": "multicharts/smooth-path-trend-entry.txt",
+"sha256": "8b2d3796c94a5ad623970b86a9e184c1180f9c4c5d8e40f40fa6e911f8531a17"
+},
+{
+"file": "multicharts/smoothed-extremes-reversion.txt",
+"sha256": "a0c80f1280f8c524237ff3e350568f12c0b2de570a260d6c47d665da88a3b6f3"
+},
+{
+"file": "multicharts/stacked-trend-confirmation.txt",
+"sha256": "d774615689442829284c5761e134a3bc96acd42544be6c90cdd794ba1625ce50"
+},
+{
+"file": "multicharts/stacked-trend-green-bar.txt",
+"sha256": "7d6274bffdffdf5080b987d2a045c7d84a7b5380f74fb542dbde1ee7aa75622d"
+},
+{
+"file": "multicharts/stair-step-decline-bounce.txt",
+"sha256": "de39dabc9f365abeb30fadc6eb9efc23aa93a5a23d7942a58c2300b40c92fe37"
+},
+{
+"file": "multicharts/stepped-oscillator-cross.txt",
+"sha256": "b3a05cb1e3691378b2e090cff4eda6ed98388bfdcb5349714fd82c68ef57fd71"
+},
+{
+"file": "multicharts/stepping-range-levels.txt",
+"sha256": "dc57d7008a68d9db078b201c8c3db99796b5cdeef9bcefd0221810a8652edf04"
+},
+{
+"file": "multicharts/strength-checked-trend-cross.txt",
+"sha256": "9e6d3fecba0b8181414a30d52680f921940d23ffca0b96ffb13d98fdfb81e715"
+},
+{
+"file": "multicharts/strength-line-trend-entry.txt",
+"sha256": "54e907de8a15c9edc5d0390813d2c5891f6712e67f1f470c2675579b1d4e6002"
+},
+{
+"file": "multicharts/strong-reading-breakaway.txt",
+"sha256": "dc5128425bd90c73b30c314cc824ec0e4fb179f19db3cd6acc9b80e7fc38e544"
+},
+{
+"file": "multicharts/swing-point-trend-entry.txt",
+"sha256": "3da5a0d6a772ef49dfa12e9c8f4fb740c21bbde5b67b4b2ff71e899bc753c1f7"
+},
+{
+"file": "multicharts/synchronized-cross-entry.txt",
+"sha256": "3ab0caaf525b1a4674407a6bc720ad2c65b4b7f749425b79e43f93d310012fba"
+},
+{
+"file": "multicharts/three-speed-strength-vote.txt",
+"sha256": "e5d235e6f092aa998fa22987798f171d6e6beba54cf39ac669e3c1989233a9e5"
+},
+{
+"file": "multicharts/three-step-weakness-buy.txt",
+"sha256": "7f8a55b470261fa16a952d3e5f8d38465188911ad6e4b72401c8cc340f34de4c"
+},
+{
+"file": "multicharts/trend-side-extreme-fade.txt",
+"sha256": "9e5b5f47b396ddcb98f0a215b020afd448e419dd2d9a0647fed74123ec95a6a6"
+},
+{
+"file": "multicharts/triple-average-alignment.txt",
+"sha256": "3672b9a3ce0b12fcff76c5b886ad27c595b53bb436f5f9056e6e09e2c846ffe0"
+},
+{
+"file": "multicharts/triple-average-breakaway.txt",
+"sha256": "270da02ac29f064d3e03c6a67b19b733b607dd340f46300f7ff3efd1d55a8f5d"
+},
+{
+"file": "multicharts/triple-momentum-agreement.txt",
+"sha256": "6fbb1bd3aa30b8e839fcf6bea57794b1f696c68b3cd3e8144f2078510855da8e"
+},
+{
+"file": "multicharts/triple-smoothed-momentum-entry.txt",
+"sha256": "c20bf09eb2f4f2f7b104af3b1ec2cd6b83a0e11817c238ee4b0588430e51b1c4"
+},
+{
+"file": "multicharts/triple-trigger-volume-surge.txt",
+"sha256": "a771cfa5caa541aaf269f9cac81563779559f179d4c6d4fb2222175b9e72dd30"
+},
+{
+"file": "multicharts/two-bar-range-bottom-buy.txt",
+"sha256": "edee7b0a878924ecc001de762901dde7a83a9103ba83337e5159e85ce2c07251"
+},
+{
+"file": "multicharts/upper-range-breakout.txt",
+"sha256": "cc7a9000fd281b4c4fa26cba6ce7b05bf18916312ce37e8deca7e80402e9f35c"
+},
+{
+"file": "multicharts/upper-zone-momentum-hold.txt",
+"sha256": "8bacedd3fda526ca4cce6ce808833db28d4c3aee03142f1086cc52aa38a1987f"
+},
+{
+"file": "multicharts/uptrend-band-floor-buy.txt",
+"sha256": "7087bcbc8b2e509f4255406587ef455d2c12d2431c8180dfe96b48fcb17deaba"
+},
+{
+"file": "multicharts/uptrend-lower-rail-buy.txt",
+"sha256": "fbfc869c4021154b739fe07219fb70744d57188105cac7c8954c866a72abfdce"
+},
+{
+"file": "multicharts/uptrend-red-bar-entry.txt",
+"sha256": "1be63b3a10858ca4b6ad1c0c89c3b90e6d49c8d740138337b88b43354cae69c4"
+},
+{
+"file": "multicharts/very-long-fitted-channel.txt",
+"sha256": "257073749566d3483f078ef76ee0eee0c35a5216d2325709b8c4d90cfd8059c8"
+},
+{
+"file": "multicharts/very-long-trend-dip.txt",
+"sha256": "6a82e0d61631ddbf1c138b03ec874ff64bfd2854d8cd06f0c9e12aaf5ea41e3e"
+},
+{
+"file": "multicharts/volatility-floor-trend-ride.txt",
+"sha256": "f5afda8bc73661cbef0773252c032b67cd0847ae2804e02336d0d14339c962fa"
+},
+{
+"file": "multicharts/volatility-release-entry.txt",
+"sha256": "62db195a977f33e70f8995a673a50c22f0c7876a943ba852b619b08e5685ce33"
+},
+{
+"file": "multicharts/volatility-step-breakout.txt",
+"sha256": "3c25746ec64d972785e09052fdf7cbf4eeb3e427048b11d9b9e1ebf1e045da60"
+},
+{
+"file": "multicharts/volume-flow-pivot-cross.txt",
+"sha256": "009d9e0dd229b2e5d4d38d18d2505e03616c71e62b86409010cf72117ac8806d"
+},
+{
+"file": "multicharts/wave-oscillator-low-cross.txt",
+"sha256": "84c7b9bbb6b91214ca76d1f089e49c03028980de46e52c771bcf95e96e8d7a88"
+},
+{
+"file": "multicharts/weak-close-recovery.txt",
+"sha256": "c637e08a392a20fc00e79a58d1f8b9fe67898df1161c6b2b0d21c7952157c75e"
+},
+{
+"file": "multicharts/weighted-band-trend-dip.txt",
+"sha256": "6df4bf18eaba923c26f52f04f3419be4896427c166b1d63a969b91429297178a"
+},
+{
+"file": "multicharts/weighted-band-trend-flip.txt",
+"sha256": "c97da122cebb4a3cdb846d02cf9e16706df0337b51586dc5495d195309f9e9d7"
+},
+{
+"file": "multicharts/wick-spike-entry.txt",
+"sha256": "51f7e10a687e689fe69bb5b0130dbac8e57035de506607065476d2f0441cd654"
+},
+{
+"file": "multicharts/wide-bar-momentum-follow.txt",
+"sha256": "94ddb6173fc824a12fdd49dc235c86dfde057e61043c7e8547a2ac23cde37a9c"
+},
+{
+"file": "multicharts/wide-target-trend-cross.txt",
+"sha256": "c9aa938122d5a6a4b0f52ecdf8983150b548f1aeea988cad5fbf01e03bfdaff2"
+},
+{
+"file": "multicharts/widening-gap-momentum.txt",
+"sha256": "93004de0cb06ae5c6e055e8381e59b1951ef96baa9fbb300c84224b10c8ba84b"
+},
+{
+"file": "ninjatrader/above-the-cloud-entry.cs",
+"sha256": "448706b996d19697c0c203c99f4e030bf68bff2378c4561e70ad46cff159afcb"
+},
+{
+"file": "ninjatrader/accelerated-oscillator-trend-buy.cs",
+"sha256": "bc6f86f3f6ebcfd0830d96e10d3a0fa01ea09d96a4df4da78dc82dde1224c0c2"
+},
+{
+"file": "ninjatrader/accumulation-band-rebound.cs",
+"sha256": "85991898454b0433ba96f13adaef3122e24923386fc7e95540b06d16f0e3e1af"
+},
+{
+"file": "ninjatrader/adaptive-support-trail.cs",
+"sha256": "79f62bd4e897aa6b73a827822867422c340ddb55f4ba20c33899911cd31a6797"
+},
+{
+"file": "ninjatrader/aligned-momentum-trend-entry.cs",
+"sha256": "361b476e46cfd3dd16a74ef889db27ba14815f9ed6fd7cd86e2a37e3ea451d07"
+},
+{
+"file": "ninjatrader/alternating-swing-signals.cs",
+"sha256": "a9ecb52178ba4f2d808883c4463807fabac002eb1d83cdec3eca29ced4004aaa"
+},
+{
+"file": "ninjatrader/average-band-escape.cs",
+"sha256": "6c324b74273153fde5d4cdff55b2803264096f6660f13e59aeb6de0dd2cb5e70"
+},
+{
+"file": "ninjatrader/average-gap-threshold-flip.cs",
+"sha256": "52aa2eae7b47a05a5e1dfb68fbffbbb21341a2ed93f012cac71cd8e6764d1315"
+},
+{
+"file": "ninjatrader/averaged-candle-fade.cs",
+"sha256": "99bf1bb4bcd75d2597b5da30edfa49b8c97654771de5636664ee3200d26d4ed2"
+},
+{
+"file": "ninjatrader/band-edge-day-reversal.cs",
+"sha256": "e84c8100f00ea9bbf1bdca55115f58ad842038c6ff9632a9e01dcef6b94d3c9b"
+},
+{
+"file": "ninjatrader/band-or-strength-dip.cs",
+"sha256": "1661c14e6d856567ed209871dd6c15b55a1a34d63e686cf5ebd5493b14eda467"
+},
+{
+"file": "ninjatrader/band-re-entry-swing.cs",
+"sha256": "deea3ab61016009760fc14b5522d1dac3978ba9c4b7018acb2a990fb44d6e909"
+},
+{
+"file": "ninjatrader/band-touch-early-turn.cs",
+"sha256": "c96fb4f6ccc7fed2f1262e867a91df3f7da81fd7d728b691771cfbbfdd371e86"
+},
+{
+"file": "ninjatrader/below-average-weakness-buy.cs",
+"sha256": "3c30f74380ffca343e7f4ada05dd20572a398e574fb8f7d3226caa2094c74e9a"
+},
+{
+"file": "ninjatrader/between-averages-upturn.cs",
+"sha256": "3a5c18717c92579c2bdc96de1495c1caa09f03820f50823419fa5ab152dd44cb"
+},
+{
+"file": "ninjatrader/blended-trend-band-break.cs",
+"sha256": "a5918ebb43c423105cf70f3ad101c2885bb1836a3408a4fc056d8429aee32c0c"
+},
+{
+"file": "ninjatrader/bottom-of-bar-buy.cs",
+"sha256": "4d1b278edd79792ce87e1c0d53702d644dd657e4fc5be6d0a2d0abcc61d2190f"
+},
+{
+"file": "ninjatrader/brief-dip-in-advance.cs",
+"sha256": "a7150554cf4c2842406f1dbe0153de45a112d55de94093f32d9afa9bb900643a"
+},
+{
+"file": "ninjatrader/brief-retreat-trend-entry.cs",
+"sha256": "b7f5d74bc5692ea03f347c33d9f975d5964822f8cc802c2cdc23440299249049"
+},
+{
+"file": "ninjatrader/brief-weakness-trend-buy.cs",
+"sha256": "d376a12f385289e0275efe9b378a92fd3ba691719fb5a1cd73a0d14dcf659579"
+},
+{
+"file": "ninjatrader/broken-pin-bar-trade.cs",
+"sha256": "eba65d03f43dd64b343779ec71428cbb4d04668f04e7db1060b7cab57ff2448f"
+},
+{
+"file": "ninjatrader/buyer-strength-combo.cs",
+"sha256": "85c8c589f3a7372e681458818faf744c245a45cf3cf94c96b0fa4b1a59c42b06"
+},
+{
+"file": "ninjatrader/buyer-volume-breakout.cs",
+"sha256": "7886353db199556a4b87d22865e372c7589ab1b44fe77b38b8b4ba5c9cc45edd"
+},
+{
+"file": "ninjatrader/calm-rising-trend-entry.cs",
+"sha256": "c417ecd901e7b133f7f7c85878e5611aab8c6234554cd2abe7f297b10750bf39"
+},
+{
+"file": "ninjatrader/capitulation-volume-turn.cs",
+"sha256": "64d908854093ca06d823abc8708bb5084f7f5d9506d00372b2a109e5ab97bfaf"
+},
+{
+"file": "ninjatrader/clean-advance-streak.cs",
+"sha256": "a837a7ccabd4842c9710dd8fad1790e6e9f96a660115aa7e56e58361fab746c4"
+},
+{
+"file": "ninjatrader/composite-oscillator-step-cross.cs",
+"sha256": "552d60e55d8f490bcc9ef222a093f35eeb89823719fcc708f1798f2fa8b32245"
+},
+{
+"file": "ninjatrader/consolidation-box-break.cs",
+"sha256": "e61a4fc015e38a7064671d093e3def20c1439616073fa7e406491174084a6afb"
+},
+{
+"file": "ninjatrader/contrarian-cross-quick-target.cs",
+"sha256": "1550d7aa0f669b7feacdd64f0487054a7cf6a76c77d3f493cf2aa83b7528d4db"
+},
+{
+"file": "ninjatrader/cooling-strength-entry.cs",
+"sha256": "df0aef704471491e12b4e0dfc4983e9a2a1f270e45b6f78a86c6303f31a0fb0d"
+},
+{
+"file": "ninjatrader/cross-then-three-up-bars.cs",
+"sha256": "2a0103457e054baa7ddde06533d7f5b2f8910ad74872116335cdb8a6b9967595"
+},
+{
+"file": "ninjatrader/deep-cycle-low-turn.cs",
+"sha256": "f2a26e5cab69c5efa7244f3fd95f379fbd21d9dd938fa616a4a5107bc936d8c0"
+},
+{
+"file": "ninjatrader/deep-dip-momentum-flip.cs",
+"sha256": "d4cadf3de30885f9ddafdbc096c006eaaf77c01bb1a1248b2c60145e696640e9"
+},
+{
+"file": "ninjatrader/deep-drawdown-buy.cs",
+"sha256": "9a57a358a6dcd0f0f14ed435ae850cef09101f216e9320001c54902752bd27b5"
+},
+{
+"file": "ninjatrader/deep-extreme-trend-fade.cs",
+"sha256": "0fd3fe730d4b270bda858dd23f197e6d502542e00d327941f848fe75fd1ac120"
+},
+{
+"file": "ninjatrader/deep-momentum-trough-buy.cs",
+"sha256": "fca367bd2adc4f28d02eeb58ec2e75c0fb339754fd2b35d83740b5c16cd08d4e"
+},
+{
+"file": "ninjatrader/dip-to-prior-peak.cs",
+"sha256": "e7e9af055d862d6015ce1cded8016f7955c1fb4b46a2de0749c13c9d3d46d584"
+},
+{
+"file": "ninjatrader/directional-dip-cross.cs",
+"sha256": "2d2ab60bc69ad90995e7b338051a47e2c1cc7f37053fef86e491b91e5082448a"
+},
+{
+"file": "ninjatrader/directional-state-change.cs",
+"sha256": "a468165ef595f20bc31b9dfb62e9648bd753b225c88e3e0c12ab6d1cb18d327e"
+},
+{
+"file": "ninjatrader/discount-band-bounce.cs",
+"sha256": "bfbdbdad0d9410b5bb96d7fe8477556f90198637b59cd8065a9830f0471eb24a"
+},
+{
+"file": "ninjatrader/double-signal-reversal.cs",
+"sha256": "8043ab4f1ec06751f315260b80a5edef8cc68d2b028f37e04039fc099b6cd7b1"
+},
+{
+"file": "ninjatrader/downtrend-rally-fade.cs",
+"sha256": "aa6c8b513b2ade88b6f26647962336dae248dfd62690e9b216cbbd02bd8fa77c"
+},
+{
+"file": "ninjatrader/dual-average-reclaim.cs",
+"sha256": "79078eb88df03903b85b72b2c7ca172a05fb0e19111a5b688fb114dea18c54b4"
+},
+{
+"file": "ninjatrader/expanding-band-momentum.cs",
+"sha256": "6a8f871d5042dd6b5daeb6682f5a5d4495ddb1ba86828c521ae2be0abf14abb8"
+},
+{
+"file": "ninjatrader/fading-weakness-entry.cs",
+"sha256": "46ffc50ec0c5321a8084e0901c766b8e6e585ad71cd3f327fa9851438cd62e10"
+},
+{
+"file": "ninjatrader/fast-line-between-bands.cs",
+"sha256": "08a37c7f3461ed9b8ef5b45d7e4816c60b6c83e14281b3c7a08c96ad268e7295"
+},
+{
+"file": "ninjatrader/fast-strength-recovery.cs",
+"sha256": "47c6b672ca2e47777a43e4a6a9325159e1cd68e67e2a0e66dedeedc0c7235ffa"
+},
+{
+"file": "ninjatrader/fast-strength-state-swing.cs",
+"sha256": "372c43a00fc8172cab488ea56d0e62e2804ad6bb1fb7d012a6c7ba641731e2a4"
+},
+{
+"file": "ninjatrader/filtered-cycle-oscillator.cs",
+"sha256": "27738a61a2f45e524a830d82f0943f051c07155322febd78d58dcb5126cbca84"
+},
+{
+"file": "ninjatrader/first-dip-after-long-run.cs",
+"sha256": "4fac717a26c3faeceaf074e757c172a89393b78f21747f0dd0c947447d302ae7"
+},
+{
+"file": "ninjatrader/fitted-high-line-break.cs",
+"sha256": "7a946c845f3341e50e3312882bb46fe6ca4f1e1bab084d92c3b36ab5121f23c9"
+},
+{
+"file": "ninjatrader/five-bar-range-oscillator.cs",
+"sha256": "0c65675ac833956a1a00e3f593193a28679cec7d38814f2639a0220b78f8bdac"
+},
+{
+"file": "ninjatrader/fresh-cloud-cross-entry.cs",
+"sha256": "a65a7d77f2c2876ad461470d77423793f933fea04167e51999b804990a179fa5"
+},
+{
+"file": "ninjatrader/fresh-low-in-uptrend.cs",
+"sha256": "e0520b64990a6cc0ccd20f8849cf5fa843e3d14621c93c0041d694a8fa0c2e84"
+},
+{
+"file": "ninjatrader/full-cloud-traverse.cs",
+"sha256": "f41c07141d721e47d797f64b1d51b385394cda272128cad4c5f247c1fc56b93e"
+},
+{
+"file": "ninjatrader/high-filter-momentum-hold.cs",
+"sha256": "8cec3a3ee9f040fd6fad176936a78213f6b084767893062e72e7b676daa0641c"
+},
+{
+"file": "ninjatrader/higher-open-timed-hold.cs",
+"sha256": "3ff076c4033914f1195242473fff463e52925d46e69f7e79e041d159dcfd6e6d"
+},
+{
+"file": "ninjatrader/hot-strength-momentum-ride.cs",
+"sha256": "80932b05f25925f26dce3673d89fae49394144415dadd9d6dfba8fab3104852c"
+},
+{
+"file": "ninjatrader/kernel-envelope-rebound.cs",
+"sha256": "db40946081cd497ae4e88352832cde1c4bfa3890ac7b6251d38f5e3c4e6b1ee8"
+},
+{
+"file": "ninjatrader/lasting-trend-quick-dip.cs",
+"sha256": "a4a88851e2ce4616522c7c9b853406db90948bceafd142aea05b13ec92f212b2"
+},
+{
+"file": "ninjatrader/lasting-trend-retrace-buy.cs",
+"sha256": "19079424350f76586c9df40e7205e54057ae857e479994f5f9442170afcaf561"
+},
+{
+"file": "ninjatrader/layered-oversold-momentum.cs",
+"sha256": "5455cf85016920cfa1cb8c9e48304037ec955a6d3d9938ba0d47889d533a4cf7"
+},
+{
+"file": "ninjatrader/leaving-the-low-zone.cs",
+"sha256": "9cbffb370c74bed887254837baf6f3cb69205351ebf1662b794dea03e5265d60"
+},
+{
+"file": "ninjatrader/local-low-band-rebound.cs",
+"sha256": "227a991bb82fa753ad6da266b765729ef80cc4608d3e66aad383fbec33f85ae0"
+},
+{
+"file": "ninjatrader/long-cycle-correction-entry.cs",
+"sha256": "bed1caaf43f47e60adebfc2c269629d47d0bca553a7608f39f4512348689e646"
+},
+{
+"file": "ninjatrader/long-horizon-trend-surge.cs",
+"sha256": "499b7e7263a7ad3fcdcf4279b8e7b214f4ab61f8495e52dedb9bcf0286ad3c69"
+},
+{
+"file": "ninjatrader/long-range-edge-breakout.cs",
+"sha256": "e9f617b81b5c36627bde471b82e8d263e6f8e60125bc7b42905a16550eb36bbd"
+},
+{
+"file": "ninjatrader/long-range-midline-trend.cs",
+"sha256": "bfc2f48bc992221b1c7c0a74e5e005a012b7ae4f41e8682552b53a0b0d5dd8e7"
+},
+{
+"file": "ninjatrader/long-wave-zero-turn.cs",
+"sha256": "804909a0e1c1b8b21972329677cec55850f38b0f7e1dc03ff0849dff4a85d433"
+},
+{
+"file": "ninjatrader/major-swing-level-break.cs",
+"sha256": "fa1f1412858ad46bda9ed9ff59ab256e61413eb296e2fba3a7b0beadd7163d0a"
+},
+{
+"file": "ninjatrader/major-trend-turn-entry.cs",
+"sha256": "d3c411a05f7526a1c26876be2d206ac88f76af2a42557c698595dfef539daaaa"
+},
+{
+"file": "ninjatrader/medium-trend-extreme-fade.cs",
+"sha256": "66976c3b210076bab4d35c850370a582068f5e9051f82a04f0afc1ee07ebfd45"
+},
+{
+"file": "ninjatrader/mid-term-average-upcross.cs",
+"sha256": "de74caeef4c6fcde0df220a7c76a07ac614928a5e1e1c4c57380894f122054de"
+},
+{
+"file": "ninjatrader/minor-swing-high-break.cs",
+"sha256": "52c803b280e97cf62ce3c48074a855aadc9deccb0024e4626955f4f044a9a353"
+},
+{
+"file": "ninjatrader/mixed-bar-trend-shift.cs",
+"sha256": "7e9c00628c6bb920fc7b4cc3638ad1137010f7bbc45289a34031ec48a0a84aa5"
+},
+{
+"file": "ninjatrader/momentum-burst-over-bandwidth.cs",
+"sha256": "7a70776f2927b24e6b6bad34aae16d2f75f8d25e17989c348f92ede30f8bb0d4"
+},
+{
+"file": "ninjatrader/momentum-cross-strength-exit.cs",
+"sha256": "fc3db22cf0658adb8f421ed216f556eaf5b8089f318dfff994087394ecfe4933"
+},
+{
+"file": "ninjatrader/momentum-line-upturn.cs",
+"sha256": "eeb704c4bd48b1a7fc7025e127ac164b7ec26d5ca22efc44474a6e6b84b806c2"
+},
+{
+"file": "ninjatrader/monday-weakness-rebound.cs",
+"sha256": "a7bc67da54ef055df9d6d597a6189e1a14b6f2627fb424dd743a5366fc2fba73"
+},
+{
+"file": "ninjatrader/narrow-channel-push.cs",
+"sha256": "85da804325ef4260eec6d7f7885d5dee6941b93f4b6c149151d7f9bdb8684855"
+},
+{
+"file": "ninjatrader/one-percent-channel-break.cs",
+"sha256": "a783206549d899436bcc140adb0dea705a467f22a657c5eb5b51b4029c7ac787"
+},
+{
+"file": "ninjatrader/opening-price-trail-ride.cs",
+"sha256": "e3615fa43525e443c751201b67c3cdbe91ef6b18e0ad2f641c80925799aa6c9e"
+},
+{
+"file": "ninjatrader/ordered-averages-entry.cs",
+"sha256": "d818100332742cc7b59e2295312048acce49bdc4270c492ea8a4f9afad1012cf"
+},
+{
+"file": "ninjatrader/oscillator-upturn-fixed-exits.cs",
+"sha256": "042fd213a54200ab9750b238c61c84108a9717d7b6199950de7ba79b0f9b09d6"
+},
+{
+"file": "ninjatrader/oscillator-zone-cycle.cs",
+"sha256": "0d4eae9fe80d262fb4653fdf6743483d32e1b35d1d6f238d02946126d9b41950"
+},
+{
+"file": "ninjatrader/out-of-the-chop.cs",
+"sha256": "c4a60d50235e9981302219221e6a19e0c9acbafe573db22b048ec0334f4e9d93"
+},
+{
+"file": "ninjatrader/outside-bar-recovery.cs",
+"sha256": "401e042c669db958dc03aba2102680c6012b7d922b6a2c7d410d8743aeb84ad4"
+},
+{
+"file": "ninjatrader/overheated-rally-short.cs",
+"sha256": "98a5516b20fc59e4625f1c25c80d402fdc7ea943548248c776c64feecdc30e96"
+},
+{
+"file": "ninjatrader/oversold-turn-in-uptrend.cs",
+"sha256": "bd756288ec625d8696bec8a33757cc2a18c011296128b7c49ade8cd2afd92818"
+},
+{
+"file": "ninjatrader/paired-average-flip.cs",
+"sha256": "f2245158402c84d91ac743a2355e55cd31fcb2ce378632673e2d208008ebe5cc"
+},
+{
+"file": "ninjatrader/panic-dip-two-bar-hold.cs",
+"sha256": "a4d87a50404a51294e012c77058f3a434216c7ef126c2b916a80a5a43bd0722f"
+},
+{
+"file": "ninjatrader/price-and-volume-rising.cs",
+"sha256": "f0e5a800f3b3ae984b2c6939a8a8b68c233d65744d46ce7086d97d17c329bb4a"
+},
+{
+"file": "ninjatrader/price-gap-zone-breakout.cs",
+"sha256": "03715401cd56dc9c152d704bc6ab233b13ead514bd0d169e2b7ea22fae01faeb"
+},
+{
+"file": "ninjatrader/price-speed-band-fade.cs",
+"sha256": "013c14871709d80aba625b5c40d9ce19c9ad61a9bb6c8e0f53a8681dad5b71cd"
+},
+{
+"file": "ninjatrader/projected-cross-entry.cs",
+"sha256": "6eb5b27c1c91ed3f6fcaf05fcddb33eb1d3ea416e5536865609ff81b24e9be2e"
+},
+{
+"file": "ninjatrader/quick-average-lift.cs",
+"sha256": "1dd46e95d4422b2e361266e7949a54200646fcca3de9da6a53c5b4c90867d9c7"
+},
+{
+"file": "ninjatrader/quick-drop-rebound.cs",
+"sha256": "4c82e1aecdd9e8601c4cba76b83b2f2e772ec432c09c02bbff47008e70160357"
+},
+{
+"file": "ninjatrader/quick-oversold-trend-dip.cs",
+"sha256": "0ee20be439986690ac0536ebc679bd4d31874efba6cd6d16d3e4529daaf4a030"
+},
+{
+"file": "ninjatrader/quick-smoothed-average-cross.cs",
+"sha256": "39ba24987efaf39ed2064b43ab4c7e9f3045848ac11307f40de68690f0d66f12"
+},
+{
+"file": "ninjatrader/quiet-market-strength-burst.cs",
+"sha256": "bf06426db3b1fffe7e355d0c3a25331f7ee3ddc7b3ca9543004eeec1ab59f112"
+},
+{
+"file": "ninjatrader/quiet-range-upturn.cs",
+"sha256": "1ccf20e9fc5952c3bc9a95d072702ebeca99dee7d978b65f3c7a6c3d21e11645"
+},
+{
+"file": "ninjatrader/quiet-volume-twelve-bar-low.cs",
+"sha256": "3f11d778626ca56162b69ab7698daacbaeef1f105b227458433cfda11f379c11"
+},
+{
+"file": "ninjatrader/range-escape-fade.cs",
+"sha256": "18908cbf7d211d54a42b95299c95d3da37a5862ebd392ecba2170ecafcd01546"
+},
+{
+"file": "ninjatrader/range-market-band-swing.cs",
+"sha256": "5ccb2162a8374234c7477427680b78a512c9954869b4ac6b26ea658ddcf1c776"
+},
+{
+"file": "ninjatrader/recent-floor-bounce.cs",
+"sha256": "50f743583d00df3dfe7f17e308fbdd1e8f760827ad690373ecc7d990b592c060"
+},
+{
+"file": "ninjatrader/recovering-momentum-in-trend.cs",
+"sha256": "d693dc2b274a66666a5298044e52cc8dfe3c966f799e3e513eec4e8dac1b5e2b"
+},
+{
+"file": "ninjatrader/red-candle-snapback.cs",
+"sha256": "62a649602eaffe7e3e722ebbef84614ee6e3cc4c3ec4ec7a863c3786e3c08f89"
+},
+{
+"file": "ninjatrader/regression-gap-trend-entry.cs",
+"sha256": "ebf62018ed7de78de1f304ea61bfdca592cbdb4a31bdb34f358fc7b4b9a229d3"
+},
+{
+"file": "ninjatrader/regression-over-past-range.cs",
+"sha256": "c8d6d692f1c52600c9dcfcb78d080e0b00d8b0d3b8c1be3b21d8439fa13ac6ac"
+},
+{
+"file": "ninjatrader/repeat-oversold-entry.cs",
+"sha256": "e6cd340ae5faebe329a2e0fd92447d5d6599f0bae71ad32d464aa4fdb3a805a4"
+},
+{
+"file": "ninjatrader/reversal-plus-range-break.cs",
+"sha256": "64d8bad8dc3e1e1658e77ba45655fc6c3f8ab805586759f5e9f1ce454ee8af5d"
+},
+{
+"file": "ninjatrader/reversal-plus-trend-strength.cs",
+"sha256": "4ac5df654815eb8bb826416897dcc59372eb709bce55bdfe069dd464e0df4251"
+},
+{
+"file": "ninjatrader/rising-floor-trend-entry.cs",
+"sha256": "5265e86dec319055a4ac42641187d668d0ae82a73b0c20dc35d59bed99db38c6"
+},
+{
+"file": "ninjatrader/second-order-momentum-turn.cs",
+"sha256": "bcba20725581946841eb591581cde68777e1bec2a001e9f79917d77c12e5cf03"
+},
+{
+"file": "ninjatrader/short-window-extreme-cross.cs",
+"sha256": "f864b8930d74526999326b846a20b1517e311dda11334c65d9187b92c92f10e5"
+},
+{
+"file": "ninjatrader/simple-average-ride.cs",
+"sha256": "7b88f11227ec0c05f8cdcbfdad329475158a8a151e672051691adf471814fef8"
+},
+{
+"file": "ninjatrader/sliding-strength-rebound.cs",
+"sha256": "f1dad499cd6e634bbb1289ef55e7490b85c7766e75f30e5d2929402eb8483251"
+},
+{
+"file": "ninjatrader/slope-direction-follow.cs",
+"sha256": "a5e14855a9df177bae74adda56928d2249d65df4590c32bcbbeb4f3af995055b"
+},
+{
+"file": "ninjatrader/slow-candle-trend-rider.cs",
+"sha256": "bf743c7076f588bf27aeb7a6a5194d8344ef4546f999a4f67d6833989d5aad2c"
+},
+{
+"file": "ninjatrader/small-gain-dip-trade.cs",
+"sha256": "80fdb3f84282cdf0134d1f87f14971cac5b54b834284ae790352f2ee530e224d"
+},
+{
+"file": "ninjatrader/small-upturn-below-average.cs",
+"sha256": "9794467731dab949bab548d5843e1d973cb65351d7954ae49039fdd7f952d6b9"
+},
+{
+"file": "ninjatrader/smooth-path-trend-entry.cs",
+"sha256": "b0ae33fa8f0328d2e21264811bf5be2b481938e7e1db9e2a22fecef524a12594"
+},
+{
+"file": "ninjatrader/smoothed-extremes-reversion.cs",
+"sha256": "d0b606b1144a655f428e0bdd701ace7d03834532b15fb498429baac525396dd9"
+},
+{
+"file": "ninjatrader/stacked-trend-confirmation.cs",
+"sha256": "78145cb953b9a3a0b1d8a0f625e2146cdc9ef337ed385f4a3e8be489efcbb5f7"
+},
+{
+"file": "ninjatrader/stacked-trend-green-bar.cs",
+"sha256": "33e1087f255d7997f2aace387ce062a77070aadf65691721d28e9591c199e9a1"
+},
+{
+"file": "ninjatrader/stair-step-decline-bounce.cs",
+"sha256": "b261b9dd65be30fbce51743171fe88311210f2ec4ac686e9ac778e7414b8360b"
+},
+{
+"file": "ninjatrader/stepped-oscillator-cross.cs",
+"sha256": "1663625b91879d1fb011a0c6fb562f52a7670553b7f2ad35ecd9cc51effcb194"
+},
+{
+"file": "ninjatrader/stepping-range-levels.cs",
+"sha256": "2267b503021b25f82018bbb98fae7288852d2deb9fdd59e1a3ef8e3238a6dcce"
+},
+{
+"file": "ninjatrader/strength-checked-trend-cross.cs",
+"sha256": "32d4b87200c4538c5bd09c450a937cea1eadd41b56ec17799478a604df197056"
+},
+{
+"file": "ninjatrader/strength-line-trend-entry.cs",
+"sha256": "76db56cd7e67f8a0dd53f17e8490cc4ad8eb85449d2feb44a137a40b8254deac"
+},
+{
+"file": "ninjatrader/strong-reading-breakaway.cs",
+"sha256": "eb85ab09327df5bf9cc09a1ffa1dc305487c71b1989b5bd7c6816fbd9c911fe4"
+},
+{
+"file": "ninjatrader/swing-point-trend-entry.cs",
+"sha256": "212e281a06a33549e875f315e87303bd2a52846fbe1be38965bb71d991383500"
+},
+{
+"file": "ninjatrader/synchronized-cross-entry.cs",
+"sha256": "020db65c1c68e48f27c4961c3254e2ff81fb76185c5f23a58657abed7f841da9"
+},
+{
+"file": "ninjatrader/three-speed-strength-vote.cs",
+"sha256": "a78174a136040406794fda48118c77d45640f3c6aa364c1b4530a9ad976eeaf3"
+},
+{
+"file": "ninjatrader/three-step-weakness-buy.cs",
+"sha256": "b679b06237bd3cc76d82446039f0b28a6ca14d4e9886122ff132dd2915992a53"
+},
+{
+"file": "ninjatrader/trend-side-extreme-fade.cs",
+"sha256": "26818ac3aada55bf368e1a77bb99d71647412de32ea481abce5b7b86c6f08696"
+},
+{
+"file": "ninjatrader/triple-average-alignment.cs",
+"sha256": "06b5efd8073aa6a9eff6dec127a83f047931cbb4d465b497b6326a9bae8eb4b6"
+},
+{
+"file": "ninjatrader/triple-average-breakaway.cs",
+"sha256": "50c121438e3c13b6847ee6b3036f9c5f2203d0616d0aa047919ee8be9be182b5"
+},
+{
+"file": "ninjatrader/triple-momentum-agreement.cs",
+"sha256": "76e2c33fd2403624022d3b38ba38df8fe97aa30241bb0fdc215c24d5e9839b5f"
+},
+{
+"file": "ninjatrader/triple-smoothed-momentum-entry.cs",
+"sha256": "8c8d7266e734ce874b9661f500c96380d6b540b55bfcb0febdbfb6f303ebef4f"
+},
+{
+"file": "ninjatrader/triple-trigger-volume-surge.cs",
+"sha256": "d525ce2f437c459533c5ab2504bb81f3d096905f0096836114245c86f294b268"
+},
+{
+"file": "ninjatrader/two-bar-range-bottom-buy.cs",
+"sha256": "8b225798c21cd1097c8c33cef5222835d7ad1ccb47f24a07ff728eee4c36eba4"
+},
+{
+"file": "ninjatrader/upper-range-breakout.cs",
+"sha256": "6cbb91b87f6bda12e22458216f09500604047d57142c20b54f28fd2e524d55e3"
+},
+{
+"file": "ninjatrader/upper-zone-momentum-hold.cs",
+"sha256": "a1f216ea678b0993cb26364ccf7c8773a73d747f8109f36984bc2c44c3afe991"
+},
+{
+"file": "ninjatrader/uptrend-band-floor-buy.cs",
+"sha256": "9ea1d7b29004179c8002d0a2deef7df209875fedb7a7bcd7013220e78754ae4c"
+},
+{
+"file": "ninjatrader/uptrend-lower-rail-buy.cs",
+"sha256": "d1a9f0683daf5ceb713e2ac6ba8a3f26ee83c29c9bbad864185165d93d76d841"
+},
+{
+"file": "ninjatrader/uptrend-red-bar-entry.cs",
+"sha256": "8dcc9ad808e0391dff36f38a49505b2db16e0b16af6037a921be09795bd0390a"
+},
+{
+"file": "ninjatrader/very-long-fitted-channel.cs",
+"sha256": "7d3fcf771e04c16bc1cda15fa5063adf14d90e8a4d4e60cd5ed882998f7640cf"
+},
+{
+"file": "ninjatrader/very-long-trend-dip.cs",
+"sha256": "7f9a7f55176e9a7ce2e7bc6c261cb1873ecd7be9ffb0ca7449149f16b33ed003"
+},
+{
+"file": "ninjatrader/volatility-floor-trend-ride.cs",
+"sha256": "e6e39c8891df42107ca508d7da947eb8389346ca56842994743483fa52619f56"
+},
+{
+"file": "ninjatrader/volatility-release-entry.cs",
+"sha256": "d8b0979cfd42fce3d1daa8b899bacc9eef24a0a0ecc82dc1f4dc0707021eaab6"
+},
+{
+"file": "ninjatrader/volatility-step-breakout.cs",
+"sha256": "b3c84591612bb5ff4200ca206855b82a854cd800430f6b460f36a95b2af83b37"
+},
+{
+"file": "ninjatrader/volume-flow-pivot-cross.cs",
+"sha256": "1ce915ce611fb4e9eccc0799f2d467a69d9d6da0b7b875e1a4f51d869d323d44"
+},
+{
+"file": "ninjatrader/wave-oscillator-low-cross.cs",
+"sha256": "a0717b781622338bcc4c267db9e1c7271c20d9f9863e5b47a7d5c96f9614dd5f"
+},
+{
+"file": "ninjatrader/weak-close-recovery.cs",
+"sha256": "0ad07d4bbd24b063f82e750c2bcd5220b883e291d615165965d32417bc11375d"
+},
+{
+"file": "ninjatrader/weighted-band-trend-dip.cs",
+"sha256": "809e1da980c62d2b567bef064c280eb44622f3d1ae3d43ab113fac1474f37143"
+},
+{
+"file": "ninjatrader/weighted-band-trend-flip.cs",
+"sha256": "7e6e0ca2c4d70b64c84866845d73d55265511e073c23fd3582056c587a6fb542"
+},
+{
+"file": "ninjatrader/wick-spike-entry.cs",
+"sha256": "c801b06905aeea1e7c77807e21b612568b11c966151cb77af86e078410a88f74"
+},
+{
+"file": "ninjatrader/wide-bar-momentum-follow.cs",
+"sha256": "74353042d7666bceebfc82d53cc0eae283398400ce696d9c04ce47ced22b97ba"
+},
+{
+"file": "ninjatrader/wide-target-trend-cross.cs",
+"sha256": "b63c35a2794945636cbfba5dfec1050d22484f86ba7845f6f01aa6ccced07801"
+},
+{
+"file": "ninjatrader/widening-gap-momentum.cs",
+"sha256": "f4978c3b57b6d3e8fbdd01f11c3fbcdaafaeae25240635d99cd2e48213aad82c"
+},
+{
+"file": "prorealtime/above-the-cloud-entry.txt",
+"sha256": "2e0ecae1e73933a8bbf2b89d35c30d211bf05d3ee558319a29909fda8ff71e02"
+},
+{
+"file": "prorealtime/accelerated-oscillator-trend-buy.txt",
+"sha256": "0b4a7f650e2a63a88b820a042eb04fa3bde1516d571202bc384e5e5d0ba1d27f"
+},
+{
+"file": "prorealtime/accumulation-band-rebound.txt",
+"sha256": "4c3fe5d6585d2a91a01cd71296b5f9e1f9d5237afed156843e53806675fb4cb0"
+},
+{
+"file": "prorealtime/adaptive-support-trail.txt",
+"sha256": "0864bba730356ac8755e2f28c92ef03b1eedc952117f3db5509af727e97ddb41"
+},
+{
+"file": "prorealtime/aligned-momentum-trend-entry.txt",
+"sha256": "4f59f3d48d6d12c62b5c4c8b611af844d6b633cca94f7ae2a8ca1d3d7a1c07aa"
+},
+{
+"file": "prorealtime/alternating-swing-signals.txt",
+"sha256": "3716b5b31b92314134b6420196b766389af216af4ed191bb6796b86cdf990dda"
+},
+{
+"file": "prorealtime/average-band-escape.txt",
+"sha256": "54456cc6baa15a1c9e6654b9245acfb16e90d7763ea4212b93a23ab9b99d0c35"
+},
+{
+"file": "prorealtime/average-gap-threshold-flip.txt",
+"sha256": "9d447de02b864baa65bed9d605a1caec2eb583b38b866b2d952ffcfdf50858ad"
+},
+{
+"file": "prorealtime/averaged-candle-fade.txt",
+"sha256": "483fbde705b1511119f69344be009cadc2b913c607fd417f74db477e34ee9b16"
+},
+{
+"file": "prorealtime/band-edge-day-reversal.txt",
+"sha256": "83a0decbb7d5fe9a25b9c20ec065a7244845d9c171754a09b9205d050761261c"
+},
+{
+"file": "prorealtime/band-or-strength-dip.txt",
+"sha256": "446f8e4b6bff06e79126cd1d6797531b1902a65c6c85bbfc574b362a9c48d0f9"
+},
+{
+"file": "prorealtime/band-re-entry-swing.txt",
+"sha256": "f87b6051bd74ad6a595570a57a8fbb604bb715c3440108e3f5de72ff340ea7c3"
+},
+{
+"file": "prorealtime/band-touch-early-turn.txt",
+"sha256": "d973fffbe82266c3c6bc07c9e302761925cd8b9cda479e2bd94dfacfdf4685ed"
+},
+{
+"file": "prorealtime/below-average-weakness-buy.txt",
+"sha256": "e8447dd09c5262f4b8d7e16393189022460d64405761040368e22e0989fdf958"
+},
+{
+"file": "prorealtime/between-averages-upturn.txt",
+"sha256": "5fe810b6e9f012b6b1be5bdc40eb40f05e184ecb9ec1be51c4e21f9b5a99ad10"
+},
+{
+"file": "prorealtime/blended-trend-band-break.txt",
+"sha256": "61a9a2d007c51a2457c288ec7d5c2d4c72062666712871ebde0eb98b5f99ce3f"
+},
+{
+"file": "prorealtime/bottom-of-bar-buy.txt",
+"sha256": "9a16b74ae6916b5d6516bad84c762d69ed89a62327cd217b0aafeccacd601d37"
+},
+{
+"file": "prorealtime/brief-dip-in-advance.txt",
+"sha256": "4f1059300e6ea8de4d043d005a555df6d9de87b171072ba0cfa2a80864155f8b"
+},
+{
+"file": "prorealtime/brief-retreat-trend-entry.txt",
+"sha256": "09ffc7d9242fd05755ea356ff65ea1a4f34e39fae4e41936fca9b9c1ae170031"
+},
+{
+"file": "prorealtime/brief-weakness-trend-buy.txt",
+"sha256": "426ced3294f6de232873d1d585f93afbdfbb609e5a6f75d8071eb3f334b51fc6"
+},
+{
+"file": "prorealtime/broken-pin-bar-trade.txt",
+"sha256": "3586779da8c1eaf0316ed6ef78544516e9b5a6f7bada9c9f58653e9c0731fe16"
+},
+{
+"file": "prorealtime/buyer-strength-combo.txt",
+"sha256": "aeb14dc9dbbce58ee587f374ef3085485ca2cf35d88274598db1ebb7caffff3e"
+},
+{
+"file": "prorealtime/buyer-volume-breakout.txt",
+"sha256": "774e9b56fe6c0421220bff2af4763521a15407de97a3fb5af8424ec339efbf80"
+},
+{
+"file": "prorealtime/calm-rising-trend-entry.txt",
+"sha256": "4d7c525e156f5e388efe41654ca74d654c9e3bdbf7b79a8a4491e76260847895"
+},
+{
+"file": "prorealtime/capitulation-volume-turn.txt",
+"sha256": "13191d442d147669a2205ab2c80e83efc6640d9a574071172b301aa0edc3743f"
+},
+{
+"file": "prorealtime/clean-advance-streak.txt",
+"sha256": "b22d85eead3c950c60855584d75aac3433c051c010c57f9fffc2aaddaf99958c"
+},
+{
+"file": "prorealtime/composite-oscillator-step-cross.txt",
+"sha256": "eba52045fe36e16d795a2ee640cc671e94d6ba2b0e044aaa4fc5f37ab361e197"
+},
+{
+"file": "prorealtime/consolidation-box-break.txt",
+"sha256": "cbc15e2dad74741f7ef513563241f7948c722f2b67c0bd7753b2023823cfa104"
+},
+{
+"file": "prorealtime/contrarian-cross-quick-target.txt",
+"sha256": "d87a79accce42406fe6cf36f7b4dadec86b41b8229c6252cb3a9d7ba2781b31f"
+},
+{
+"file": "prorealtime/cooling-strength-entry.txt",
+"sha256": "8382c7c33c805842b3556914109311710676bbe621a0146a4ba938bcf5130d2c"
+},
+{
+"file": "prorealtime/cross-then-three-up-bars.txt",
+"sha256": "82b7b6f40b38b41cfac560cdba179125c36f10163edba8416612295c71bc2500"
+},
+{
+"file": "prorealtime/deep-cycle-low-turn.txt",
+"sha256": "2757ca443df5a79cde87f41b26cb515db65cae4b31735fc189bdb11bb9f20863"
+},
+{
+"file": "prorealtime/deep-dip-momentum-flip.txt",
+"sha256": "5c25b086ec2efdbe1ef9839ca9b0e4ccfdde49dde1cb402399620aa8761aba88"
+},
+{
+"file": "prorealtime/deep-drawdown-buy.txt",
+"sha256": "25f90c88d91fde70781216d5f88fb708b2aeb5d6216db8e7204a53dca751f635"
+},
+{
+"file": "prorealtime/deep-extreme-trend-fade.txt",
+"sha256": "8ec0947986567e27a2369bc18255aea6a53484a74ab79ceda333379c8e8947e6"
+},
+{
+"file": "prorealtime/deep-momentum-trough-buy.txt",
+"sha256": "dc6c95a1593c0a4aa152ba265b3566fbf11883d74fff8656612c8a78fa13ac86"
+},
+{
+"file": "prorealtime/dip-to-prior-peak.txt",
+"sha256": "f919f6d8985d817e51f1d22ec27d5fcdaeed9bfb54866ea5dafd67a41a7205c5"
+},
+{
+"file": "prorealtime/directional-dip-cross.txt",
+"sha256": "2c73a741ac302365d6f5fecb78c1426a591622aff9dc16c282c5b14d4810e079"
+},
+{
+"file": "prorealtime/directional-state-change.txt",
+"sha256": "cc9b18529081458a391ce0204cf2daad7fd3650ee410970f80e877e967ce1499"
+},
+{
+"file": "prorealtime/discount-band-bounce.txt",
+"sha256": "5491dc09291838df034c5d838e4454a42922e7074920533588f4409c414a585e"
+},
+{
+"file": "prorealtime/double-signal-reversal.txt",
+"sha256": "d2dfb389c736c8e59838fb0fb2911601b09673dfb359e38787be5987adf658fd"
+},
+{
+"file": "prorealtime/downtrend-rally-fade.txt",
+"sha256": "32528397af4cc4505543211aedffa12b9f71003b2c8ebe43be04c15cdccf942b"
+},
+{
+"file": "prorealtime/dual-average-reclaim.txt",
+"sha256": "a11db88030180c338ea0e5f4c5ce8b8a6577d198ad93856a0f77c86f90840645"
+},
+{
+"file": "prorealtime/expanding-band-momentum.txt",
+"sha256": "9bc7fe9bde22f1f65863cc7761f9e033b9cec69f083d8b84cc8145437b61ad31"
+},
+{
+"file": "prorealtime/fading-weakness-entry.txt",
+"sha256": "bc4cc5814df1415d9e24ea14927afb5739e563fb2c297d60e7c665d51e804a4e"
+},
+{
+"file": "prorealtime/fast-line-between-bands.txt",
+"sha256": "4fc5a5cf6d7489868efb6227f506cb52ede13ff91cdce2a25540209d97ca86f1"
+},
+{
+"file": "prorealtime/fast-strength-recovery.txt",
+"sha256": "cf99c0d67bef96a4216dec511c68f798956b3925de43c44fd58177438a6c0d25"
+},
+{
+"file": "prorealtime/fast-strength-state-swing.txt",
+"sha256": "939f74384393434d9c628c032f4849d676fa35b766cc90c28e26d681f934a028"
+},
+{
+"file": "prorealtime/filtered-cycle-oscillator.txt",
+"sha256": "9916c434257064c874e04872a1eb82e5f9d8f01c7f1b3fac9ac2cb55398a2712"
+},
+{
+"file": "prorealtime/first-dip-after-long-run.txt",
+"sha256": "6c2f8300e9b678a0c8d4ffa693c927224895b9d89a3c07e730294bb5dcd3628d"
+},
+{
+"file": "prorealtime/fitted-high-line-break.txt",
+"sha256": "d5a2e58add6057ed8aa10ad02b5164f68cd12fb0e26f98983d929cb1ac8aa613"
+},
+{
+"file": "prorealtime/five-bar-range-oscillator.txt",
+"sha256": "626b54bf5743144434e3f54579c3f5d4c6a481fbabc6719d3b700b58a8a8cb31"
+},
+{
+"file": "prorealtime/fresh-cloud-cross-entry.txt",
+"sha256": "e69533685e5b4fa85d924f5a4a82fb48cefb807d51e18af1005ad34c3bf0e335"
+},
+{
+"file": "prorealtime/fresh-low-in-uptrend.txt",
+"sha256": "531e98d9df08668a084e33d7892aae3cba6e4ebeefe7a6d5a76d2d0c45517915"
+},
+{
+"file": "prorealtime/full-cloud-traverse.txt",
+"sha256": "13fb800089b121a4452b98d5726a2118973c97df9a957188da3ef836715a70a6"
+},
+{
+"file": "prorealtime/high-filter-momentum-hold.txt",
+"sha256": "21d157183dd40c7129b5ac90bc696cb9fd483523124ca8bb3fe13624897d2c2f"
+},
+{
+"file": "prorealtime/higher-open-timed-hold.txt",
+"sha256": "17fbca1dc4bda142d2cd1bfa1ef3d4a839071166f97a498611d3a044fd3e48db"
+},
+{
+"file": "prorealtime/hot-strength-momentum-ride.txt",
+"sha256": "801a2e276c32e292ebedea99379e6380207ed0b6e0c4e561ccfcef2374f8c538"
+},
+{
+"file": "prorealtime/kernel-envelope-rebound.txt",
+"sha256": "2ea5cf33b7a83a217bcc1e96ec7425ab39467e98e02bce9979b75adb3fa58904"
+},
+{
+"file": "prorealtime/lasting-trend-quick-dip.txt",
+"sha256": "fec2a7fb5c79d71b378242fdb30d85bd1335ce4f71b852ee960cc7b00e59fecc"
+},
+{
+"file": "prorealtime/lasting-trend-retrace-buy.txt",
+"sha256": "7f096a609201011bb2cbb6300195352ad2c08233422d0f675c3b2deb3cdb8cd5"
+},
+{
+"file": "prorealtime/layered-oversold-momentum.txt",
+"sha256": "d386c5592df96a01b407d2523a5fee073e9dd1b107aeb26e4016e68a915b744d"
+},
+{
+"file": "prorealtime/leaving-the-low-zone.txt",
+"sha256": "e82ffdf960af6ee58b215fc97b4f9ec59d311066c938d38a4af0acb933b2d185"
+},
+{
+"file": "prorealtime/local-low-band-rebound.txt",
+"sha256": "2fed9d73f248b7c27f2a8d44c5486a47d898671ece8516bc4397e5fa32d92d89"
+},
+{
+"file": "prorealtime/long-cycle-correction-entry.txt",
+"sha256": "000cbad82764725349c30908060ca8bc637a163787bd080c4d8542b6cbe2a924"
+},
+{
+"file": "prorealtime/long-horizon-trend-surge.txt",
+"sha256": "cdcdb705039246e9385335e01b0db5d37761cd6c4f7a8453c600af771a10fce1"
+},
+{
+"file": "prorealtime/long-range-edge-breakout.txt",
+"sha256": "430816b19ad95d94dc2d2e13de91ff1b54674ee3214780de2a5f4b864a4605ce"
+},
+{
+"file": "prorealtime/long-range-midline-trend.txt",
+"sha256": "99b6a7740c2fe48d1f7f2eab29eb3badfef1a18046b0e3d0eab1a2480a67f996"
+},
+{
+"file": "prorealtime/long-wave-zero-turn.txt",
+"sha256": "656cf08bb317972cb9b42cd45322e2c515fd06bb157606cdb4f646ff2a9730fc"
+},
+{
+"file": "prorealtime/major-swing-level-break.txt",
+"sha256": "caf565d3bf5df38d6137b5eda8378082498d50a92a8f046a3b64d74789dd1a8f"
+},
+{
+"file": "prorealtime/major-trend-turn-entry.txt",
+"sha256": "9c62b39b8163af05de5166689055d48b372e66c1690ce416cab0280edb1283ee"
+},
+{
+"file": "prorealtime/medium-trend-extreme-fade.txt",
+"sha256": "d7bc40e3d4bcf1c94d805581948747ba57232b2039186b6922ef0a765938244a"
+},
+{
+"file": "prorealtime/mid-term-average-upcross.txt",
+"sha256": "3145818b1bf832df82a8b57cc2cd477441968efc2554553794b7a3e591e2d6b9"
+},
+{
+"file": "prorealtime/minor-swing-high-break.txt",
+"sha256": "16baa2a2b49a4e7ece26799a3eb03ef19c3e12fd89706c18d04e90740fb1341d"
+},
+{
+"file": "prorealtime/mixed-bar-trend-shift.txt",
+"sha256": "f904a75f980c5c76691783a3eea0db162928f6a656a4e93910d02f8e8abde9a8"
+},
+{
+"file": "prorealtime/momentum-burst-over-bandwidth.txt",
+"sha256": "9b95ef511c662e626c61b68deb612c09a0a3ee022095d9387194f17c18385de4"
+},
+{
+"file": "prorealtime/momentum-cross-strength-exit.txt",
+"sha256": "872289d19ad79c3728c04d8534d53685ed2d20fa37919caeb8c1f486086d1b0c"
+},
+{
+"file": "prorealtime/momentum-line-upturn.txt",
+"sha256": "77a6d6d9d902cc2ab1c6b630bd92654de009585837ff6c80148430e3c55994ea"
+},
+{
+"file": "prorealtime/monday-weakness-rebound.txt",
+"sha256": "ac5f6ba37eaad36c8babbeecfe36aa4c30966c3cafffe5177423ce88827f29b4"
+},
+{
+"file": "prorealtime/narrow-channel-push.txt",
+"sha256": "0c0e31b65eb130559331d9319af8d7820d042a40702cd57dbd3ca7cc73475cc2"
+},
+{
+"file": "prorealtime/one-percent-channel-break.txt",
+"sha256": "0405b7992fc8b1e344f81b93e8a846153a3f3994f32002a84d038a49142aa241"
+},
+{
+"file": "prorealtime/opening-price-trail-ride.txt",
+"sha256": "564b38e90bd083e25700a6dd8b783a19b04af0f569a9c42e8d108754b14ee421"
+},
+{
+"file": "prorealtime/ordered-averages-entry.txt",
+"sha256": "42f3574d06fd73d454af32030788ed1659ad58e2907e34ce9a851a51f43fc24e"
+},
+{
+"file": "prorealtime/oscillator-upturn-fixed-exits.txt",
+"sha256": "691844e70921a3a94bfd524f5a9329cb62b8435a129d2c8edc2e61cd32860f27"
+},
+{
+"file": "prorealtime/oscillator-zone-cycle.txt",
+"sha256": "d8d487829b8825bddd5f1cdebc2d066622223c088d44dded58fe927051173ac1"
+},
+{
+"file": "prorealtime/out-of-the-chop.txt",
+"sha256": "743071b1e9a2bb519e29130d956375f4d939684c9c7a6b94ce20101e77e43253"
+},
+{
+"file": "prorealtime/outside-bar-recovery.txt",
+"sha256": "ee726a865836bf0734f660aade505e8dc0be458996b2c1c3f585cccb3b8e3bed"
+},
+{
+"file": "prorealtime/overheated-rally-short.txt",
+"sha256": "5304779c3d55f7aade404d7c1a6632df19d1886d6ce675a7501bc9d86b7cde4e"
+},
+{
+"file": "prorealtime/oversold-turn-in-uptrend.txt",
+"sha256": "1e46b0c9118fd1f5dbafa2daab357a1e9cfa8e57fb700e0ffacd0021e992cf12"
+},
+{
+"file": "prorealtime/paired-average-flip.txt",
+"sha256": "d2aeb4d689b6160740579c19decd9f72136f3ec959cfca5af48c44ca3b01341b"
+},
+{
+"file": "prorealtime/panic-dip-two-bar-hold.txt",
+"sha256": "bc1ff452c32d4e8c521bbef8c907f6d735293de0c650d8d934ba088eab80c99f"
+},
+{
+"file": "prorealtime/price-and-volume-rising.txt",
+"sha256": "27a248303ce7cc0fbc88ad3331800347070f740be914aae942f1d8557d03e2c9"
+},
+{
+"file": "prorealtime/price-gap-zone-breakout.txt",
+"sha256": "b5562de6a7d8511e6272f1dad72869668bfb73dbdade33ea78f3bc5591e9330a"
+},
+{
+"file": "prorealtime/price-speed-band-fade.txt",
+"sha256": "503360e966882bc4c5de9609833c79e258e77fc2d01a1ce960590240a555617b"
+},
+{
+"file": "prorealtime/projected-cross-entry.txt",
+"sha256": "7706f18656778b9cd98c7e6d64bee46e500f9f74f68ab629f3b46438757f72f1"
+},
+{
+"file": "prorealtime/quick-average-lift.txt",
+"sha256": "491c3e30a4f070d87b47fe498a9cddbe68f94840990fc919a2e19cb274c83a75"
+},
+{
+"file": "prorealtime/quick-drop-rebound.txt",
+"sha256": "7c3943d70fbcb59b6bce712a1e8cc561d699a57226dcc0660823818bdb9381fb"
+},
+{
+"file": "prorealtime/quick-oversold-trend-dip.txt",
+"sha256": "de787dbf089976b511a4b1733f0ea25f0240c02b55107f1b72fe253b1d68402d"
+},
+{
+"file": "prorealtime/quick-smoothed-average-cross.txt",
+"sha256": "a39399eba3018d8458ed61927680bf9a26272a59a0bf8ebc654b89d2a2dd6101"
+},
+{
+"file": "prorealtime/quiet-market-strength-burst.txt",
+"sha256": "30afe8035ab3bf55e7543735383ee9d57ebd0646eff280c82310247f3e13d51a"
+},
+{
+"file": "prorealtime/quiet-range-upturn.txt",
+"sha256": "46b7b9fb89b7d3e470c6f8b72732bc83e97ae3767918265a6c53dfa99ff57bc9"
+},
+{
+"file": "prorealtime/quiet-volume-twelve-bar-low.txt",
+"sha256": "b6a00075eb8124d06f35fd11397c8a494ac5320f46833ecb9cbb1b09e95f82d0"
+},
+{
+"file": "prorealtime/range-escape-fade.txt",
+"sha256": "ead5e8c26ee5f115826f96a104226c5d8377e8ce040b9a066fbe56e75588800c"
+},
+{
+"file": "prorealtime/range-market-band-swing.txt",
+"sha256": "5ff867fb594ef4eec14042e08149f9558611763c847254e9ad96eaeaef71aa7d"
+},
+{
+"file": "prorealtime/recent-floor-bounce.txt",
+"sha256": "baf4bc6081df4c6728e6ff99b38a102ad366d240d83a4543e5fb843419ba256d"
+},
+{
+"file": "prorealtime/recovering-momentum-in-trend.txt",
+"sha256": "8d597d5938e8465901fed4825e90922dca2ba0f7dfb20fdfc2b83bb82c28d9e3"
+},
+{
+"file": "prorealtime/red-candle-snapback.txt",
+"sha256": "d45a5e990d1d06d834abc079fcbf9a95a5bdb06cfbc0eaba8dd80f33577d6311"
+},
+{
+"file": "prorealtime/regression-gap-trend-entry.txt",
+"sha256": "bff964cb02b029d3c2b48192f16233d7a72feff43e4593270e32c16a961ac2e0"
+},
+{
+"file": "prorealtime/regression-over-past-range.txt",
+"sha256": "0de0b7f6888f3a732f900d78b70bad5bce3e0552cc28e7e30b1b6076bc743d56"
+},
+{
+"file": "prorealtime/repeat-oversold-entry.txt",
+"sha256": "3e43dd96077eaace41594e11326fc06559881f3ff5f2814b7e1d4b50f4f305d2"
+},
+{
+"file": "prorealtime/reversal-plus-range-break.txt",
+"sha256": "84ee6fbc1372f182685c16f621f0bc201b577aa752f487a293eae83076601aa0"
+},
+{
+"file": "prorealtime/reversal-plus-trend-strength.txt",
+"sha256": "95501717e767ad88b1668982a701fb7b36a579fd9476b997b652ab38c5800bee"
+},
+{
+"file": "prorealtime/rising-floor-trend-entry.txt",
+"sha256": "918a6630c9121cda92f690f931e2ddbacc897e8354e4af16c277277142c0fbc8"
+},
+{
+"file": "prorealtime/second-order-momentum-turn.txt",
+"sha256": "6763021a3944d9724eb779c6e9730b12dd51a4b9a6bc5f38b8c7ed90f9b48721"
+},
+{
+"file": "prorealtime/short-window-extreme-cross.txt",
+"sha256": "6e6c0a112598aa5e244d90493f4c578f4249831799fd82b6a0dfb8b5a9dc6cec"
+},
+{
+"file": "prorealtime/simple-average-ride.txt",
+"sha256": "7d0bd1a2a5e3db5269f4f52c38c0e0ce0951bebb7e90ae68899b0c6d3c6bbe39"
+},
+{
+"file": "prorealtime/sliding-strength-rebound.txt",
+"sha256": "4abcd2967f01ace9b990382564829ec8a0c3897209f542042a83c9288360ecc8"
+},
+{
+"file": "prorealtime/slope-direction-follow.txt",
+"sha256": "d94110ed62262351eb307fab60e8abc0dfd443a3592aebd1ac70474676b84ab4"
+},
+{
+"file": "prorealtime/slow-candle-trend-rider.txt",
+"sha256": "b9b6b1cb4f253a53753a0ebe60fa314f9072faca22dbd5763c276c2e4adec1ef"
+},
+{
+"file": "prorealtime/small-gain-dip-trade.txt",
+"sha256": "41a83e5743bcbfd02b7c80b2707827a913d2d65d5532babf0d76426b9ba89952"
+},
+{
+"file": "prorealtime/small-upturn-below-average.txt",
+"sha256": "360d0246fd610d59c63184e11455eddc1e39de122b5ef0ac25ba55049c9f0818"
+},
+{
+"file": "prorealtime/smooth-path-trend-entry.txt",
+"sha256": "99a4ca2a6af4326afe5caaa7ff2df5ff8b56cf65f833a9496ec1860b9f1c7be8"
+},
+{
+"file": "prorealtime/smoothed-extremes-reversion.txt",
+"sha256": "3bdcbd4e1ff82c12b9b33f34a242c50147fcb53292287730a692eaeddb637153"
+},
+{
+"file": "prorealtime/stacked-trend-confirmation.txt",
+"sha256": "1f1b421ff80c643f71d92df8fdc07f817fe3678a8160d123b8ee45932be71d47"
+},
+{
+"file": "prorealtime/stacked-trend-green-bar.txt",
+"sha256": "46ceb410e2466a2933135ce77c2809d16eac859432bf48b7ae220964c5a62030"
+},
+{
+"file": "prorealtime/stair-step-decline-bounce.txt",
+"sha256": "e801544b8fa930aae1ca5eaa6b3f8d7295857ac3e66a3c769e92ededf290cbe1"
+},
+{
+"file": "prorealtime/stepped-oscillator-cross.txt",
+"sha256": "5159cbbb879d9b0d032c4bdc029cdc35687ce1b058ceaef2924453163cf934ae"
+},
+{
+"file": "prorealtime/stepping-range-levels.txt",
+"sha256": "6e91c0bbf90d75cfdd9ba4b519660837955e31758013bf30a96bef0285d343b7"
+},
+{
+"file": "prorealtime/strength-checked-trend-cross.txt",
+"sha256": "a78c2856fe68684a68d7646934255dc7e3aa41d2facce18de7d18e41eaefc25d"
+},
+{
+"file": "prorealtime/strength-line-trend-entry.txt",
+"sha256": "8ba327e3772414c602b72d6adc6efb18543e4632b8e999091eac0a09c60b6897"
+},
+{
+"file": "prorealtime/strong-reading-breakaway.txt",
+"sha256": "685f57f9ad8ac918d97e72d03be21a8558076f94a3a096cd90fe468d8deea9fd"
+},
+{
+"file": "prorealtime/swing-point-trend-entry.txt",
+"sha256": "6d67de172a286162720a1a84aa8b192099c0655173e4a1331eb835df804a03fd"
+},
+{
+"file": "prorealtime/synchronized-cross-entry.txt",
+"sha256": "b8f26c834ac5f705de4a82bc46f5e213509188076c852d2411d1d6613799de43"
+},
+{
+"file": "prorealtime/three-speed-strength-vote.txt",
+"sha256": "447e68f1b6d338f1660be688fc7794e8e27180f75747a8820ee61a47d3f1f620"
+},
+{
+"file": "prorealtime/three-step-weakness-buy.txt",
+"sha256": "24ccf5efda4fc69d499b3586c144a05b3f6fccb5a9af28420f896aedf8207ae8"
+},
+{
+"file": "prorealtime/trend-side-extreme-fade.txt",
+"sha256": "45a820bf2a9f8bf46d4d832028c835b91c7741cf5795da55e4973fc2a4759efa"
+},
+{
+"file": "prorealtime/triple-average-alignment.txt",
+"sha256": "77a965017a50a15067af2bd473b009584eee68a2922f5769a395ef2c2e0e3d36"
+},
+{
+"file": "prorealtime/triple-average-breakaway.txt",
+"sha256": "debb28d99daddaa9a0b5b117948497ec77255f506be1a65c15ed4c5d049d4b62"
+},
+{
+"file": "prorealtime/triple-momentum-agreement.txt",
+"sha256": "61d2aab88e7467e2508f53c74714b998aabf8b6017b66c483c7a3e0391846421"
+},
+{
+"file": "prorealtime/triple-smoothed-momentum-entry.txt",
+"sha256": "105aa67975511f35d686f09b1dc939d06ade7480fbace55692da66b35a6758b8"
+},
+{
+"file": "prorealtime/triple-trigger-volume-surge.txt",
+"sha256": "5390e2d3d246b37c77bdd5ed6590d2c515f11e98f7499b0ab1b5a737744ec352"
+},
+{
+"file": "prorealtime/two-bar-range-bottom-buy.txt",
+"sha256": "c5b94c4f4893628ca62249910e87760e3b1c945301a059f3d51970699caea0f7"
+},
+{
+"file": "prorealtime/upper-range-breakout.txt",
+"sha256": "01bdefa876a058991470c64bedc31dc1727094fcd7641f32afa9c887e538e68d"
+},
+{
+"file": "prorealtime/upper-zone-momentum-hold.txt",
+"sha256": "84dd6223f70fbbfb145fba267c19e5ae87a4aff4539964a24dedfcc997f941a2"
+},
+{
+"file": "prorealtime/uptrend-band-floor-buy.txt",
+"sha256": "8283d6873cab5294dbea82ab68d780ba334621367e79aaf26803c2713c33846b"
+},
+{
+"file": "prorealtime/uptrend-lower-rail-buy.txt",
+"sha256": "4d07788cca764f658c09da6f4e57ba0be6193b39b37bcfb6fecd37020fd8e1a6"
+},
+{
+"file": "prorealtime/uptrend-red-bar-entry.txt",
+"sha256": "8785c5ecb0a2c420177adbc1457cb49f5a96edaccdcf4f8849f54b00152944eb"
+},
+{
+"file": "prorealtime/very-long-fitted-channel.txt",
+"sha256": "26858ed4d9bd57c71c62216dd2c15f1ee8097d5288045ea9984b6c67d78be860"
+},
+{
+"file": "prorealtime/very-long-trend-dip.txt",
+"sha256": "e28a8d07f8ab52ea9f884d30478b487332c71211ea7434d1f5fbd5dbbaa0a488"
+},
+{
+"file": "prorealtime/volatility-floor-trend-ride.txt",
+"sha256": "818685ba2bd2dc532b66e55f783a19a9e77d54831eea52f255d32f1053a5658b"
+},
+{
+"file": "prorealtime/volatility-release-entry.txt",
+"sha256": "38a23b6058b8fa417652b467ec85d4c958e56bdbd8af9ca481c80a64b5629145"
+},
+{
+"file": "prorealtime/volatility-step-breakout.txt",
+"sha256": "6192cb02da48b6a5827114bd84675c171c8b60f01efa4607aeafc66028c21815"
+},
+{
+"file": "prorealtime/volume-flow-pivot-cross.txt",
+"sha256": "952c208e993f18fe7630c2410c7e6d82d51e69bf73a305ce0884f4101862f927"
+},
+{
+"file": "prorealtime/wave-oscillator-low-cross.txt",
+"sha256": "bbb68e104f3ee58f7389c19c41fa95dbf922c23430ccdadb5291c7496858c992"
+},
+{
+"file": "prorealtime/weak-close-recovery.txt",
+"sha256": "bd9f40f39f329f9320ad8af573b35c45f14d94912345a296af67db459c1f32cb"
+},
+{
+"file": "prorealtime/weighted-band-trend-dip.txt",
+"sha256": "35073f358869267d7dc41f1515d76457e7b06f63db7e30ea3c4c6c8cb46d7c61"
+},
+{
+"file": "prorealtime/weighted-band-trend-flip.txt",
+"sha256": "a3493d403befef2b70dbee1bbabf1cd97476cc79e8861356b9b08a0d889dde4d"
+},
+{
+"file": "prorealtime/wick-spike-entry.txt",
+"sha256": "7bbad127fd2566c519f46c0fb1d9a47c05b37ca3d8e01c8aaaa0943a5b0f35e6"
+},
+{
+"file": "prorealtime/wide-bar-momentum-follow.txt",
+"sha256": "f7b7163c0f34d66b35993050206a70f16a05f3eb12cf3faa977fcf370f96803d"
+},
+{
+"file": "prorealtime/wide-target-trend-cross.txt",
+"sha256": "d615d609d978644fae722c9da9b5cc88f7cc983ed6f06b69bd4d94020f411fca"
+},
+{
+"file": "prorealtime/widening-gap-momentum.txt",
+"sha256": "08dc6dccae75d1c4380a7fd0edac011578041554cc9b716ee1e12ba72f1a2cef"
+},
+{
+"file": "python/above-the-cloud-entry.py",
+"sha256": "db8da1cc620be9b737fea1d4b46c51c1f0704de8c946732822794e379f1285fc"
+},
+{
+"file": "python/accelerated-oscillator-trend-buy.py",
+"sha256": "02cfe7d9890a3487df1c6de3deb32382f4b115026f2e2a8e55ed62d84f916c82"
+},
+{
+"file": "python/accumulation-band-rebound.py",
+"sha256": "c0a9b187e167f462903a3c63b389cc00d147520fd754128cabf0cf0993dc2c1e"
+},
+{
+"file": "python/adaptive-support-trail.py",
+"sha256": "3eaa97eec61a6d6049161f6cf16d07f914d44a67e34ede986d4c08ec83243795"
+},
+{
+"file": "python/aligned-momentum-trend-entry.py",
+"sha256": "af58976ff4d5d319cc3099cc97fb93814ebde462ae3f31e25c1823e1b8ed6ff1"
+},
+{
+"file": "python/alternating-swing-signals.py",
+"sha256": "3b2c071c6c8dfeee8e070c11f0d61d2b2f2824e1402109bebd031aff37183017"
+},
+{
+"file": "python/average-band-escape.py",
+"sha256": "4d24fbfff3933cfea05b1594915cbfc79ed4172c02b6656985a52a2058a3a255"
+},
+{
+"file": "python/average-gap-threshold-flip.py",
+"sha256": "ba7caee81201f6844b9506ea472f4f2372f89d842cd1afe38d1643cd417972fa"
+},
+{
+"file": "python/averaged-candle-fade.py",
+"sha256": "9577eb811d537be34400f13aef9c70b84bc74f8d35d09995a84d6e4895242c4a"
+},
+{
+"file": "python/band-edge-day-reversal.py",
+"sha256": "74369291be9f5814df5ab07ac9b65a6dc42d2cc0b49bae118281cd97d411a184"
+},
+{
+"file": "python/band-or-strength-dip.py",
+"sha256": "c1d2addf30a4684761dec0e1a0deaefa825c9050daaa56abb998569849571935"
+},
+{
+"file": "python/band-re-entry-swing.py",
+"sha256": "b18b7075d3a0f5bb547f968d092e77127bd36ddb8663d6ad5f4bff2383aad0af"
+},
+{
+"file": "python/band-touch-early-turn.py",
+"sha256": "d2d9098f6d2267a715a815937d0cd05caab8581f21c12cc6e4661c5519a884f1"
+},
+{
+"file": "python/below-average-weakness-buy.py",
+"sha256": "a1c8b58824d234bd16f5bb3b532d0e2898c4ea1102f78e1e085ba0e8bd9ef2f7"
+},
+{
+"file": "python/between-averages-upturn.py",
+"sha256": "436e110a6782f913fa99e43f6398ea6a98b265847106f167ba8dca34bf97e9d8"
+},
+{
+"file": "python/blended-trend-band-break.py",
+"sha256": "9993c1ff17e41dbb40450be1e0174088367084fc0ed76cba7c292359365c6a31"
+},
+{
+"file": "python/bottom-of-bar-buy.py",
+"sha256": "50aba766ef0b25ca4a39bad47dc8312b0f6958955a907810210be527a14772c3"
+},
+{
+"file": "python/brief-dip-in-advance.py",
+"sha256": "c8cc8291b4cce2efce85eba77fde8850acfcc4962b0eeaab56f09f4bf463a94e"
+},
+{
+"file": "python/brief-retreat-trend-entry.py",
+"sha256": "cdc636bbc36d8bf3cad457728a51c81abde1ab19a082f117182146a9acfe331b"
+},
+{
+"file": "python/brief-weakness-trend-buy.py",
+"sha256": "4d270a9ba7cf983c65e443f43079b87a603db5174958177679d6c633cbfba0c9"
+},
+{
+"file": "python/broken-pin-bar-trade.py",
+"sha256": "4207ca677d948a3453f5f8331e44afa422bb60d58f61203dfd735b46ab63513a"
+},
+{
+"file": "python/buyer-strength-combo.py",
+"sha256": "d3d5151372e73727cc7b2251ffc94512755911681dbd20f3817605091a3fa380"
+},
+{
+"file": "python/buyer-volume-breakout.py",
+"sha256": "b24f52a9695e4d606a73c229efbe3dcf2ff4f11b1d7103df2ba3f6031989f60f"
+},
+{
+"file": "python/calm-rising-trend-entry.py",
+"sha256": "73e3ebb6fa39cee1a309e89059ff1b5e589a5ab82de287d12a224e23a53ab63d"
+},
+{
+"file": "python/capitulation-volume-turn.py",
+"sha256": "f34633843264a9caa4eb54aea0fddc82c27f00178633ef7f1d8cdb51b9e606e0"
+},
+{
+"file": "python/clean-advance-streak.py",
+"sha256": "fa5cb788fda2eef3a657d60597ebe8100b5f6c95e14a7da8582dd55432318d12"
+},
+{
+"file": "python/composite-oscillator-step-cross.py",
+"sha256": "e2a015cd4ee5a6f9ac39df92c4e9af9d079ec52b346b776c6651f2aaf8662768"
+},
+{
+"file": "python/consolidation-box-break.py",
+"sha256": "5614639da36f64414e6697389c3ea0ee6b1c50583f2f9c39ea6553d0db425393"
+},
+{
+"file": "python/contrarian-cross-quick-target.py",
+"sha256": "def942cd064631fa16c1082246e87d6ddc1eb430bde7a4c33c67336226b03df8"
+},
+{
+"file": "python/cooling-strength-entry.py",
+"sha256": "bc33a95e4aedb86a3fcbe91f324a620b15e4b9af8385e0f1ce5390790970aa21"
+},
+{
+"file": "python/cross-then-three-up-bars.py",
+"sha256": "a80303d710dbab70af163f3ebac5a202637e26017ee3ce0290bb238552fe0ce3"
+},
+{
+"file": "python/deep-cycle-low-turn.py",
+"sha256": "4ebda2f8c8f447ffb027e14307cbdbdcf02ad044824ed16769404ad14f609a28"
+},
+{
+"file": "python/deep-dip-momentum-flip.py",
+"sha256": "93c1608e20e9056042800a265318112528e791f18310a2b846a18d20e29703d4"
+},
+{
+"file": "python/deep-drawdown-buy.py",
+"sha256": "2c50d0422eecbebc7588c93cd5c3f776af5207c9897a6f9f7e4b469b5885594e"
+},
+{
+"file": "python/deep-extreme-trend-fade.py",
+"sha256": "b8f644a12289323019cdb27488bcbec99f16565570811c20b4f03d22e693d506"
+},
+{
+"file": "python/deep-momentum-trough-buy.py",
+"sha256": "3e4ed01697380b21e3d63dd6e3481f7a438ed64adf6218d29c7bf3b37bd7b3dc"
+},
+{
+"file": "python/dip-to-prior-peak.py",
+"sha256": "7a695f1525f59b30401848e9cdb101a91efeba0601aec9beb976eed18acd080e"
+},
+{
+"file": "python/directional-dip-cross.py",
+"sha256": "6a2d5dabe3c9d7051b7ad277cdca113df47a97768ba1a7b64026b1dc597b7ba5"
+},
+{
+"file": "python/directional-state-change.py",
+"sha256": "73562ca0d378d8616cf5587dfe3e82298eb449e501d652f6a9249642115a3d13"
+},
+{
+"file": "python/discount-band-bounce.py",
+"sha256": "8b66fcb1e3365b1d866d6f52e329a480e4d564c30a84a5ecd4771da1b7c3466d"
+},
+{
+"file": "python/double-signal-reversal.py",
+"sha256": "d2791a5a9b4b93de95cea9152ef81ed117e10c28a3305f44bb082bc679f4373e"
+},
+{
+"file": "python/downtrend-rally-fade.py",
+"sha256": "15f4ab671ed688812e7d4b16a22f9f946c2a1d64ea865931ba4e4d8db6ecc921"
+},
+{
+"file": "python/dual-average-reclaim.py",
+"sha256": "4153128be3e7f3d2ed6398328f8f612b049a563251dd35d179b97dd499d866b7"
+},
+{
+"file": "python/expanding-band-momentum.py",
+"sha256": "4126c38578e680e3445310b824cda15c810ca91d2d89d255ef645413d02c38a1"
+},
+{
+"file": "python/fading-weakness-entry.py",
+"sha256": "e713dea186f341fcb902c9f8570cdfd83bc57d8e0099d32d046571c249d73eb2"
+},
+{
+"file": "python/fast-line-between-bands.py",
+"sha256": "ac8d1f87fbb41ddc8cc83b0a8012fa62f9c1d34f985efe66fc88da9eb8bc1909"
+},
+{
+"file": "python/fast-strength-recovery.py",
+"sha256": "633401d4145d4baee4e2e016305aca73b8fa0527b7e1184c012afe7ccb9a158a"
+},
+{
+"file": "python/fast-strength-state-swing.py",
+"sha256": "471a4fc09ee80bbe6c9f884d8bdb43e542506804f45c03107c6982fca0e780aa"
+},
+{
+"file": "python/filtered-cycle-oscillator.py",
+"sha256": "6959dbabf4e5ffd26d46677ecf678d728eb3c9f38602405fb5356c536a722a64"
+},
+{
+"file": "python/first-dip-after-long-run.py",
+"sha256": "a3f1f0b0b66c39c542d3587caac5d79a45ab3f23d52ddbd4eb0da0508ed989c7"
+},
+{
+"file": "python/fitted-high-line-break.py",
+"sha256": "c5d5f4a8816bb51fad83609188ba9a65c6ef5d0fa8e14fcec57a483e8a42343a"
+},
+{
+"file": "python/five-bar-range-oscillator.py",
+"sha256": "8afff2b92b1627996fe063f2fc80d37aff8a0106697432d06138b77f5b720938"
+},
+{
+"file": "python/fresh-cloud-cross-entry.py",
+"sha256": "17be78ccae4a22d30598bae2e26a616f8ea6efd8d573f78efb35137c24db75b2"
+},
+{
+"file": "python/fresh-low-in-uptrend.py",
+"sha256": "74f4b02cd7198382532d245474afdf19bda4a849bd995ca9371b91644463f4dc"
+},
+{
+"file": "python/full-cloud-traverse.py",
+"sha256": "7ae3bcb8cfbeee593194f49b2dae33afab4d6f2e196ae209a25e0bbd4f9818dc"
+},
+{
+"file": "python/high-filter-momentum-hold.py",
+"sha256": "0f647c1df4325eefcef22a176829c391c48ae9271a232c367fb54d4a507aa468"
+},
+{
+"file": "python/higher-open-timed-hold.py",
+"sha256": "c53976d7ddfef9603bd46e8e64a52648a91512aa8ce267217a4982d28378f4ac"
+},
+{
+"file": "python/hot-strength-momentum-ride.py",
+"sha256": "00482c6ea4eff8d099e91076cf35752365f904c09190d8a7da33e2b813122ac7"
+},
+{
+"file": "python/kernel-envelope-rebound.py",
+"sha256": "5e5decbc639c0e3ec922345c9204948a526e8b641309e45108813bb68e57efe4"
+},
+{
+"file": "python/lasting-trend-quick-dip.py",
+"sha256": "56adca15475f8f350693d93ef272d1eb988ac516212c51c1243316ea685b915a"
+},
+{
+"file": "python/lasting-trend-retrace-buy.py",
+"sha256": "8567692e8c90ce2bb57475640a8be306cc4156f423f6cda9f23e6e46fb8e3861"
+},
+{
+"file": "python/layered-oversold-momentum.py",
+"sha256": "e2d5e4c85bf9418dda9030d1b24e5a82bf75f5a1d30a6475fa1b5be2b63da56c"
+},
+{
+"file": "python/leaving-the-low-zone.py",
+"sha256": "af49c978b39d432ff81a1e7b90a1e4a08e7e1e372a61224eadebd4acc03de6d5"
+},
+{
+"file": "python/local-low-band-rebound.py",
+"sha256": "7550a59c31300f4f4ab32ac907c13aff11b9c69cf2f8ddf019fa9129d455c44e"
+},
+{
+"file": "python/long-cycle-correction-entry.py",
+"sha256": "9bd16211b3f379f20f1c8cfd632253983758391cdd72ac5f6bd905244a9cc2c5"
+},
+{
+"file": "python/long-horizon-trend-surge.py",
+"sha256": "f57a6e49c87d3ba0b2f1dfba3d622fd8a62f4e83c8b6a216f2b9c8caa3bea82e"
+},
+{
+"file": "python/long-range-edge-breakout.py",
+"sha256": "3ea3891d9ea062a3a1ad05f4d41a4ef9d0a68f9a29a58b2d121617847c608260"
+},
+{
+"file": "python/long-range-midline-trend.py",
+"sha256": "a94ad0794167aae8cf274da745e1a931cc22034d442f5eb39f3672433f92f504"
+},
+{
+"file": "python/long-wave-zero-turn.py",
+"sha256": "4f73d46edde69f438bcd6f6a4309bdce8c7d626e418e18880bbb6b498a00d50b"
+},
+{
+"file": "python/major-swing-level-break.py",
+"sha256": "ea97adfa8c40fef6941eb7ef24aa7a12fb6805db89d269512273fa6ad71f1150"
+},
+{
+"file": "python/major-trend-turn-entry.py",
+"sha256": "a979c0165d6155f1b8dcf6724713c9775b541a361e84775da0804368f9ea959d"
+},
+{
+"file": "python/medium-trend-extreme-fade.py",
+"sha256": "d73cc1028dc8d09a218a611787ed70254bdeb417ea8916f243e0f096820e66e1"
+},
+{
+"file": "python/mid-term-average-upcross.py",
+"sha256": "d779951add9e415bb80ec34f7d7fce2ba636b1ef48dd2312a8fe06c39b1d6a39"
+},
+{
+"file": "python/minor-swing-high-break.py",
+"sha256": "6bcd694cdef2a3745c467ebfdf0dc8747aab160a2c890b8d2fecb50b4a9c2eef"
+},
+{
+"file": "python/mixed-bar-trend-shift.py",
+"sha256": "ed07044b26d5ac909c54814e4453b99f510b497ad5d2a0ad4f5639909dfd514a"
+},
+{
+"file": "python/momentum-burst-over-bandwidth.py",
+"sha256": "381351c137c49263afa7d53341c2db278ef21d940aabf4224e623840c10f2890"
+},
+{
+"file": "python/momentum-cross-strength-exit.py",
+"sha256": "aa82e9d0683da1a39459ec3f146ec2998050419d5ef0f184815b8fdbcfb9c431"
+},
+{
+"file": "python/momentum-line-upturn.py",
+"sha256": "b5702e86f259099463734adde75d5b7d76acfca8ef0ca4b3d7e9dfa4a4bab3ff"
+},
+{
+"file": "python/monday-weakness-rebound.py",
+"sha256": "051dcaaffa05397e092d77f5224fe2e81889e988389309616a1d31102901a533"
+},
+{
+"file": "python/narrow-channel-push.py",
+"sha256": "ae7272b98b383e8ea3221d275187199bfc829c19de27035f2f16f8cc85ab8b8f"
+},
+{
+"file": "python/one-percent-channel-break.py",
+"sha256": "0ba84fc1fe8263d5efaae6f613d6707fff4d05cd3b6cb228ac86eefff9803341"
+},
+{
+"file": "python/opening-price-trail-ride.py",
+"sha256": "e8fd0758487d1d103df8697d8bf3208295213f2095bcd007b65677ce1dba1961"
+},
+{
+"file": "python/ordered-averages-entry.py",
+"sha256": "8782b5a21d8830ef6c040d8bc6602c3870e82164498190c8046f75a808182330"
+},
+{
+"file": "python/oscillator-upturn-fixed-exits.py",
+"sha256": "f580d1349c8591b6dd50a3a76186fac51f42eadd9ec9359eaef814ab81c04d5d"
+},
+{
+"file": "python/oscillator-zone-cycle.py",
+"sha256": "3aae9066c48a7ed36bf8eb785d29637a04452904dca3aad12ce0e028b85715e9"
+},
+{
+"file": "python/out-of-the-chop.py",
+"sha256": "ed00a5335d99da1aa57ccc866d3a9a05ec66e4c1ebfdf8299788528aac8a154c"
+},
+{
+"file": "python/outside-bar-recovery.py",
+"sha256": "0792f03bedfe731241d91e6c8ebed1f1ae326558ee98051b48db59b3e3463a24"
+},
+{
+"file": "python/overheated-rally-short.py",
+"sha256": "3ba28ea6f8a9fde4771aa76403c11f65f2ef7b01479867406d4987e50c984ffe"
+},
+{
+"file": "python/oversold-turn-in-uptrend.py",
+"sha256": "fb14a7477aa425311649b54c4b2e77f73fdf8666772be339d2a066e15a40c51c"
+},
+{
+"file": "python/paired-average-flip.py",
+"sha256": "2131b91aed864f614099fc27a87da5ff2a6406b77454f9804f0d71f76211d80f"
+},
+{
+"file": "python/panic-dip-two-bar-hold.py",
+"sha256": "5b20c24bb947883ad5e3e26cdb2b55e7e684019c68aca3bd6118ccd2c397f19f"
+},
+{
+"file": "python/price-and-volume-rising.py",
+"sha256": "71fdcf3948a55a60451e9ef44d2a3f12abfb50f938025c1ba5b2448ca0a6590c"
+},
+{
+"file": "python/price-gap-zone-breakout.py",
+"sha256": "457851e7f8eda0a8db7615176751cf510ceb4e4c2014bf2039febc84ee948191"
+},
+{
+"file": "python/price-speed-band-fade.py",
+"sha256": "f687ee77fc6e5bf1cbc53271e135ebc46f334e92b22b82969f773e0a10b2e373"
+},
+{
+"file": "python/projected-cross-entry.py",
+"sha256": "162063c08374abfa9866419c3800ff92cb676476eafd5982c04377173bb298ed"
+},
+{
+"file": "python/quick-average-lift.py",
+"sha256": "1abae5c7b3af40e3b35db17e0d8eb8e4313dfc06abe3c573094fdbf46febcef7"
+},
+{
+"file": "python/quick-drop-rebound.py",
+"sha256": "a80a7c88ef540adce06c57ce62fe3ed02a644d17cc8caea69278225cdab63805"
+},
+{
+"file": "python/quick-oversold-trend-dip.py",
+"sha256": "be6a98d7c88588a13b6f6c72e79124ad32f3be0628ebe8d0cc0bd1f7aba3309e"
+},
+{
+"file": "python/quick-smoothed-average-cross.py",
+"sha256": "6d16d22dddf9097634193e129acb45a28c7a9c93a984576840d78dae55e794f6"
+},
+{
+"file": "python/quiet-market-strength-burst.py",
+"sha256": "b315a8f13e20b81e04c50cf92dd6aab3be174ef04d2af23c579ea7997f8ec579"
+},
+{
+"file": "python/quiet-range-upturn.py",
+"sha256": "a0114ccfedd3bc89c7eb82a0d901c1fab1d7844b67d26c641075a7251426b9aa"
+},
+{
+"file": "python/quiet-volume-twelve-bar-low.py",
+"sha256": "0a5307e08ad95cd4228ab2b1e1ea24eafdc54d0be9677d21980f2d65b1da5986"
+},
+{
+"file": "python/range-escape-fade.py",
+"sha256": "575435298b7a31fa2610f40878c035061269424685933eb1197841a8f2770879"
+},
+{
+"file": "python/range-market-band-swing.py",
+"sha256": "43cd4e980a31b1176d6c8c8ff8af5b91384ced6dfdbd8acb725cba383fca3ac9"
+},
+{
+"file": "python/recent-floor-bounce.py",
+"sha256": "2d7c8ed6051a11dc616c8a7c1b0ce48e9723bd8c4c03b70177bd510c2293ba57"
+},
+{
+"file": "python/recovering-momentum-in-trend.py",
+"sha256": "dd3f5e317aca74e58f73732858957214403ca0cfce5dc8bfe28e2837fe2ac7ed"
+},
+{
+"file": "python/red-candle-snapback.py",
+"sha256": "e13e79c32b21f071fd022beda6e2e5968255f0f135f6cff973f837eb579bfe9c"
+},
+{
+"file": "python/regression-gap-trend-entry.py",
+"sha256": "4c02592f4fde3e88a7286ae3641b8f4f32db20d28b418db2dd27611073bf6ec1"
+},
+{
+"file": "python/regression-over-past-range.py",
+"sha256": "d577e9d9da5354792fb957e968309ebf0a70c5818b38db562930b01b2f13bbad"
+},
+{
+"file": "python/repeat-oversold-entry.py",
+"sha256": "6a58e7f88d5aa246f2728eb6a2c91a8426606303ef0f4e572ee8f1272b857c4a"
+},
+{
+"file": "python/reversal-plus-range-break.py",
+"sha256": "8ceadc920c259d239593dc824f140b840fe643aa98113fc69e3c594efef1b1b5"
+},
+{
+"file": "python/reversal-plus-trend-strength.py",
+"sha256": "c4edd2e7604c3b2d1a11d1948ee8f75b63cf9824f9c8f638339064538a43e89b"
+},
+{
+"file": "python/rising-floor-trend-entry.py",
+"sha256": "ed96f0989b54f303c174116e40ee6141a2d7d7170ca1e3abd4692fd15e82d1eb"
+},
+{
+"file": "python/second-order-momentum-turn.py",
+"sha256": "e295390b762dbe1ad5cdb0a106a86dab6569505f3b93543d74f685b6da4b11c3"
+},
+{
+"file": "python/short-window-extreme-cross.py",
+"sha256": "185c349852dfd39c1b2f8f661003cbadb34c2ea317e0c34e51be8834479192e5"
+},
+{
+"file": "python/simple-average-ride.py",
+"sha256": "ef1b702daf92bf056c5df9433719735f64a44bd9e61e10a8a531610fb92e6d86"
+},
+{
+"file": "python/sliding-strength-rebound.py",
+"sha256": "9a7a04c04d11a8c86bd777f63e5507d5394f9a13f5fbd961914dc7033f999c44"
+},
+{
+"file": "python/slope-direction-follow.py",
+"sha256": "25c3d9cba0b6d5b77985189295d972a68fef9a54884cd20eac7847275f4bcf15"
+},
+{
+"file": "python/slow-candle-trend-rider.py",
+"sha256": "e06d750465c94a7926125d33c9f18be99735e3516118a7dd0864e3d6a9226923"
+},
+{
+"file": "python/small-gain-dip-trade.py",
+"sha256": "d7f098d2b58256f13444302790c2a9c65dd273f1c05826a4e9dc8c62ccd3b91c"
+},
+{
+"file": "python/small-upturn-below-average.py",
+"sha256": "8a1f2f4b18aa09c1c7840e97d45c3239b563c7d13812184bc50bd5407076af21"
+},
+{
+"file": "python/smooth-path-trend-entry.py",
+"sha256": "0cb4f7562974de89ea376652974d6765966f8c36237a147b8412ad103c9ed085"
+},
+{
+"file": "python/smoothed-extremes-reversion.py",
+"sha256": "6e37937bb5a8ae342b7a7dd03e48a6c327fa2d039d4f2c4c82ab6a534c754b2f"
+},
+{
+"file": "python/stacked-trend-confirmation.py",
+"sha256": "e69d78651aa096c659bc321d7a0d274e600a385ed02eb1c93bbfd127203f40fc"
+},
+{
+"file": "python/stacked-trend-green-bar.py",
+"sha256": "a913c0f86720d94a38ed5032bf415e7d1aed4dbc82504a80041bf88883972d5f"
+},
+{
+"file": "python/stair-step-decline-bounce.py",
+"sha256": "97f044a032a12f926b31cc73cde7e147799eed8d26f097605720834d5475d344"
+},
+{
+"file": "python/stepped-oscillator-cross.py",
+"sha256": "f8e7b20d39a3b3492a9c07b3137cc5459f02db6b40f4c28afafb4bef0cb48720"
+},
+{
+"file": "python/stepping-range-levels.py",
+"sha256": "7e3fef73933e9e2e8d78ccd10de09f635b9f9e4050a06350337db941d27a1b26"
+},
+{
+"file": "python/strength-checked-trend-cross.py",
+"sha256": "ed6eda484154497fa63daffacb58bd170129d28a632c8a254bc69655ff756542"
+},
+{
+"file": "python/strength-line-trend-entry.py",
+"sha256": "544113d89920f51ba752318271e834cb37bffc19f2935bb2fa01f76e15d5ae6d"
+},
+{
+"file": "python/strong-reading-breakaway.py",
+"sha256": "d9f0ee5404d4791df4ae79a14e2d65d0722ffaaf2a1b2abd7da0a5253570cf18"
+},
+{
+"file": "python/swing-point-trend-entry.py",
+"sha256": "475172e5b8b59e41cb98bb3d09055fe702d3e55ed378c98f54f8388a783ef0f4"
+},
+{
+"file": "python/synchronized-cross-entry.py",
+"sha256": "e6b7b6671d505671ea4f0a6fe0e5b1dd258cdfc39202c832bbe070b8a6e57661"
+},
+{
+"file": "python/three-speed-strength-vote.py",
+"sha256": "760ef1d29afb2ef80acf01225f264fd655f7926a9a42ee5eca99e1152a929f8d"
+},
+{
+"file": "python/three-step-weakness-buy.py",
+"sha256": "eefab24632a626c3ebc4b2b7524018650f43985e99abc8be15231a96e2e5c148"
+},
+{
+"file": "python/trend-side-extreme-fade.py",
+"sha256": "4c3494159ac075c8d0eaa188c085ff1e6c7544b7db12976ab4f4ba60535b6f13"
+},
+{
+"file": "python/triple-average-alignment.py",
+"sha256": "dca9bcfa7a5a8231fb8204e6497e812a85737aafd571db1300458493115865aa"
+},
+{
+"file": "python/triple-average-breakaway.py",
+"sha256": "117d231d732ca3f2a386a01ba9f7b684aa12d27c2f879c10c8ca2b256581d548"
+},
+{
+"file": "python/triple-momentum-agreement.py",
+"sha256": "e3127750ccc191e82bb079ff00ee790d41435cc3be101425bdfac437e2b4b6f1"
+},
+{
+"file": "python/triple-smoothed-momentum-entry.py",
+"sha256": "939e091339734fdc0f0b97a777f427fdd1b0aca952c1dd8a10a4c855def74839"
+},
+{
+"file": "python/triple-trigger-volume-surge.py",
+"sha256": "ca6dff0bec99334cf2579fcd799109d42c98922b27a71adce20511d50f514239"
+},
+{
+"file": "python/two-bar-range-bottom-buy.py",
+"sha256": "80c2acdab4b045275dd1eb84566525d1a672cde78faa22c6b8980942488fd908"
+},
+{
+"file": "python/upper-range-breakout.py",
+"sha256": "75618d1a74fca3aa7a37ea440186c280be567cf255949e85ef0071b4a1963537"
+},
+{
+"file": "python/upper-zone-momentum-hold.py",
+"sha256": "bb9ee50876f482a4e529f7062777b8413d05a686ed28e634d5f781fb384999d1"
+},
+{
+"file": "python/uptrend-band-floor-buy.py",
+"sha256": "d14ef2f863c7d6fc1e9439e59c59c7627336dd9f7c89e4f8054101e0bc25974c"
+},
+{
+"file": "python/uptrend-lower-rail-buy.py",
+"sha256": "fa75fdbcab2c8f0ee81bc762e396abf94c16732c938f4d03b73e5b23f5a88efc"
+},
+{
+"file": "python/uptrend-red-bar-entry.py",
+"sha256": "e86760894808df769d9cfb36a27bf60e50eec9614bccd8b25968e250c99ed330"
+},
+{
+"file": "python/very-long-fitted-channel.py",
+"sha256": "ccf2f8ec034534187186daa91aeb7ac784e1de857a9d8c6cbb30092d403b9e85"
+},
+{
+"file": "python/very-long-trend-dip.py",
+"sha256": "b68386053a31029f77f0279d2c041729ec581a7cf82eec35f16b112ed4b4b2f0"
+},
+{
+"file": "python/volatility-floor-trend-ride.py",
+"sha256": "0214257d93d3a2b078b4f0e909f951cc12fad2201e95712df5b24d35e4089004"
+},
+{
+"file": "python/volatility-release-entry.py",
+"sha256": "591388c7f9cff20cb328f695d7d9044aab1e8b7e43679e7417445359451ffdcd"
+},
+{
+"file": "python/volatility-step-breakout.py",
+"sha256": "85e062e6507fedb915f63d5ea1804e3faeec8749c0bc26b48342d71bfed927d8"
+},
+{
+"file": "python/volume-flow-pivot-cross.py",
+"sha256": "738cba31fabc023be049c3619e43281f392d0a4d6fefe81744e4366153f741ae"
+},
+{
+"file": "python/wave-oscillator-low-cross.py",
+"sha256": "d76c4a6132987a3ab5ea5ffa44869b442f27764efe70bef6e31efc5f86379351"
+},
+{
+"file": "python/weak-close-recovery.py",
+"sha256": "a043ee2afd04aa5d33e6ba07c59de2c2ff0ef1a74bad3950d522cbc575ccd0d8"
+},
+{
+"file": "python/weighted-band-trend-dip.py",
+"sha256": "e9a70b565068a0f87c9a2b2b7385d2bff9b9ca3eb879b7ea3a79d2b6ab95102e"
+},
+{
+"file": "python/weighted-band-trend-flip.py",
+"sha256": "b54a1a4c7ce87440f04ada78509e4a1886e567c46fdba1becc848f5e78a4b3f7"
+},
+{
+"file": "python/wick-spike-entry.py",
+"sha256": "b78a8bb6652578d5aa980c071f12c927f6bd43ae1a1fd27e6fb282898f3b58d6"
+},
+{
+"file": "python/wide-bar-momentum-follow.py",
+"sha256": "ec998578e2873353cd24e7db47b6aa25ac36e38e80a75f42cbf4cb675af898d9"
+},
+{
+"file": "python/wide-target-trend-cross.py",
+"sha256": "2163b65b4e9027e5ee93a4e5d049c5dde383bafc5d652d7e75b2a9942bb9b171"
+},
+{
+"file": "python/widening-gap-momentum.py",
+"sha256": "b99d3fdd915894f1c9d8a6e77dd47248e733ee8796366a274f4feb3cb846a6b6"
+},
+{
+"file": "tradestation/above-the-cloud-entry.el",
+"sha256": "628cfa79787307da3287eb4a5477e11f5bb99a0b64719f185932c063351d0195"
+},
+{
+"file": "tradestation/accelerated-oscillator-trend-buy.el",
+"sha256": "7b54980962dbbd0010561f13edd4f9bc69d5c98afba07efa67cc17ceda42034d"
+},
+{
+"file": "tradestation/accumulation-band-rebound.el",
+"sha256": "083cef7f3c420b5a0d262c42a0408ac3cbd576490238eb3ad37e81055d250b9e"
+},
+{
+"file": "tradestation/adaptive-support-trail.el",
+"sha256": "cc0e77b16435d1a38e508ade5ed2cadcaa4bdd2ad1e4cc5aedc8538a8a52c721"
+},
+{
+"file": "tradestation/aligned-momentum-trend-entry.el",
+"sha256": "97bd992556c4c7823a72e85d0afdc7f758468c39a5ed46712097c05510c28024"
+},
+{
+"file": "tradestation/alternating-swing-signals.el",
+"sha256": "ec71bc16b53d65bfa3f14a4ed0a3094b612e1940399a3cf2745af697a3fe2a49"
+},
+{
+"file": "tradestation/average-band-escape.el",
+"sha256": "69ae1db1a0fbf64ff612c1f50c9c0add28f0a86bc0573f3e66de326adc83b689"
+},
+{
+"file": "tradestation/average-gap-threshold-flip.el",
+"sha256": "86204e2ea55785c7101afd814a6166cf58a6edff5c989c4a407969a70c16692b"
+},
+{
+"file": "tradestation/averaged-candle-fade.el",
+"sha256": "e036f49f94f679176c101281fe83b6f09689a5f9851898d1ba7aeba71c5a4f26"
+},
+{
+"file": "tradestation/band-edge-day-reversal.el",
+"sha256": "bf919cba617177755cc33f53453ef49fa625e067947a815303c86ff58c2c9190"
+},
+{
+"file": "tradestation/band-or-strength-dip.el",
+"sha256": "08eb3422924e5b9348de03bfa52a08f3b3768191057f01fbaaf6ab5cb174ef1b"
+},
+{
+"file": "tradestation/band-re-entry-swing.el",
+"sha256": "f68b4c7400965c45c55bc2470af11178b28d317e6ac8e6084a1d58f64f4dfade"
+},
+{
+"file": "tradestation/band-touch-early-turn.el",
+"sha256": "aac7fbc6debeb6f7cb28ac56baddc24eed4fae0ecfe67a9a13d7a822bd31a1ec"
+},
+{
+"file": "tradestation/below-average-weakness-buy.el",
+"sha256": "21bb3ccc495d79e1d6920406c31f1c5e3e16433b17200356c6ea2caade0f04af"
+},
+{
+"file": "tradestation/between-averages-upturn.el",
+"sha256": "9699bb1264f4f848b185e995b7f1de59d0626a83b0cf00b9024d3d0e2b656f5f"
+},
+{
+"file": "tradestation/blended-trend-band-break.el",
+"sha256": "48610efe1e4adf7a2534ca037e3bd836372c911f18374ab19dc1263210940e6e"
+},
+{
+"file": "tradestation/bottom-of-bar-buy.el",
+"sha256": "cbc24cd3fe28e6cb479e7496258351c252930db4c21f3135a9ee1e162123b528"
+},
+{
+"file": "tradestation/brief-dip-in-advance.el",
+"sha256": "15cd5a03d9b46c11cb20dd0f8d004471b5d690bf1fb0ad3cc50b08fcb5351232"
+},
+{
+"file": "tradestation/brief-retreat-trend-entry.el",
+"sha256": "c57b276f9ea1e77e6159f3ccd3c3fc56f202247d6dc93f6760be1e6aca18bdd5"
+},
+{
+"file": "tradestation/brief-weakness-trend-buy.el",
+"sha256": "ce413944880ae8621dd3f1a7866acf7d2822f273143e96271d50ff3419672935"
+},
+{
+"file": "tradestation/broken-pin-bar-trade.el",
+"sha256": "6f5c9f9e8ae2645039c90c20be1fd2bc8efbb595c9be0f41390d0d38138c55e6"
+},
+{
+"file": "tradestation/buyer-strength-combo.el",
+"sha256": "2c3e2575dd9a0bbc1986d166e4cdf408961afe9a2ac072250ec3eef6ed2a6db6"
+},
+{
+"file": "tradestation/buyer-volume-breakout.el",
+"sha256": "3abe347feb29fdc1d090efb082f5a7c607a5940627a9655481c3bf0734468dc6"
+},
+{
+"file": "tradestation/calm-rising-trend-entry.el",
+"sha256": "fd4714862df0e2af5cc1f724a781fcd6d542e6eaf55b6981fa5356d5dc7c1c3e"
+},
+{
+"file": "tradestation/capitulation-volume-turn.el",
+"sha256": "fa36c1d954ac3a609d00d529d24d7f1da719e73da02fc553367476074a283b89"
+},
+{
+"file": "tradestation/clean-advance-streak.el",
+"sha256": "d5cd8dc94d183f8f27272ad397a5b93621b56c484f675201273eb4470186c3e9"
+},
+{
+"file": "tradestation/composite-oscillator-step-cross.el",
+"sha256": "e360daada7e226c0157b5548b96c695d78e67fffa566edb0baaeaad80f36d5ac"
+},
+{
+"file": "tradestation/consolidation-box-break.el",
+"sha256": "9f85a90a843838531d4d6976663163c678e768b630f4d7666fc8acca5d643a14"
+},
+{
+"file": "tradestation/contrarian-cross-quick-target.el",
+"sha256": "9488ea533e368c1d730469778b3743dc90c54c13df34c5c93a401dc02785fa87"
+},
+{
+"file": "tradestation/cooling-strength-entry.el",
+"sha256": "64af3dbfe7de1e5ddf7e0dc811dfe7813a6492491ef2a39f96662f646a655b3f"
+},
+{
+"file": "tradestation/cross-then-three-up-bars.el",
+"sha256": "4cd9471202c074d05ce83bf6e22db4fdf4b20bd90caad5b4cde941e344eb3f0a"
+},
+{
+"file": "tradestation/deep-cycle-low-turn.el",
+"sha256": "c203704e7d79dac8dd38cd67ea415b28af8e11414b0edf82bc70b058664b8ddc"
+},
+{
+"file": "tradestation/deep-dip-momentum-flip.el",
+"sha256": "6b76efdbca17b58be327dcad95ec0aa361acb496a93daa026af274d379422b1c"
+},
+{
+"file": "tradestation/deep-drawdown-buy.el",
+"sha256": "bbfdf001822e012716eddb6f84334d902a4c27758ca7eb7eb40130955aa61675"
+},
+{
+"file": "tradestation/deep-extreme-trend-fade.el",
+"sha256": "48339cc80751f32259a45959d4ea3cb437ac02090996fd8461a1fd5ee848b4b1"
+},
+{
+"file": "tradestation/deep-momentum-trough-buy.el",
+"sha256": "f21901b06d4e3dbc6813b2545358679a7e98df04b9a57a5701ace27a1e41d522"
+},
+{
+"file": "tradestation/dip-to-prior-peak.el",
+"sha256": "e89bcdc0452f5c00385e370350fe70a4437a6668723a44ca5f6bf5d1f25e4429"
+},
+{
+"file": "tradestation/directional-dip-cross.el",
+"sha256": "4b50edaef041cdb0ad8707bd03e8df7a58c9b21e961370830fe856161d33ade4"
+},
+{
+"file": "tradestation/directional-state-change.el",
+"sha256": "5833b538b9ece74956b2b05d0057b19dc6abd4a1f2dfb135896031f559aa3816"
+},
+{
+"file": "tradestation/discount-band-bounce.el",
+"sha256": "4e939d8796a494cc929ae2a3ac1ad4574149c25afe67aabd54eabfbcacc6f935"
+},
+{
+"file": "tradestation/double-signal-reversal.el",
+"sha256": "7f2d4a7ba5ac3d96c2e02c6c0c18dc815e947ff750b0f4a423325b7343069e05"
+},
+{
+"file": "tradestation/downtrend-rally-fade.el",
+"sha256": "dfc7b99349550bd08629adcb3d1fe8fe363434e3f3454d677980bbb29c82e4ab"
+},
+{
+"file": "tradestation/dual-average-reclaim.el",
+"sha256": "760befcf04ec47c80ca3c30898a29c13508b79a8a870a82ee47fd9fd8e98661f"
+},
+{
+"file": "tradestation/expanding-band-momentum.el",
+"sha256": "84243ab3872b4e63a89f188d31e6ec7e7e73a1b711f202f8a910a04dbd1989f5"
+},
+{
+"file": "tradestation/fading-weakness-entry.el",
+"sha256": "c84848cf4ba99981ebe147b9ec416e4a480c12ebee2bc58af11c048cc3d18e48"
+},
+{
+"file": "tradestation/fast-line-between-bands.el",
+"sha256": "c01869c1ab2ca920065ff9af4f54b91cbabf8ae9e23388474bd595f96f1627b2"
+},
+{
+"file": "tradestation/fast-strength-recovery.el",
+"sha256": "1c87f27319241b90fae893bc8ea73b233c0fd8a21708503c571dcadc8296653f"
+},
+{
+"file": "tradestation/fast-strength-state-swing.el",
+"sha256": "1f3591835e0dbba3e7d280c19741dc5a17bb09af6809d163d4de81ec25b6509e"
+},
+{
+"file": "tradestation/filtered-cycle-oscillator.el",
+"sha256": "a43313635bf6c01b2fad8828790a6c491cf4a6273a526af4134cce32bbef523c"
+},
+{
+"file": "tradestation/first-dip-after-long-run.el",
+"sha256": "b76613f59f6704c5fee0a5550d437766409704570d0c58f44d1573f26877b6fd"
+},
+{
+"file": "tradestation/fitted-high-line-break.el",
+"sha256": "ec23c0f64f7b1de2ba004e979eb5ff164b2222ccded9a4974863c637ba0ead57"
+},
+{
+"file": "tradestation/five-bar-range-oscillator.el",
+"sha256": "ff27ebb1c624b9b615fb8f4c636ec1e3ff648c7f6f47a4b9eff28c297d757234"
+},
+{
+"file": "tradestation/fresh-cloud-cross-entry.el",
+"sha256": "12cc9f99d42a9e43be7c7832f5025f4506e00c0fcd99a92ec83ff63a855c01b1"
+},
+{
+"file": "tradestation/fresh-low-in-uptrend.el",
+"sha256": "b1aa2bb1289f5db8b3811f7958e03a62796151d5b7a064dc144bf604ba4b9aee"
+},
+{
+"file": "tradestation/full-cloud-traverse.el",
+"sha256": "73a08b24386b5b55b93485b45f78fc152db24e782030bbffdb7a913b3037961e"
+},
+{
+"file": "tradestation/high-filter-momentum-hold.el",
+"sha256": "65df201ba5b78414e0898e7c1560112d295569bc320b7a8f21278e49d225771d"
+},
+{
+"file": "tradestation/higher-open-timed-hold.el",
+"sha256": "c0e51b638279bbb2fac1d963a1be1ec399385bbc117dc878d1e4dfb2561dc300"
+},
+{
+"file": "tradestation/hot-strength-momentum-ride.el",
+"sha256": "6c524b326e6cf9cb784bb0b44aaf75c27ff6eabed4e9f85ed6d92a04cb3b44d7"
+},
+{
+"file": "tradestation/kernel-envelope-rebound.el",
+"sha256": "5947f162f93b49cf693b6ae3f398060aadedc74f4f65e75173cff14737b8df8f"
+},
+{
+"file": "tradestation/lasting-trend-quick-dip.el",
+"sha256": "0e26be831dea1837d8b62c97d848c839e5695fe7b5a68a331c98ef7339cf7054"
+},
+{
+"file": "tradestation/lasting-trend-retrace-buy.el",
+"sha256": "02d05130bda64d7042782aa31e29f6e1d562ffcddcdf882c2fafb41a466f43a3"
+},
+{
+"file": "tradestation/layered-oversold-momentum.el",
+"sha256": "be7e05fd40fa82295bdcd27fff9b2dc38fb2cf4ddbb0307bf7e7246582fc77e1"
+},
+{
+"file": "tradestation/leaving-the-low-zone.el",
+"sha256": "a5d98f64dfe076f6edca65df643c087b0ef6426c85bfcc7630417b032f7adef7"
+},
+{
+"file": "tradestation/local-low-band-rebound.el",
+"sha256": "1bfd7c399ffa395c321a99f2f33f5d781cf5e54d29ce0c1428ac6166adf8c221"
+},
+{
+"file": "tradestation/long-cycle-correction-entry.el",
+"sha256": "f78c3e4582174d48edc5569c7d954b08fff852176b2377f63cc1c88b79b39ac0"
+},
+{
+"file": "tradestation/long-horizon-trend-surge.el",
+"sha256": "5940bfc5aa9d6d7127cfb792f24f3e3e5ad5865ed1665e5acaa2f1c45f9aec76"
+},
+{
+"file": "tradestation/long-range-edge-breakout.el",
+"sha256": "6c08adbbd4130416b0320aac5ae92eeb7a2ba53195e36f341bdcb4e9f873ba73"
+},
+{
+"file": "tradestation/long-range-midline-trend.el",
+"sha256": "ef5e523d075d22be2be19185f2dba0fcb6b4161c045b6dc0696c3a81aa9d3eb2"
+},
+{
+"file": "tradestation/long-wave-zero-turn.el",
+"sha256": "e7ba1bd1815b4143e26a1a00e78afb3a6ccc1fedd10d398b96ca1f8272bca363"
+},
+{
+"file": "tradestation/major-swing-level-break.el",
+"sha256": "7cbd9826c1be3fb66e0ac90f75b6afa6acff451576b912615c7a322215b7be8a"
+},
+{
+"file": "tradestation/major-trend-turn-entry.el",
+"sha256": "bd6959527f48807abe2ee5ade858776bb5925b63a8f2434e114210173804dcd6"
+},
+{
+"file": "tradestation/medium-trend-extreme-fade.el",
+"sha256": "1d41c5081bea414448fa3fba7a2f413056b9d666f19f0c45c6d5e1c0148128da"
+},
+{
+"file": "tradestation/mid-term-average-upcross.el",
+"sha256": "3c433afa9cc45cba3eccca6774a69e7bbf50cfb9bd6c96c5bcbb592c9a3b7b1d"
+},
+{
+"file": "tradestation/minor-swing-high-break.el",
+"sha256": "36db8e0c749a809b8aa4a2ec4d90aaddd14a395560e64817d12ff0226b4a518c"
+},
+{
+"file": "tradestation/mixed-bar-trend-shift.el",
+"sha256": "acd0b7aa1a2ecb89a0a497bae9956fc182d016eed8c744ec839b4a24857c5255"
+},
+{
+"file": "tradestation/momentum-burst-over-bandwidth.el",
+"sha256": "3f559d30cbfbe3a57371eea42401c705ef5731f11c39beee512f179a7a940157"
+},
+{
+"file": "tradestation/momentum-cross-strength-exit.el",
+"sha256": "2741cf720f7b2a93484a6f30c5fef46ba364f03349ab1787609e0beb41bbd7ef"
+},
+{
+"file": "tradestation/momentum-line-upturn.el",
+"sha256": "7256748a39f6a9d364cf6cacb3bb2f393df25d825cbabddc588ccb179f852b4b"
+},
+{
+"file": "tradestation/monday-weakness-rebound.el",
+"sha256": "e9ccf9c5b9f2059f93497b738f9a8cf3bab133b9ba30744645bdda34d299ef69"
+},
+{
+"file": "tradestation/narrow-channel-push.el",
+"sha256": "5dfe7329f3b4e0ee3446e86e91e4955a5442a98b411dd0df5bce694c6d0f7378"
+},
+{
+"file": "tradestation/one-percent-channel-break.el",
+"sha256": "1154920a59b3b53bd7b883f26145470d69b118fcf2bbd1a016ced0a58dad0e69"
+},
+{
+"file": "tradestation/opening-price-trail-ride.el",
+"sha256": "1d53a33e35e7c9f1f64a92501c2c698a55836f94a75a4251a7577c3cf9c17a95"
+},
+{
+"file": "tradestation/ordered-averages-entry.el",
+"sha256": "671c871fcc72860c865fb4e5227e5a886b3666dd71a1af0588b448a59db970af"
+},
+{
+"file": "tradestation/oscillator-upturn-fixed-exits.el",
+"sha256": "e288f2217a68e4ef09855ec46465d5136f9c261463e947150bc0e713abcee91a"
+},
+{
+"file": "tradestation/oscillator-zone-cycle.el",
+"sha256": "392b74c9cd624a38c245f9694721881fb3ee40bf394f57d13e196f81d525ac3c"
+},
+{
+"file": "tradestation/out-of-the-chop.el",
+"sha256": "63102625ac74d3608fb43e2c5665e7129c7396732f2cd71aabb31cb0902a987e"
+},
+{
+"file": "tradestation/outside-bar-recovery.el",
+"sha256": "335cf78ad5f65b4c264e90e283be7d03b1bff81beade75b022a44dc45b0b0a4c"
+},
+{
+"file": "tradestation/overheated-rally-short.el",
+"sha256": "e7581e52c9a2d626aa32bf83da9a8e5aaaaff776c542fd570cbecb4e4bec47ad"
+},
+{
+"file": "tradestation/oversold-turn-in-uptrend.el",
+"sha256": "db13c13f8cad4951e2245cc4c40374523433cf963b291b770484cdab60281c27"
+},
+{
+"file": "tradestation/paired-average-flip.el",
+"sha256": "07a6b1603f9771af09028c93775759ff32255db52e1d5c13932e1729a76988c4"
+},
+{
+"file": "tradestation/panic-dip-two-bar-hold.el",
+"sha256": "cac10085660e3436021fd838be53c1c806b64c585e4cf2deca32708d9c0665c2"
+},
+{
+"file": "tradestation/price-and-volume-rising.el",
+"sha256": "bcbd31cabfd5835577c8eebb63d51f435a8b7e18d376f3e50bc91ae0078a3634"
+},
+{
+"file": "tradestation/price-gap-zone-breakout.el",
+"sha256": "cf710b1071186a48620a0d39efab3d7a7a1f6b316b3515396cc7361841ca5e92"
+},
+{
+"file": "tradestation/price-speed-band-fade.el",
+"sha256": "4ba0bd3ccc2a68dddc20e56821536daf327552983427662d5fa75ecdb7f5e82b"
+},
+{
+"file": "tradestation/projected-cross-entry.el",
+"sha256": "ec408ef5607e883abc9c7f2320c5370c50bd4a5eb8130c71cc28dffdda102e21"
+},
+{
+"file": "tradestation/quick-average-lift.el",
+"sha256": "7dc52d22bdf4e4e5147a387a1b8c9c3029a79a9c6c60db5e858ed64fdf1243f6"
+},
+{
+"file": "tradestation/quick-drop-rebound.el",
+"sha256": "79c62473952d1e3cb5c1eb880b2e43c150992a1c69fce9a65f6e0bee803a8164"
+},
+{
+"file": "tradestation/quick-oversold-trend-dip.el",
+"sha256": "4d4a7da9342f60f90a84d74537784ccba3e0c8be2bc83b678bcd53435eb4fa4b"
+},
+{
+"file": "tradestation/quick-smoothed-average-cross.el",
+"sha256": "bb042d2277639d541ad47756deb0127c5464922554816b6231cc9a3599048610"
+},
+{
+"file": "tradestation/quiet-market-strength-burst.el",
+"sha256": "e632b3662fd0456d2d712fc357c94a891ec381f3d4eee563e0eb987f5b653f10"
+},
+{
+"file": "tradestation/quiet-range-upturn.el",
+"sha256": "a0fb3b07a6dd9abf0f9c2958fa9847db40e2afda919d410b9811ea24420d7389"
+},
+{
+"file": "tradestation/quiet-volume-twelve-bar-low.el",
+"sha256": "1f9a385e961e9e42f14aea1bc379bd898ad2aef94292833a07ad7f2839180c04"
+},
+{
+"file": "tradestation/range-escape-fade.el",
+"sha256": "0a9e2c81fea6ab87ae37697fd9d4b81d083c102f4074d764378b350f3bdda808"
+},
+{
+"file": "tradestation/range-market-band-swing.el",
+"sha256": "8d881a42f1b89261db6547c72c59af9cb5a147070d61ed8b631a45b615d6edaf"
+},
+{
+"file": "tradestation/recent-floor-bounce.el",
+"sha256": "cd7bf97451231183964bdc61b37a49ef1ef23a4ad2ce0355edd9659e4d8aeb7f"
+},
+{
+"file": "tradestation/recovering-momentum-in-trend.el",
+"sha256": "f1280f5bfa47080274c1800206393b52f2950879002f916711a103c12107875c"
+},
+{
+"file": "tradestation/red-candle-snapback.el",
+"sha256": "d7fa89cc3cca0d47ed3625a87feb3c08180dcc7dfc7951806f2dcc128835a198"
+},
+{
+"file": "tradestation/regression-gap-trend-entry.el",
+"sha256": "12da3f5cd5d27632d20a82dbafc6f3790a7854a56f55ea9cccbe76022d74124e"
+},
+{
+"file": "tradestation/regression-over-past-range.el",
+"sha256": "927fa6383119ce1b281de3770e7074560f5fabbeea6340b9a93aeae6b6bb32bf"
+},
+{
+"file": "tradestation/repeat-oversold-entry.el",
+"sha256": "33eca09ca6a30ec73d5ca09b98fc59e5f2a957ea1ec38a027d1df9721ee3c98a"
+},
+{
+"file": "tradestation/reversal-plus-range-break.el",
+"sha256": "d89a91b2f4940fe76f217fca49ffb3be52cdb935f90c39fe186b6703e759b06d"
+},
+{
+"file": "tradestation/reversal-plus-trend-strength.el",
+"sha256": "265e62b0a8b49174b9529ca68569d63dc6135afee49cc4ef3adcd71c8cd44665"
+},
+{
+"file": "tradestation/rising-floor-trend-entry.el",
+"sha256": "9c7a38296dbc34f0c3b1d44bd4ec5edc5754085d212623c5e371bbe1d8ec5ac8"
+},
+{
+"file": "tradestation/second-order-momentum-turn.el",
+"sha256": "be5126af1d898cef059ea270464fbb1d03bf98effa9c8671667467c275c1e0d6"
+},
+{
+"file": "tradestation/short-window-extreme-cross.el",
+"sha256": "9c127fca80f94c4fc6c46aedf6e38ac7f5e117c9d2751a6478eab17b0b81862f"
+},
+{
+"file": "tradestation/simple-average-ride.el",
+"sha256": "66f337e6a580ba4bfa25c39d2d785e020a221a23863436a5b0094a5454c3816d"
+},
+{
+"file": "tradestation/sliding-strength-rebound.el",
+"sha256": "6b16c6156cc617ee49c553ae55bcfda314d076189af3ec15f26b5f10afddc005"
+},
+{
+"file": "tradestation/slope-direction-follow.el",
+"sha256": "c5b6688e0a460015b6738ef1bcf8fae4b4ec1a2dc0dfc8a7d5c4c23f2d612608"
+},
+{
+"file": "tradestation/slow-candle-trend-rider.el",
+"sha256": "2ba009da761880e047e0649e204b248ecd5b361faa7a34e05afecafe833d32b3"
+},
+{
+"file": "tradestation/small-gain-dip-trade.el",
+"sha256": "0011b32291feda91b4f9583b1b493e7a037747955b8f500a46fb5d987e0aa36f"
+},
+{
+"file": "tradestation/small-upturn-below-average.el",
+"sha256": "f02ca8cb30ce6bcfd485b5c86cae3fa6c64c8d6806a9384bde961c8e2725dd43"
+},
+{
+"file": "tradestation/smooth-path-trend-entry.el",
+"sha256": "6b1cb9ec451c0ef69c929ce979cf60e850aec6b6ed7e7bd2a15409753005c129"
+},
+{
+"file": "tradestation/smoothed-extremes-reversion.el",
+"sha256": "041b5b8b9f1889d9dd080a2008e404c94ecabf3c9f066ea9dd7cb6a62e733a6b"
+},
+{
+"file": "tradestation/stacked-trend-confirmation.el",
+"sha256": "26759f5f33af7e509d8cabddcd92434221069ef9ff691497e8d52d71eac16d6d"
+},
+{
+"file": "tradestation/stacked-trend-green-bar.el",
+"sha256": "42c70f50755d392f8bb53aa694fa01283d582a6eb99a617a599856fa29667b08"
+},
+{
+"file": "tradestation/stair-step-decline-bounce.el",
+"sha256": "bcfa9ea91d2eb28d9543ad665b59381dcc66342ee4a693e50893da5cc13537ca"
+},
+{
+"file": "tradestation/stepped-oscillator-cross.el",
+"sha256": "544d7be420cc6aa0846edb89e05e576e293b5d1c4a4eb41e1d5c000f1961d42a"
+},
+{
+"file": "tradestation/stepping-range-levels.el",
+"sha256": "a5869b78aa246de2f908d4c7f9c9f2befa8afda4a57ba58247cc94b17bf094ce"
+},
+{
+"file": "tradestation/strength-checked-trend-cross.el",
+"sha256": "c933a53e03c8c5983f22be7100d7a694e580be9936696e7f823226a669a1e594"
+},
+{
+"file": "tradestation/strength-line-trend-entry.el",
+"sha256": "9507bc05beb9774f316b61283e708aa21903f37aa06fb82cd665daf37f8771d0"
+},
+{
+"file": "tradestation/strong-reading-breakaway.el",
+"sha256": "24246c314f4699c90101e3a1516eb07c72277b61b2ca750abeee1d2ae895a637"
+},
+{
+"file": "tradestation/swing-point-trend-entry.el",
+"sha256": "21a77d435f09c56932d43161024ddd8e50f3598e357e212404473e38531a8d11"
+},
+{
+"file": "tradestation/synchronized-cross-entry.el",
+"sha256": "638f2b0c19ecd6b0921a68a552e3dd5429ae1a3d9036570666a651fec411612d"
+},
+{
+"file": "tradestation/three-speed-strength-vote.el",
+"sha256": "1ec795102870971b7a1858a431dd966d3db43f02a4bffb56850c1571e26ce754"
+},
+{
+"file": "tradestation/three-step-weakness-buy.el",
+"sha256": "c185dde77abdfe5a017111310a6f921b77d10bb31bc37bc0580171b069b8bb75"
+},
+{
+"file": "tradestation/trend-side-extreme-fade.el",
+"sha256": "50a556bbf7004feaa8a530bf968ed9a81d23a176af6557c38923e247b29a0b36"
+},
+{
+"file": "tradestation/triple-average-alignment.el",
+"sha256": "3432d33878d4c3564286a83d39b48f57254a9b673a6d668c210c1d734d1a090b"
+},
+{
+"file": "tradestation/triple-average-breakaway.el",
+"sha256": "307d62e60567f9fadcd7ea6ae976e487a1b176c8222d28281be88ff4bebf70ff"
+},
+{
+"file": "tradestation/triple-momentum-agreement.el",
+"sha256": "1fe0079bb3f2088a9521930753c6a1fc4e6086a882586078cb721f34aeddb1ea"
+},
+{
+"file": "tradestation/triple-smoothed-momentum-entry.el",
+"sha256": "8543609d04298b91ed1b34fc9e618831dc3ca421b73ded8fa543319745ad5a93"
+},
+{
+"file": "tradestation/triple-trigger-volume-surge.el",
+"sha256": "39a41283ceea8b56429fca9694ddab2849b6fd0432da764e3fdd0ba8bf2bf8fd"
+},
+{
+"file": "tradestation/two-bar-range-bottom-buy.el",
+"sha256": "a0cfd1c6428ccd9a67a9ccd107af95b7d3c3c5e4473494e94e52485cfc1a5760"
+},
+{
+"file": "tradestation/upper-range-breakout.el",
+"sha256": "39e6716bc0904af2d8feb7eaa43d3a35257d9fb45cc7296b216cb95cd024ce12"
+},
+{
+"file": "tradestation/upper-zone-momentum-hold.el",
+"sha256": "47568a21634f1b1bdedcef866770ae383cc65f035882cc500c1d612579c03909"
+},
+{
+"file": "tradestation/uptrend-band-floor-buy.el",
+"sha256": "49be1476b2ff8452f1c4a582454f111744e1f308eb7a2a150a3c7acdc94cd108"
+},
+{
+"file": "tradestation/uptrend-lower-rail-buy.el",
+"sha256": "1e0273a8cb8928b528854b88ad229c76cf30a88fe627b8c1062622e16d8b111b"
+},
+{
+"file": "tradestation/uptrend-red-bar-entry.el",
+"sha256": "bd9669cdec5e8218d7f5a75a2e4b01e2fa2ad1021a64d450115f5b44b223d337"
+},
+{
+"file": "tradestation/very-long-fitted-channel.el",
+"sha256": "a729217da3e9c1e34d3687637bbb477acd2d4436b928f6cdd182d9badb8bbe9d"
+},
+{
+"file": "tradestation/very-long-trend-dip.el",
+"sha256": "61c1b254928d1b8034ccda78111be8d0522651ae31b160ca3ab05ef9ac0475da"
+},
+{
+"file": "tradestation/volatility-floor-trend-ride.el",
+"sha256": "c614243fc844067d58d88c9b7f17ae1a8c2210019cbb2cad7f1dd45e7f7ef395"
+},
+{
+"file": "tradestation/volatility-release-entry.el",
+"sha256": "6fc9e5f2e3c9be0dda48ae088213983b174e63554de88add05bfba590985adca"
+},
+{
+"file": "tradestation/volatility-step-breakout.el",
+"sha256": "066c7e2cdf9d371a4f9b077d0c8ac3f7ae2af0b6adbd277bf608017d9f468ab3"
+},
+{
+"file": "tradestation/volume-flow-pivot-cross.el",
+"sha256": "afd97781eca2e1d533b61aca8dc699ae52b155cd245946912589a66762fa0031"
+},
+{
+"file": "tradestation/wave-oscillator-low-cross.el",
+"sha256": "40d00158ab28a514f068d8b4f071947cdaac782aa03aacd293580eb8b0a214ef"
+},
+{
+"file": "tradestation/weak-close-recovery.el",
+"sha256": "d0e5df78c3a2de22db8699ebf70747286203b81080c96680a40b0d25e949a2bc"
+},
+{
+"file": "tradestation/weighted-band-trend-dip.el",
+"sha256": "381ee11b72606b0c43d463c86337f922b84adaef10ddd10020ec5b25c5ed8b6f"
+},
+{
+"file": "tradestation/weighted-band-trend-flip.el",
+"sha256": "7755a155fced1b9ee3e4808da8e97dd1a45ddd4de1d8792c9b027e45a1f38550"
+},
+{
+"file": "tradestation/wick-spike-entry.el",
+"sha256": "0b7c6d801f0195ef09f0a20596878a7afe7614c73b52bac5e4068618c0242789"
+},
+{
+"file": "tradestation/wide-bar-momentum-follow.el",
+"sha256": "5a6adaa7f0a68902bfcdb9ab24e10770c639c349f575aa3e04d3ba538482e99c"
+},
+{
+"file": "tradestation/wide-target-trend-cross.el",
+"sha256": "a688d46c92af5718163d8d5493bdc821467418d114c45fc692eac0d668ccd360"
+},
+{
+"file": "tradestation/widening-gap-momentum.el",
+"sha256": "b18ce871d2280dcc8aba6c5b85eeb7ad042ae2a2404417b5e3d3d6f7569673f3"
+},
+{
+"file": "tradingview/above-the-cloud-entry.pine",
+"sha256": "be9a428487f5686e2e7b850b0c4b21c231be7f07120f1411ce3822cb2268aaec"
+},
+{
+"file": "tradingview/accelerated-oscillator-trend-buy.pine",
+"sha256": "f9c7fa670d1aab87bf3f1c9a6cb1da5fc92730b1fe47c3d26bda95197a0c932e"
+},
+{
+"file": "tradingview/accumulation-band-rebound.pine",
+"sha256": "ef97151d248ae348e9b9bb1c9786b466041699af86b77c4042a85f6642be8b21"
+},
+{
+"file": "tradingview/adaptive-support-trail.pine",
+"sha256": "0053b655ffda17569be28e2b751009138de4dbd41bf258508b2eca38d5ea27da"
+},
+{
+"file": "tradingview/aligned-momentum-trend-entry.pine",
+"sha256": "2dba472a87ff9e17dc2147e349da23c255283f9ac5a2df61784155af731b62ae"
+},
+{
+"file": "tradingview/alternating-swing-signals.pine",
+"sha256": "e484471715cd218d4ea7222565a0e57960b52f68b141e5aac586d6dbe72a09e0"
+},
+{
+"file": "tradingview/average-band-escape.pine",
+"sha256": "e675c3a3a3412dfe873a8fc920a68428605da2211d80891313e2d87b9bb08294"
+},
+{
+"file": "tradingview/average-gap-threshold-flip.pine",
+"sha256": "d50050885bb3f6c10c8d8ef09a4c1c4d4370af8c3e2cd4ba21ec7476a7ebee2d"
+},
+{
+"file": "tradingview/averaged-candle-fade.pine",
+"sha256": "d16aa92337866e27a5c66f5c8917d4237471858db6bc92889c77827ac74e3ba4"
+},
+{
+"file": "tradingview/band-edge-day-reversal.pine",
+"sha256": "11efa6970fb26e202a72a5b91ba8c4d239dcd4cfa7a9b2ef4d7f672f13096005"
+},
+{
+"file": "tradingview/band-or-strength-dip.pine",
+"sha256": "ffddd973e45d74a0643f49fb97e252e6f2746af2129032cd96f4b4bd79970542"
+},
+{
+"file": "tradingview/band-re-entry-swing.pine",
+"sha256": "6e575079f97d0db8aea2734f80fb00570d27d08465f2db3da8a1b14f8f426587"
+},
+{
+"file": "tradingview/band-touch-early-turn.pine",
+"sha256": "357c46a9f26499df12d986b36149a7cc848c7b6586c906845844f853090a8328"
+},
+{
+"file": "tradingview/below-average-weakness-buy.pine",
+"sha256": "f7018ac42e7c4f24e20b6c04e4a0f67065a5b1226f4315ebcd878c921a77b4f7"
+},
+{
+"file": "tradingview/between-averages-upturn.pine",
+"sha256": "ec6537a5edbb5655586b2669f8ea1952b86366451fafa29b36b51a033648e8b6"
+},
+{
+"file": "tradingview/blended-trend-band-break.pine",
+"sha256": "f3059ff93c96a270645b3a9e0de3c01d70a84c835916d1f664706fcd4ae32abe"
+},
+{
+"file": "tradingview/bottom-of-bar-buy.pine",
+"sha256": "23101fa5e20618d36ca1033d676caa2786f6872a748cea1b1e0735893f2c8037"
+},
+{
+"file": "tradingview/brief-dip-in-advance.pine",
+"sha256": "997479287e74ae9b749eda0682c79cc7e45a2850ef1da12387351aa42055ca88"
+},
+{
+"file": "tradingview/brief-retreat-trend-entry.pine",
+"sha256": "cae819a076c2d91347ea45c9ea24e553df36e43ed2a137d8977f7389e20cd7b2"
+},
+{
+"file": "tradingview/brief-weakness-trend-buy.pine",
+"sha256": "0e0095bcd37da769fb0de3e40903f22a18638c32fe6a5e44f4d66a8e658adbf4"
+},
+{
+"file": "tradingview/broken-pin-bar-trade.pine",
+"sha256": "ff7bf1b8648d334064d37f2b383eed3c90e2512b077d1a18a3716c74edc87c8d"
+},
+{
+"file": "tradingview/buyer-strength-combo.pine",
+"sha256": "b22d0783a7401bc9072c1317ef1e1c2c2b3e68b826e362b61a3a234d110ddd93"
+},
+{
+"file": "tradingview/buyer-volume-breakout.pine",
+"sha256": "dbc1e23de591ebcb11b1aa027220bdc41c0dc546035896722f1cf6055dd8dca2"
+},
+{
+"file": "tradingview/calm-rising-trend-entry.pine",
+"sha256": "7f341a456de54392dd525a073530900e37643b6b8cee6a8dabc150ee9b8fd652"
+},
+{
+"file": "tradingview/capitulation-volume-turn.pine",
+"sha256": "55172ea51f11f70566e0ada0dc1f3e06805632af5e778e5ad882eafa2d778b20"
+},
+{
+"file": "tradingview/clean-advance-streak.pine",
+"sha256": "53fbc492068bef8b6ec4bb16c0cbba2f8606c6deff0c2b59aad79091a38e4f53"
+},
+{
+"file": "tradingview/composite-oscillator-step-cross.pine",
+"sha256": "2118a9047275d1c5867117619dfe95cba4b8c168435b0b32f37b8d50b3b6bfc0"
+},
+{
+"file": "tradingview/consolidation-box-break.pine",
+"sha256": "05f259a4707b94f48fbd6cb7c89b3687c725b56a12f46fd77be2f7ad557ed0cd"
+},
+{
+"file": "tradingview/contrarian-cross-quick-target.pine",
+"sha256": "de5aead848d70d1c07d09007a558e720b707ba9b044bea884ebbedbcbd8d0613"
+},
+{
+"file": "tradingview/cooling-strength-entry.pine",
+"sha256": "9fa67a04d98af29130fc008b11b8aa462071ef4876fd07d0ceb9aa1b264da051"
+},
+{
+"file": "tradingview/cross-then-three-up-bars.pine",
+"sha256": "767ed51096dde24e22b83d87ff30a44f36e519945fd2b2b199da010286f80495"
+},
+{
+"file": "tradingview/deep-cycle-low-turn.pine",
+"sha256": "e2b5cc0f0e99c4099dfb29aac55e54523a59f3bd3e2199a967bdbfeba5f05255"
+},
+{
+"file": "tradingview/deep-dip-momentum-flip.pine",
+"sha256": "fb25dc063d6858b75a61270977d0fa9e50b354c9a8beeefdb749fac66bea50c9"
+},
+{
+"file": "tradingview/deep-drawdown-buy.pine",
+"sha256": "74db962025c5bcd8c983b104f138b6d44e053da70991b6fd78a69459076fc360"
+},
+{
+"file": "tradingview/deep-extreme-trend-fade.pine",
+"sha256": "f520fb5166b64151f0da259d1cdef5b6cf589b9c869144531de250b0c940c8a5"
+},
+{
+"file": "tradingview/deep-momentum-trough-buy.pine",
+"sha256": "55ef7d01f98c6275c324a522ecc414407a483dad4be4945b181cb0aa064f1a77"
+},
+{
+"file": "tradingview/dip-to-prior-peak.pine",
+"sha256": "8bb0b778f511ce72757c55dd4449b56a88b454573efb9c8ee9addab5313158eb"
+},
+{
+"file": "tradingview/directional-dip-cross.pine",
+"sha256": "56afc441ddb31cb5fa4304b9e24d8dd053cbc2383e0ecb2c4803682c3b313f79"
+},
+{
+"file": "tradingview/directional-state-change.pine",
+"sha256": "de18b9e3a1f77dc46a64161e776dade0d607d0c5e0fd0053d1219fbc954dbaa9"
+},
+{
+"file": "tradingview/discount-band-bounce.pine",
+"sha256": "ff6c1dab44cabb6dda74cd6035c70cabfa9c36d92add0103e21686771cb038ef"
+},
+{
+"file": "tradingview/double-signal-reversal.pine",
+"sha256": "31da0953f1f1fbf2da5385c4eab804d59e88679c0260a910ba8bee16a110feb3"
+},
+{
+"file": "tradingview/downtrend-rally-fade.pine",
+"sha256": "d7ba1ace9c0e89b3d07ca890831c21ba0adf4c1f9a69260844ddcb8416f4a087"
+},
+{
+"file": "tradingview/dual-average-reclaim.pine",
+"sha256": "c4319b71edd8f7773db8f82e2b18ecb0de70caeb1939be1969b71369035679b8"
+},
+{
+"file": "tradingview/expanding-band-momentum.pine",
+"sha256": "f72114442f286512b05d43a018f885edb39bb0cb89828373ef50b27b3615c5da"
+},
+{
+"file": "tradingview/fading-weakness-entry.pine",
+"sha256": "b12357534466d60f570b104c3d248013985af2e11c901db7488db4223db60a6e"
+},
+{
+"file": "tradingview/fast-line-between-bands.pine",
+"sha256": "e6082c59d1f177b2ffe2ae8e5567850d48df511e472ec2dbdfbd5008cb951e7e"
+},
+{
+"file": "tradingview/fast-strength-recovery.pine",
+"sha256": "8c46f8f63747d739b0d87ca044cf7b027c6bd994e728c5c8fa204a0218cde9b2"
+},
+{
+"file": "tradingview/fast-strength-state-swing.pine",
+"sha256": "7b7cb6985f69cce6eea235e43db57f7b1e45c5c2666e16dba5df2641d70461df"
+},
+{
+"file": "tradingview/filtered-cycle-oscillator.pine",
+"sha256": "efe1d0308448c1f940762bbdd24b42fc8a853838d4581c2edbef6e908b39c337"
+},
+{
+"file": "tradingview/first-dip-after-long-run.pine",
+"sha256": "6ab9623a9ed61bd9ceb40279e7d12ca8df821a1795cecfd85fed02cf345c542e"
+},
+{
+"file": "tradingview/fitted-high-line-break.pine",
+"sha256": "efe7ed7c209b0d95d0247630207391ca568f8f3786c7a9e507dcd15c3803f71a"
+},
+{
+"file": "tradingview/five-bar-range-oscillator.pine",
+"sha256": "e233473e4f8a19d6bbaa8121bbf5a411524efc3c4e3a0534ef1e1b9fbd5b0b4a"
+},
+{
+"file": "tradingview/fresh-cloud-cross-entry.pine",
+"sha256": "dd8078df685c570c4723881460936626870ba0483b657c20e7d4f1afea53bffb"
+},
+{
+"file": "tradingview/fresh-low-in-uptrend.pine",
+"sha256": "5da9fe0747ab75a73d0fca7b77a384b2f9b447ff99a2b1b720a7609f52997629"
+},
+{
+"file": "tradingview/full-cloud-traverse.pine",
+"sha256": "00d0f16c7e9646211e843cab6765ebd22a53ce589717b8bec49c717f14bf8639"
+},
+{
+"file": "tradingview/high-filter-momentum-hold.pine",
+"sha256": "c669f2266354e294e8dc884e00338421e7f8544c80b318242f7f554698e281de"
+},
+{
+"file": "tradingview/higher-open-timed-hold.pine",
+"sha256": "62ca79d153e606e80412e78f1d5eae308193e338c1f9a6cda63b583174e66ad6"
+},
+{
+"file": "tradingview/hot-strength-momentum-ride.pine",
+"sha256": "7a9228e9e9bfe65e4f0971ba8c079f67f1eade851531e3e6f883353e741e7743"
+},
+{
+"file": "tradingview/kernel-envelope-rebound.pine",
+"sha256": "a3ad2cf8e54b1cbd51a60fd89a173c9f60a47874f2ffc6f5ca26ab75e0dc60ff"
+},
+{
+"file": "tradingview/lasting-trend-quick-dip.pine",
+"sha256": "2a9c0f6869bf106b28f65319c2d99e045cdd30d6c0b67a3c1cc0aac45301d5d9"
+},
+{
+"file": "tradingview/lasting-trend-retrace-buy.pine",
+"sha256": "13c818d27e634ce88ce7b588f6dedd5befbeebc84c54f4982ab9a1faa41061d3"
+},
+{
+"file": "tradingview/layered-oversold-momentum.pine",
+"sha256": "9a7f0fd97b5b4290395782b438f896196882fb19e0bd684657a7e7bd5c939718"
+},
+{
+"file": "tradingview/leaving-the-low-zone.pine",
+"sha256": "b4b7742751ec7cf211cf7efe537704b5d8159ae318dd4fdf9890bbd9084ebea4"
+},
+{
+"file": "tradingview/local-low-band-rebound.pine",
+"sha256": "44917703f3aa6406961b7256ed2b22b3638224ca43e7065c9ded220c08eea5aa"
+},
+{
+"file": "tradingview/long-cycle-correction-entry.pine",
+"sha256": "2c7b4be14c698242ea219341c0f800a40a219ccaef3b7b099bd0784cbd153faa"
+},
+{
+"file": "tradingview/long-horizon-trend-surge.pine",
+"sha256": "33476ea6dea1ac52785fa04d05a12533edf27927d99ebb3faa808f5c65b5ab35"
+},
+{
+"file": "tradingview/long-range-edge-breakout.pine",
+"sha256": "c0638736607d39387657e7e6043e505705c711b47b4b9675f76e9ded8622cbef"
+},
+{
+"file": "tradingview/long-range-midline-trend.pine",
+"sha256": "e0b59cf9740fbe73bfa6b82edc4038bd946b3a1b4978ddc3bdd10aa968cb6daa"
+},
+{
+"file": "tradingview/long-wave-zero-turn.pine",
+"sha256": "4f61f9bb6d8e20bb992a05fe36090cdb6bb3031b1bc3f8ec038ea7ef7f46b700"
+},
+{
+"file": "tradingview/major-swing-level-break.pine",
+"sha256": "f155ee5e9525c132c96b28de2b2cab0f296613456eb874be0cbcaf2022e4a7f6"
+},
+{
+"file": "tradingview/major-trend-turn-entry.pine",
+"sha256": "72ad255db450f5b10350ef211b45e07492af8a44afce9f45a3a1a85103050323"
+},
+{
+"file": "tradingview/medium-trend-extreme-fade.pine",
+"sha256": "e3f5775f1e3073ef52db7b142294869f61b0fd45d3a908923fbe41cb88700d67"
+},
+{
+"file": "tradingview/mid-term-average-upcross.pine",
+"sha256": "92a4c480ecc00b894026e4139a41f23a4f8a9281a1df338695f2a382bb16e866"
+},
+{
+"file": "tradingview/minor-swing-high-break.pine",
+"sha256": "5c2e01bd3fcbc6ee24275880d701cd1ad6647c4cebf917e52c16de662ab39c27"
+},
+{
+"file": "tradingview/mixed-bar-trend-shift.pine",
+"sha256": "2d64ad1b0d0334457417c7573969dfba9b3b5f017db9fc0c8bd71d15cee767ee"
+},
+{
+"file": "tradingview/momentum-burst-over-bandwidth.pine",
+"sha256": "15317bc5a6d789ae5380a2d0f7c50ce34a20fc4442c0e0233e82ea1b529d5c38"
+},
+{
+"file": "tradingview/momentum-cross-strength-exit.pine",
+"sha256": "55d681ac79043a3c3ad1b7d1d842fb33f7c86d0975364cfab641d4fc4f5cfe27"
+},
+{
+"file": "tradingview/momentum-line-upturn.pine",
+"sha256": "8ef0214f65005f8df4dbd32edc84cca17fbb70672a037c7f59ab556eae9978ad"
+},
+{
+"file": "tradingview/monday-weakness-rebound.pine",
+"sha256": "ea9d9979509b11de8d6ca74018c5be7378f400777550fc87446bd4db5c3da880"
+},
+{
+"file": "tradingview/narrow-channel-push.pine",
+"sha256": "cc924c02c00018ed71cd1636f4b18b1041d6a7438a95d77fdc0a18e364054dcd"
+},
+{
+"file": "tradingview/one-percent-channel-break.pine",
+"sha256": "3ebbbcfb088bdc65e83e8a8b1151362a0cccfd1804be216369fa6f28ec9a5544"
+},
+{
+"file": "tradingview/opening-price-trail-ride.pine",
+"sha256": "f37047268c419e8f98737791a0a8f98eed885d1f2725f0679a493ec5aea9842e"
+},
+{
+"file": "tradingview/ordered-averages-entry.pine",
+"sha256": "a043590a77417468e9d5aabfae6190f751c278c3577cc7220dfd1e34bd02b36f"
+},
+{
+"file": "tradingview/oscillator-upturn-fixed-exits.pine",
+"sha256": "f844c05c2b95fb46d664bede9721c1c9d91dadb5cbec885bd6927245c868e5f4"
+},
+{
+"file": "tradingview/oscillator-zone-cycle.pine",
+"sha256": "bcb1d5a9e0168f0f48f81223d1fd9cff3c32e05da0ff8ecdbe0383e96a7ea1ab"
+},
+{
+"file": "tradingview/out-of-the-chop.pine",
+"sha256": "8895a804aca283beadd0b511abae37cddd9cae659d404d0bed80ddb01a0c64e0"
+},
+{
+"file": "tradingview/outside-bar-recovery.pine",
+"sha256": "833fcbac18d355896414a2c87ada1c1159f41d9ae35b6fe1b7cfaedaabf7a412"
+},
+{
+"file": "tradingview/overheated-rally-short.pine",
+"sha256": "c56af099365bd1686f2fedbcef3be345a5fa7943e2057570af995dbef0512773"
+},
+{
+"file": "tradingview/oversold-turn-in-uptrend.pine",
+"sha256": "d85af21c58f6fe15b36bcae360499f019489e6e5284a0e7e016da5af11a13d7f"
+},
+{
+"file": "tradingview/paired-average-flip.pine",
+"sha256": "683b164f79c045f41edacd51b62ba767685838c2044e4365efe7a165401ec6bd"
+},
+{
+"file": "tradingview/panic-dip-two-bar-hold.pine",
+"sha256": "ffd864cb99b9f582eac865c23114c9bd0dc30e93ccee6b5262073a773f6a00b3"
+},
+{
+"file": "tradingview/price-and-volume-rising.pine",
+"sha256": "836172eb645fff16cdb0d8f06d6aec27d365c536138efa5a59eda9c1ff0f8b35"
+},
+{
+"file": "tradingview/price-gap-zone-breakout.pine",
+"sha256": "5a5da865b1ed0721c5bcc0c680f9dd995b2d52a7866eda63f0eacd2ee723da8a"
+},
+{
+"file": "tradingview/price-speed-band-fade.pine",
+"sha256": "a1261f61b4947687af2d060973c2c9bea345f48a2332889866ec90db308decfb"
+},
+{
+"file": "tradingview/projected-cross-entry.pine",
+"sha256": "2c7b8963ef5f0be933423aaf824ffe1385f4055361e9a50129258bd61884422d"
+},
+{
+"file": "tradingview/quick-average-lift.pine",
+"sha256": "b651dddef4204c279988d7ae55cec408e51f32a31886154476137d3a2a4678b1"
+},
+{
+"file": "tradingview/quick-drop-rebound.pine",
+"sha256": "45163beddb7ab327cb53575ac65dffd8292343fddd1702f26c88487b4b766076"
+},
+{
+"file": "tradingview/quick-oversold-trend-dip.pine",
+"sha256": "32924eb412caaa0c8c165dc2c5507caae4ad5426928569385ff62989778fde9e"
+},
+{
+"file": "tradingview/quick-smoothed-average-cross.pine",
+"sha256": "fd70270ac4d8351e4748f0d3786e32b693018582150a3394353e241e52fa9179"
+},
+{
+"file": "tradingview/quiet-market-strength-burst.pine",
+"sha256": "3fec9fdc88f091fd101054461489fc5a87d562b790c0a796e0262cd7359d22ed"
+},
+{
+"file": "tradingview/quiet-range-upturn.pine",
+"sha256": "b7c81494b55fb8325ba512296dd6d72b1c638a59cd17e1fd549b3e1df6589a56"
+},
+{
+"file": "tradingview/quiet-volume-twelve-bar-low.pine",
+"sha256": "4c3bcfae8b21ba10180ffe4f8939d466ece202ec1e77a2203a57f904519e4560"
+},
+{
+"file": "tradingview/range-escape-fade.pine",
+"sha256": "63f8772c62861278154f2d7a972a04134d1083fb68e08cb3cad858673795060c"
+},
+{
+"file": "tradingview/range-market-band-swing.pine",
+"sha256": "63c7321e81207714da3b63924fe25623614b3a41cc299c289fc33b3600cf6df7"
+},
+{
+"file": "tradingview/recent-floor-bounce.pine",
+"sha256": "3bd304a3e0b6fae2353a6d4a15dbe1dd43fe3fc58d6a25a25b13503bf7e1c9e4"
+},
+{
+"file": "tradingview/recovering-momentum-in-trend.pine",
+"sha256": "8c90a4c3ab5540060717ae640b7c7c09706af5651ae57802689a761879ddb256"
+},
+{
+"file": "tradingview/red-candle-snapback.pine",
+"sha256": "1fe40bd3bd417490b896981410890a91a319e456775f360efb15dbe0bbd12277"
+},
+{
+"file": "tradingview/regression-gap-trend-entry.pine",
+"sha256": "b70cb5858712628175f2a5ed9103d138e92eadcac8243c736fc310047318ceb8"
+},
+{
+"file": "tradingview/regression-over-past-range.pine",
+"sha256": "a3ab72636cb252d70fdbdfc333c2dfe01a1a6ee2a33dd788afd6054f7bcb92a0"
+},
+{
+"file": "tradingview/repeat-oversold-entry.pine",
+"sha256": "a8f0f7efde3bad84714c4ab71c65304de259ef2769b09a3a8b293bc835730377"
+},
+{
+"file": "tradingview/reversal-plus-range-break.pine",
+"sha256": "99fca3a0c3bd074e04298e3c4134db1978c6ba4dfa3044153a7ab29b7e8838dc"
+},
+{
+"file": "tradingview/reversal-plus-trend-strength.pine",
+"sha256": "b4d7a8c194555babefa9b4e87878c422636e761cd87daabf3eb82ae41b4aacef"
+},
+{
+"file": "tradingview/rising-floor-trend-entry.pine",
+"sha256": "9083b09fb7769d4a82bb40f88023541c281157ac8f7bdd62bac61efe1b70a0ea"
+},
+{
+"file": "tradingview/second-order-momentum-turn.pine",
+"sha256": "59981db4d084d99e27894973900eda77ff4bb22765bbc1e6fe35c4a63b04c88f"
+},
+{
+"file": "tradingview/short-window-extreme-cross.pine",
+"sha256": "938c376897c7315a9abf77f939c9b1f8af5fc6e5dc2c4740de117e27767decec"
+},
+{
+"file": "tradingview/simple-average-ride.pine",
+"sha256": "a7477abd7e4fa8b349d94ce7d9a1c272e8380ed01ea606cf98118265bd595a00"
+},
+{
+"file": "tradingview/sliding-strength-rebound.pine",
+"sha256": "628ef437f813914dea8280801496af80f67359dc68e84ab0c19ef8bc442e747b"
+},
+{
+"file": "tradingview/slope-direction-follow.pine",
+"sha256": "169968c2c359cd7e9bc4eeef62296bc96ed6bb13632864dabdfa6b9e8755ada7"
+},
+{
+"file": "tradingview/slow-candle-trend-rider.pine",
+"sha256": "0a74965245de615a547f8f752a8222003c10e3d37479984fd9c57990a7e0e632"
+},
+{
+"file": "tradingview/small-gain-dip-trade.pine",
+"sha256": "629be6726e99c9a0ef24b01cc7b97e699671a71781b5e2a69d701e79acff78f1"
+},
+{
+"file": "tradingview/small-upturn-below-average.pine",
+"sha256": "b673bddaceb0596d089db65f96933ba439815048be13ad64906102e39f4261b5"
+},
+{
+"file": "tradingview/smooth-path-trend-entry.pine",
+"sha256": "c4ed581706f85bdb69b94fa8916e6693b41371d32187271972d34ec1941ca8a0"
+},
+{
+"file": "tradingview/smoothed-extremes-reversion.pine",
+"sha256": "618becefe70359fc47a3c0e579df574919d6dc82e8abfabd562438512763156a"
+},
+{
+"file": "tradingview/stacked-trend-confirmation.pine",
+"sha256": "57340af118ef344343576cf35496338969b2b47841ad1106cfa52e771777d332"
+},
+{
+"file": "tradingview/stacked-trend-green-bar.pine",
+"sha256": "030148cd055c0e00940f59a60a3a6cf924a6abe966ee1fe27d151788971628bf"
+},
+{
+"file": "tradingview/stair-step-decline-bounce.pine",
+"sha256": "94e18f5f32842f7a7c71c849abf125c20b3f87f7a90e35d6d57d37f982ac642d"
+},
+{
+"file": "tradingview/stepped-oscillator-cross.pine",
+"sha256": "96c2c2b9722a3e184d841f489200713ee4b4b0b3c1d8cb58b668c6e070e8ca32"
+},
+{
+"file": "tradingview/stepping-range-levels.pine",
+"sha256": "d3ac25b0a94066ab6bfff4483295f7f706f4a00af2c047105d54ced43d1b776f"
+},
+{
+"file": "tradingview/strength-checked-trend-cross.pine",
+"sha256": "a7c17071f383d5bbb34fba0da1e6d917beb0382e483b70698a0357b512fc466d"
+},
+{
+"file": "tradingview/strength-line-trend-entry.pine",
+"sha256": "1a5b7fad91fcada95f76f5b4116a6a52d084401db41f0e67835db2d17c0e46e8"
+},
+{
+"file": "tradingview/strong-reading-breakaway.pine",
+"sha256": "1c4968f8c8d35e2d475769a70832e4cf7d170c10b13b0e3f0e52a0ad42c5197f"
+},
+{
+"file": "tradingview/swing-point-trend-entry.pine",
+"sha256": "2b1224a9142d3400ee85d52b009c11bb37b5f7a1e80724315e1fa8de35072ab1"
+},
+{
+"file": "tradingview/synchronized-cross-entry.pine",
+"sha256": "7434a4f85801e4c23b2c04659b1007aa26342404d1c94030a854d00f0eaae6f6"
+},
+{
+"file": "tradingview/three-speed-strength-vote.pine",
+"sha256": "1c3c8caf3b200943b7b0486b716e5bbea59ec3fc26d870ca6f9f46b6fb111443"
+},
+{
+"file": "tradingview/three-step-weakness-buy.pine",
+"sha256": "6055d824608585f46c038ec6e891e49415465fc860b8ba8df6315dd63baf283f"
+},
+{
+"file": "tradingview/trend-side-extreme-fade.pine",
+"sha256": "8d735ef1498a30a345bafb72ccc57d37fe032ffb94bdbc91796234f15186b313"
+},
+{
+"file": "tradingview/triple-average-alignment.pine",
+"sha256": "366fc28e353ebf913322d6794f09482ad8d9b50760c911e945f84305242e212f"
+},
+{
+"file": "tradingview/triple-average-breakaway.pine",
+"sha256": "50111c182b4b79c4d50105013c874085bda1cbffb5abddb87246ef485f238e45"
+},
+{
+"file": "tradingview/triple-momentum-agreement.pine",
+"sha256": "35661d4fe984200871d386fe253ded718ed386c5027c162f52b5368b9e64f4d5"
+},
+{
+"file": "tradingview/triple-smoothed-momentum-entry.pine",
+"sha256": "57f07ad30a97764a599316bb3721108afc4be8d38acb9395d120419d0d7a70bd"
+},
+{
+"file": "tradingview/triple-trigger-volume-surge.pine",
+"sha256": "9c023f919d641867278ea69a3f1bea8aa9aef83699b9df88ef20caa63771d034"
+},
+{
+"file": "tradingview/two-bar-range-bottom-buy.pine",
+"sha256": "1f0e4e9b572e842b05a2f701f9e589d4874e9ef0075518b3efb84a67bb46b417"
+},
+{
+"file": "tradingview/upper-range-breakout.pine",
+"sha256": "32ccbff265cc2f8285150ef4be338f213d07aaffee241a3ff07175df37d2c17c"
+},
+{
+"file": "tradingview/upper-zone-momentum-hold.pine",
+"sha256": "2dc0d6266b9238e08d9af4955d57147d299763cb59a624ec6c9d54811306c4a5"
+},
+{
+"file": "tradingview/uptrend-band-floor-buy.pine",
+"sha256": "8ad4b396b3b11f00bf245d488f67d7d43d66d591bfaa6b71bea175c36d9b5b52"
+},
+{
+"file": "tradingview/uptrend-lower-rail-buy.pine",
+"sha256": "989c4c55556718219dd4c60d54073dcd5ab6dfa313a19e6bd1ab0dc7fe00965b"
+},
+{
+"file": "tradingview/uptrend-red-bar-entry.pine",
+"sha256": "0ebefc80a3fe7b35bdbf783028206a8e2bca096573b98ceeb29327bc55c6c22a"
+},
+{
+"file": "tradingview/very-long-fitted-channel.pine",
+"sha256": "80a0392cd0b8a0fb637b20783997906daca8117cb19138f1b3f52516030a59d6"
+},
+{
+"file": "tradingview/very-long-trend-dip.pine",
+"sha256": "bee57070e4cb168f09393c4b252273f7d6e72df3af3075926a79fde53682099c"
+},
+{
+"file": "tradingview/volatility-floor-trend-ride.pine",
+"sha256": "816c90185c5f5f9e3bfdc2d07dd2f42e9136b8ed26a0b7081d3a2163c45349a8"
+},
+{
+"file": "tradingview/volatility-release-entry.pine",
+"sha256": "fc3289bd832a42e957992b9f4edbb7ea04dc61cfb7ee978b7a6e89c2dd8e689f"
+},
+{
+"file": "tradingview/volatility-step-breakout.pine",
+"sha256": "531bbef5a0e2c621c084f1b344a4afe491e09fd1fa5b80a6f22b57e1592a2177"
+},
+{
+"file": "tradingview/volume-flow-pivot-cross.pine",
+"sha256": "fc46b1f1251c9c2f12dcaebeb03a883d9c36e2284233ad2881eba5a0bb5ff8c7"
+},
+{
+"file": "tradingview/wave-oscillator-low-cross.pine",
+"sha256": "0974d6917004f16a477deaaa0be37396bb839ec10920eecc34a35c4d800b0a5f"
+},
+{
+"file": "tradingview/weak-close-recovery.pine",
+"sha256": "b51d09770c4e61b4d75e9dc1756c544b247c18e9fb9e1c406a3512e89eae353f"
+},
+{
+"file": "tradingview/weighted-band-trend-dip.pine",
+"sha256": "c327731792d4f1cff2c3ef6da8be974b3174cd8044d114cfbead44abe2f063bb"
+},
+{
+"file": "tradingview/weighted-band-trend-flip.pine",
+"sha256": "426282845505605798d71d33faef684c96da5695fbb07d378275282a1f02223b"
+},
+{
+"file": "tradingview/wick-spike-entry.pine",
+"sha256": "e0ff2fea2f1bf7c7097a66c01af6015490cda59e69bf53190f640e2cc1b67845"
+},
+{
+"file": "tradingview/wide-bar-momentum-follow.pine",
+"sha256": "02f34569e68a537c59d4d581a8ac72c87f5f3042a289047de7baf10cd85a58a8"
+},
+{
+"file": "tradingview/wide-target-trend-cross.pine",
+"sha256": "4d9cef2e554e884127e04c91fafd57b5e4b771f9b1a6ee07f2ca9be1cd409a96"
+},
+{
+"file": "tradingview/widening-gap-momentum.pine",
+"sha256": "b527233007c4c3a891552e48b54970e610da7764013f38affdccc7506c6f8699"
+}
+]
+}
