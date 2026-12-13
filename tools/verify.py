@@ -3,6 +3,8 @@
 
     python3 tools/verify.py trade trades/2026-12/<id>.json        does the receipt match its fingerprint?
     python3 tools/verify.py trades                                 the same for every receipt
+    python3 tools/verify.py entry entries/2026-12/<id>.json       does the entry receipt match its fingerprint?
+    python3 tools/verify.py entries                                every entry receipt, and which of them have closed
     python3 tools/verify.py code <your file> [code/<date>.json]    is this exact file among the fingerprints?
     python3 tools/verify.py list code/<date>.json                  does the list match its root?
 
@@ -38,6 +40,23 @@ def main():
         sys.exit(__doc__)
     if v[0] == 'trade' and len(v) == 2:
         sys.exit(0 if trade(v[1]) else 1)
+    if v[0] == 'entry' and len(v) == 2:
+        sys.exit(0 if trade(v[1]) else 1)
+    if v[0] == 'entries':
+        files = sorted(glob.glob(os.path.join(HERE, 'entries', '*', '*.json')))
+        bad = [f for f in files if not trade(f)]
+        # an entry and the closing receipt of the same trade carry the same strategy, market, bar, side and opened
+        five = lambda r: (r['strategy'], r['market'], r['bar'], r['side'], r['opened'])
+        closed = set()
+        for f in glob.glob(os.path.join(HERE, 'trades', '*', '*.json')):
+            with open(f, encoding='utf-8') as fh:
+                closed.add(five(json.load(fh)['receipt']))
+        n = 0
+        for f in files:
+            with open(f, encoding='utf-8') as fh:
+                n += five(json.load(fh)['receipt']) in closed
+        print('%d entry receipts, %d do not match; %d of them have closed since, with a closing receipt' % (len(files), len(bad), n))
+        sys.exit(1 if bad else 0)
     if v[0] == 'trades':
         files = sorted(glob.glob(os.path.join(HERE, 'trades', '*', '*.json')))
         bad = [f for f in files if not trade(f)]

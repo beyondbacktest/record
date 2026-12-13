@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Write a receipt for every closed trade that has none yet, add new code fingerprint lists, then commit and push them.
-Standard library only.
+"""Write a receipt for every closed trade and every opened trade that has none yet, add new code fingerprint lists, then
+commit and push them. Standard library only.
 
     python3 tools/publish_trades.py <strategies.json> [--codes <folder>] [--commit] [--push]
 
 <strategies.json> is the list of strategies the website publishes. For every strategy it carries the last 8 closed
-trades: [opened, closed, result in percent, side (1 long, -1 short)]. Each trade that closed on START or later gets a
-receipt, under the name, market and bar size the website shows.
+trades, lt: [opened, closed, result in percent, side (1 long, -1 short)], and the open positions, op: [opened, side]. Each
+trade that closed on START or later gets a receipt in trades/, and each trade that opened on START or later gets an entry
+receipt in entries/ (12 Dec 2026), under the name, market and bar size the website shows. An entry receipt holds the
+same five values the trade's closing receipt carries later: strategy, market, bar, side and opened.
 
 --codes is a folder with the website's code-fingerprints-YYYY-MM-DD.json lists. A list that is not here yet is copied,
 byte for byte, to code/YYYY-MM-DD.json.
@@ -26,7 +28,7 @@ import sys
 from decimal import Decimal, ROUND_HALF_UP
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import receipt_hash  # noqa: E402
+from common import receipt_hash, slug  # noqa: E402
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START = '2026-12-12'   # the first day of the record: trades that closed before it have no receipt
@@ -43,36 +45,43 @@ def fixed2(v):
     return str(Decimal(v).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
 
 
-def slug(s):
-    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
-
-
 def receipt_of(x, t):
     return {'strategy': x['n'], 'market': x['m'], 'bar': x.get('b') or '', 'side': 'Long' if t[3] > 0 else 'Short',
             'opened': t[0], 'closed': t[1], 'result_pct': fixed2(t[2])}
 
 
-def ident(r, h):
-    return re.sub(r'[^0-9T]', '', r['closed']) + '-' + slug(r['strategy']) + '-' + slug(r['market']) + '-' + h[:8]
+def entry_of(x, o):
+    return {'strategy': x['n'], 'market': x['m'], 'bar': x.get('b') or '', 'side': 'Long' if o[1] > 0 else 'Short', 'opened': o[0]}
+
+
+def ident(r, h, when='closed'):
+    return re.sub(r'[^0-9T]', '', r[when]) + '-' + slug(r['strategy']) + '-' + slug(r['market']) + '-' + h[:8]
 
 
 def key(r):
     return (r['strategy'], r['market'], r['bar'], r['side'], r['opened'], r['closed'])
 
 
-def trades_of(catalog):
-    """Every closed trade in the published list, as (strategy, trade). Only the strategies of the catalog's groups."""
-    out = []
+def strategies_of(catalog):
+    """The strategies of the catalog's groups (not the beta list), each with its public name and market."""
     for group in (catalog.get('groups') or {}).values():
         for x in group or []:
-            if not (isinstance(x, dict) and isinstance(x.get('n'), str) and x['n'].strip() and isinstance(x.get('m'), str)):
-                continue
-            for t in x.get('lt') or []:
-                if (isinstance(t, list) and len(t) >= 4 and isinstance(t[0], str) and isinstance(t[1], str)
-                        and WHEN.match(t[0]) and WHEN.match(t[1]) and isinstance(t[2], (int, float))
-                        and not isinstance(t[2], bool) and t[3] in (1, -1)):
-                    out.append((x, t))
-    return out
+            if isinstance(x, dict) and isinstance(x.get('n'), str) and x['n'].strip() and isinstance(x.get('m'), str):
+                yield x
+
+
+def opens_of(catalog):
+    """Every open position in the published list, as (strategy, [opened, side])."""
+    return [(x, o) for x in strategies_of(catalog) for o in (x.get('op') or [])
+            if isinstance(o, list) and len(o) >= 2 and isinstance(o[0], str) and WHEN.match(o[0]) and not isinstance(o[1], bool) and o[1] in (1, -1)]
+
+
+def trades_of(catalog):
+    """Every closed trade in the published list, as (strategy, trade). Only the strategies of the catalog's groups."""
+    return [(x, t) for x in strategies_of(catalog) for t in (x.get('lt') or [])
+            if isinstance(t, list) and len(t) >= 4 and isinstance(t[0], str) and isinstance(t[1], str)
+            and WHEN.match(t[0]) and WHEN.match(t[1]) and isinstance(t[2], (int, float))
+            and not isinstance(t[2], bool) and not isinstance(t[3], bool) and t[3] in (1, -1)]
 
 
 def git(*args, raw=False):
@@ -160,20 +169,48 @@ def main():
         added.append(os.path.relpath(path, HERE))
         receipts += 1
 
-    def told(nr, nl):
+    # the entry receipts (12 Dec 2026): a trade that opened on START or later, once, never rewritten
+    entries = 0
+    for x, o in opens_of(catalog):
+        e = entry_of(x, o)
+        if e['opened'][:10] < a.start or e['opened'][:10] > late:
+            continue
+        h = receipt_hash(e)
+        i = ident(e, h, 'opened')
+        path = os.path.join(HERE, 'entries', e['opened'][:7], i + '.json')
+        if os.path.exists(path):
+            continue
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, 'w', encoding='utf-8') as fh:
+            json.dump({'schema': 'trade-entry/1', 'id': i, 'recorded_at': stamp, 'hash_algorithm': 'sha256',
+                       'leaf_format': 'sha256(receipt as JSON: keys sorted, no spaces, UTF-8, no trailing newline)',
+                       'hash': h, 'receipt': e}, fh, indent=1, ensure_ascii=False)
+            fh.write('\n')
+        entries += 1
+
+    def told(nr, nl, ne=0):
         msg = []
         if nr:
             msg.append('%d closed trade%s' % (nr, '' if nr == 1 else 's'))
+        if ne:
+            msg.append('%d opened trade%s' % (ne, '' if ne == 1 else 's'))
         if nl:
             msg.append('%d code list%s' % (nl, '' if nl == 1 else 's'))
         return ' and '.join(msg) or 'nothing new'
 
-    done = told(receipts, lists)
+    done = told(receipts, lists, entries)
     if a.commit or a.push:
         # Everything new under trades/ and code/ goes in, also what an earlier run wrote but could not commit. A file that
         # is already in the record and now differs is never committed: what was recorded first stands.
-        st = [ln for ln in git('status', '--porcelain', '--untracked-files=all', '--', 'trades', 'code', raw=True).splitlines() if ln.strip()]
-        ok = re.compile(r'^(trades/\d{4}-\d\d/\d{8}(T\d{4,6})?-[0-9a-z-]+-[0-9a-f]{8}\.json|code/\d{4}-\d\d-\d\d\.json)$')
+        # The README and the tools, when they changed here: their own commit, before the records
+        tools = ['README.md', '.gitignore', 'tools/common.py', 'tools/verify.py', 'tools/publish_trades.py']
+        upd = [ln[3:] for ln in git('status', '--porcelain', '--', *tools, raw=True).splitlines() if ln.strip() and ln[3:] in tools]
+        if upd:
+            git('add', '--', *upd)
+            git('commit', '-q', '-m', 'README and tools updated')
+            notes.append('committed the updated ' + ', '.join(upd))
+        st = [ln for ln in git('status', '--porcelain', '--untracked-files=all', '--', 'trades', 'entries', 'code', raw=True).splitlines() if ln.strip()]
+        ok = re.compile(r'^((trades|entries)/\d{4}-\d\d/\d{8}(T\d{4,6})?-[0-9a-z-]+-[0-9a-f]{8}\.json|code/\d{4}-\d\d-\d\d\.json)$')
         new = []
         for ln in st:
             f = ln[3:]
@@ -184,7 +221,7 @@ def main():
             else:
                 new.append(f)
         if new:
-            done = told(sum(f.startswith('trades/') for f in new), sum(f.startswith('code/') for f in new))
+            done = told(sum(f.startswith('trades/') for f in new), sum(f.startswith('code/') for f in new), sum(f.startswith('entries/') for f in new))
             git('add', '--', *new)
             git('commit', '-q', '-m', '%s, recorded %s' % (done[0].upper() + done[1:], stamp[:10]))
             done += ', committed'

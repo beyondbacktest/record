@@ -6,6 +6,7 @@ Two things are kept here, and nothing is changed after it is added.
 |---|---|
 | `code/` | Fingerprints of the strategy files, one list per date. The code itself is not here. |
 | `trades/` | A receipt for every closed trade of the strategies, from 12 December 2026 on, kept by month. |
+| `entries/` | A receipt for every trade when it opens, from 12 December 2026 on, kept by month. |
 
 The website shows the same record at [beyondbacktest.com/record](https://beyondbacktest.com/record/).
 
@@ -21,9 +22,23 @@ The website shows the same record at [beyondbacktest.com/record](https://beyondb
 
 ## Where the receipts come from
 
-The website publishes the last eight closed trades of every strategy. Twice a day, each of those trades that closed on
-12 December 2026 or later and has no receipt yet gets one, and the new receipts are committed here. A receipt is never
-rewritten: if a trade later comes back with a different result, its first receipt stands.
+The website publishes the last eight closed trades of every strategy, and the trades it has open. Twice a day, each of
+those trades that closed on 12 December 2026 or later and has no receipt yet gets one, and so does each trade that
+opened on 12 December 2026 or later and has no entry receipt yet. The new receipts are committed here. A receipt is
+never rewritten: if a trade later comes back with a different result, its first receipt stands.
+
+## Entry receipts
+
+An entry receipt is written while the trade is still open. It holds five values: `strategy`, `market`, `bar`, `side`
+and `opened`. When the trade closes, its closing receipt in `trades/` carries the same five values, so the two can be
+matched, and the entry receipt's commit date shows that the trade was on record before its result was known. A trade
+that opens and closes between two runs has no entry receipt, only its closing receipt. An entry receipt is a record of a
+simulated trade, not a signal and not a recommendation to trade.
+
+```
+python3 tools/verify.py entry entries/2026-12/<id>.json
+python3 tools/verify.py entries         # every entry receipt, and which have closed
+```
 
 ## Check a receipt
 
@@ -43,7 +58,7 @@ jq -cjS .receipt trades/2026-12/<id>.json | sha256sum      # compare with the "h
 
 `strategy` (the name the website shows), `market`, `bar` (the bar size), `side` (Long or Short), `opened` and
 `closed` (when the trade opened and closed) and `result_pct` (the trade's result in percent, after spread and
-commission, as the website shows it).
+commission, as the website shows it). An entry receipt has the first five.
 
 ## Check a code file
 

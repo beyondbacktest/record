@@ -1,6 +1,7 @@
 """Shared by the ledger tools: the two fingerprint rules. Standard library only."""
 import hashlib
 import json
+import re
 
 
 def canonical(receipt):
@@ -43,3 +44,8 @@ def code_hash(data):
 def root_of(leaves):
     """One fingerprint for a whole list: SHA-256 of the sorted fingerprints, one per line."""
     return hashlib.sha256(('\n'.join(sorted(leaves)) + '\n').encode('ascii')).hexdigest()
+
+
+def slug(s):
+    """A name in a file name: lower case, every run of other characters one hyphen."""
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
